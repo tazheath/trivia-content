@@ -1,25 +1,25 @@
-# Trivia Content Repository
+# Trivia Content
 
-This repository contains structured trivia question data used in mobile applications.
+> ⚠️ **LIVE DATA. DO NOT BREAK.**
+> The Quick Trivia Pro app on the App Store reads these files directly from the `main` branch. A bad change here breaks the live app for every user.
 
-All trivia questions, answers, and category structures are original works.
+## Rules for any change
+- **Never** rename, move or delete a category file.
+- **Never** change field names, field order or the file layout.
+- Every question keeps exactly: `id`, `category`, `type`, `difficulty`, `question`, `correct_answer`, `incorrect_answers` (3 items).
+- **Never** change or reuse an `id`.
+- Only edit the *text* of questions and answers.
 
-## Categories Included
-- Animals
-- Geography
-- History
-- Movies
-- Music
-- Science
-- Sports
-- TV Shows
-- Seasonal
+## How to change it safely
+1. Make the change on a new branch and open a pull request. Never commit straight to `main`.
+2. Check **Files changed**: only question and answer text should differ.
+3. Merge, then play that category in the app.
+4. If anything breaks, click **Revert** on the pull request and merge the revert.
 
-## Usage
-This content is used to power trivia-based applications and is not intended for redistribution.
+## Categories
+Animals · Geography · History · Movies · Music · Science · Seasonal (Christmas) · Sports · TV Shows
 
 ## Copyright
-
 Copyright © 2025-Present Taz Heath / Web Services Utah LLC
 
 All rights reserved.
