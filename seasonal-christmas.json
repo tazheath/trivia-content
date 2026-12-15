@@ -216,7 +216,7 @@
     "difficulty": "easy",
     "question": "In 'The Polar Express', what is the first gift of Christmas?",
     "correct_answer": "A silver bell",
-    "incorrect_answers": ["A wooden train", "A golden ticket", "A sleigh bell"]
+    "incorrect_answers": ["A wooden train", "A golden ticket", "A toy reindeer"]
   },
   {
     "id": 25,
@@ -288,9 +288,9 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which holiday plant is known for being poisonous to pets?",
-    "correct_answer": "Poinsettia",
-    "incorrect_answers": ["Holly", "Mistletoe", "Evergreen branches"]
+    "question": "What are Christmas songs sung door to door called?",
+    "correct_answer": "Carols",
+    "incorrect_answers": ["Anthems", "Lullabies", "Ballads"]
   },
   {
     "id": 33,
@@ -343,7 +343,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "In 'Rudolph the Red-Nosed Reindeer', what toy does Hermey want to be?",
+    "question": "In 'Rudolph the Red-Nosed Reindeer', what does Hermey the elf want to be?",
     "correct_answer": "A dentist",
     "incorrect_answers": ["A firefighter", "A singer", "A toy maker"]
   },
@@ -417,9 +417,9 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What Disney character becomes Santa’s helper in 'Mickey’s Once Upon a Christmas'?",
-    "correct_answer": "Goofy",
-    "incorrect_answers": ["Donald Duck", "Mickey Mouse", "Pluto"]
+    "question": "What is the name of the little Who girl in 'How the Grinch Stole Christmas'?",
+    "correct_answer": "Cindy Lou Who",
+    "incorrect_answers": ["Betty Lou Who", "Annie Lou Who", "Mary Lou Who"]
   },
   {
     "id": 47,
@@ -428,7 +428,7 @@
     "difficulty": "easy",
     "question": "Who says 'Merry Christmas, ya filthy animal!' in a movie scene?",
     "correct_answer": "Gangster in 'Angels With Filthy Souls'",
-    "incorrect_answers": ["Kevin McCallister", "Uncle Frank", "Buzz"]
+    "incorrect_answers": ["Marv", "Uncle Frank", "Buzz"]
   },
   {
     "id": 48,
@@ -481,7 +481,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What animal is Olaf in 'Frozen'?",
+    "question": "What kind of character is Olaf in 'Frozen'?",
     "correct_answer": "A snowman",
     "incorrect_answers": ["A reindeer", "A polar bear", "A penguin"]
   },
@@ -685,7 +685,7 @@
     "difficulty": "easy",
     "question": "Which Christmas figure is known for delivering coal to naughty children?",
     "correct_answer": "Santa Claus",
-    "incorrect_answers": ["Jack Frost", "Krampus", "The Grinch"]
+    "incorrect_answers": ["Jack Frost", "Frosty the Snowman", "The Grinch"]
   },
 
   {
@@ -931,7 +931,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'A Christmas Carol', how many ghosts visit Scrooge?",
+    "question": "Counting Jacob Marley, how many ghosts visit Scrooge in 'A Christmas Carol'?",
     "correct_answer": "Four",
     "incorrect_answers": ["Three", "Two", "Five"]
   },
@@ -1095,7 +1095,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In the film 'Elf', what is the name of Santa’s sleigh?",
+    "question": "In the film 'Elf', what is the name of the jet engine on Santa's sleigh?",
     "correct_answer": "The Kringle 3000",
     "incorrect_answers": ["The Claus Cruiser", "The Jolly Express", "The SleighMaster"]
   },
@@ -1107,7 +1107,7 @@
     "difficulty": "medium",
     "question": "What holiday is celebrated the day after Christmas in the United Kingdom?",
     "correct_answer": "Boxing Day",
-    "incorrect_answers": ["St. Stephen's Day", "New Year's Eve", "Town Day"]
+    "incorrect_answers": ["Twelfth Night", "New Year's Eve", "Town Day"]
   },
   {
     "id": 122,
@@ -1160,9 +1160,9 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is traditionally hidden inside a Christmas cake in the United Kingdom?",
-    "correct_answer": "A small charm",
-    "incorrect_answers": ["A coin", "A nut", "A button"]
+    "question": "Which actor plays Buddy in the movie 'Elf'?",
+    "correct_answer": "Will Ferrell",
+    "incorrect_answers": ["Jim Carrey", "Adam Sandler", "Jack Black"]
   },
   {
     "id": 128,
@@ -1206,9 +1206,9 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What color is Scrooge’s nightgown often depicted as in adaptations?",
-    "correct_answer": "White",
-    "incorrect_answers": ["Blue", "Green", "Red"]
+    "question": "Which actor narrated the original 1966 animated 'How the Grinch Stole Christmas'?",
+    "correct_answer": "Boris Karloff",
+    "incorrect_answers": ["Vincent Price", "Jim Carrey", "Bela Lugosi"]
   },
   {
     "id": 133,
@@ -1261,7 +1261,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the main ingredient of traditional gingerbread?",
+    "question": "What sweetener gives traditional gingerbread its dark color and rich flavor?",
     "correct_answer": "Molasses",
     "incorrect_answers": ["Honey", "Brown sugar", "Maple syrup"]
   },
@@ -1335,7 +1335,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which Christmas song was originally written for Thanksgiving?",
+    "question": "Which Christmas song is often said to have been written for Thanksgiving?",
     "correct_answer": "Jingle Bells",
     "incorrect_answers": ["Joy to the World", "O Christmas Tree", "Deck the Halls"]
   },
@@ -1427,7 +1427,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the name of the angel Clarence helps in 'It’s a Wonderful Life'?",
+    "question": "Who does the angel Clarence help in 'It's a Wonderful Life'?",
     "correct_answer": "George Bailey",
     "incorrect_answers": ["Harry Bailey", "Sam Wainwright", "Nick Martini"]
   },
@@ -1436,7 +1436,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Where did the tradition of kissing under the mistletoe originate?",
+    "question": "The tradition of kissing under the mistletoe is often linked to which mythology?",
     "correct_answer": "Ancient Norse mythology",
     "incorrect_answers": ["Greek mythology", "Medieval England", "Victorian Scotland"]
   },
@@ -1447,7 +1447,7 @@
     "difficulty": "medium",
     "question": "What type of tree is traditionally used as a Christmas tree?",
     "correct_answer": "Fir",
-    "incorrect_answers": ["Maple", "Spruce", "Aspen"]
+    "incorrect_answers": ["Maple", "Palm", "Aspen"]
   },
   {
     "id": 159,
@@ -1473,7 +1473,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country is famous for the tradition of the Christmas pickle?",
+    "question": "The 'Christmas pickle' ornament tradition is usually credited to which country?",
     "correct_answer": "Germany",
     "incorrect_answers": ["Sweden", "Poland", "Hungary"]
   },
@@ -1482,7 +1482,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Thorpe Park in England is famous for hosting what festive event each winter?",
+    "question": "Hyde Park in London is famous for hosting what festive event each winter?",
     "correct_answer": "Winter Wonderland",
     "incorrect_answers": ["The Yule Festival", "Christmas Carnival", "Holiday Lights Fair"]
   },
@@ -1528,7 +1528,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which U.S. president banned Christmas trees in the White House?",
+    "question": "Which U.S. president is famously said to have banned Christmas trees in the White House?",
     "correct_answer": "Theodore Roosevelt",
     "incorrect_answers": ["Abraham Lincoln", "John Adams", "Franklin Roosevelt"]
   },
@@ -1592,9 +1592,9 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "The Christmas season is also known by what name in many Christian traditions?",
+    "question": "What is the season of preparation before Christmas called in many Christian traditions?",
     "correct_answer": "Advent",
-    "incorrect_answers": ["Feast time", "Yule", "Decembertide"]
+    "incorrect_answers": ["Lent", "Epiphany", "Pentecost"]
   },
   {
     "id": 175,
@@ -1731,8 +1731,8 @@
     "type": "multiple",
     "difficulty": "medium",
     "question": "Which U.S. president installed the first electric Christmas lights in the White House?",
-    "correct_answer": "Benjamin Harrison",
-    "incorrect_answers": ["Grover Cleveland", "Theodore Roosevelt", "Woodrow Wilson"]
+    "correct_answer": "Grover Cleveland",
+    "incorrect_answers": ["Benjamin Harrison", "Theodore Roosevelt", "Woodrow Wilson"]
   },
   {
     "id": 190,
@@ -1767,16 +1767,16 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which reindeer is known for being playful and loving to dance?",
-    "correct_answer": "Prancer",
-    "incorrect_answers": ["Dancer", "Vixen", "Comet"]
+    "question": "Which reindeer's name suggests it loves to dance?",
+    "correct_answer": "Dancer",
+    "incorrect_answers": ["Prancer", "Vixen", "Comet"]
   },
   {
     "id": 194,
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Frankincense is obtained from which type of plant?",
+    "question": "Frankincense is made from what?",
     "correct_answer": "Tree resin",
     "incorrect_answers": ["Flower petals", "Dried herbs", "Root extract"]
   },
@@ -1785,7 +1785,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What Scandinavian word refers to a Christmas-season toast or celebration?",
+    "question": "What is the Scandinavian word for Christmas?",
     "correct_answer": "Jul",
     "incorrect_answers": ["Noël", "Fiesta", "Natale"]
   },
@@ -1795,7 +1795,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which Christmas character narrates many Rankin/Bass animated specials?",
+    "question": "Who narrates the 1964 TV special 'Rudolph the Red-Nosed Reindeer'?",
     "correct_answer": "Sam the Snowman",
     "incorrect_answers": ["Hermey", "Yukon Cornelius", "Frosty"]
   },
@@ -1876,9 +1876,9 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In the original 1823 publication of 'A Visit from St. Nicholas', which reindeer name is spelled differently than in modern versions?",
-    "correct_answer": "Donder",
-    "incorrect_answers": ["Blitzen", "Prancer", "Cupid"]
+    "question": "In the original 1823 printing of 'A Visit from St. Nicholas', what was Blitzen called?",
+    "correct_answer": "Blixem",
+    "incorrect_answers": ["Blixen", "Blitzer", "Dunder"]
   },
 
   {
@@ -1980,7 +1980,7 @@
     "difficulty": "hard",
     "question": "Which Renaissance composer wrote the motet 'Hodie Christus Natus Est'?",
     "correct_answer": "Giovanni Gabrieli",
-    "incorrect_answers": ["Josquin des Prez", "Orlando di Lasso", "Palestrina"]
+    "incorrect_answers": ["Josquin des Prez", "Orlando di Lasso", "Henry Purcell"]
   },
   {
     "id": 217,
@@ -2051,7 +2051,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which famous cathedral hosts the traditional 'Festival of Nine Lessons and Carols' on Christmas Eve?",
+    "question": "Which famous chapel hosts the traditional 'Festival of Nine Lessons and Carols' on Christmas Eve?",
     "correct_answer": "King’s College Chapel, Cambridge",
     "incorrect_answers": ["Westminster Abbey", "St. Paul’s Cathedral", "York Minster"]
   },
@@ -2072,7 +2072,7 @@
     "difficulty": "hard",
     "question": "Who painted the famous Christmas-themed artwork 'The Adoration of the Shepherds'?",
     "correct_answer": "El Greco",
-    "incorrect_answers": ["Titian", "Rembrandt", "Caravaggio"]
+    "incorrect_answers": ["Johannes Vermeer", "Claude Monet", "Edgar Degas"]
   },
   {
     "id": 227,
@@ -2127,7 +2127,7 @@
     "difficulty": "hard",
     "question": "Which 17th-century group in England banned the celebration of Christmas?",
     "correct_answer": "The Puritans",
-    "incorrect_answers": ["The Cavaliers", "The Parliamentarians", "The Lollards"]
+    "incorrect_answers": ["The Cavaliers", "The Jacobites", "The Lollards"]
   },
   {
     "id": 233,
@@ -2228,7 +2228,7 @@
     "difficulty": "hard",
     "question": "Ancient Romans celebrated Saturnalia by giving what type of symbolic gift?",
     "correct_answer": "Wax candles",
-    "incorrect_answers": ["Bread loaves", "Olive branches", "Clay figurines"]
+    "incorrect_answers": ["Bread loaves", "Olive branches", "Glass beads"]
   },
   {
     "id": 244,
@@ -2281,7 +2281,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "The Eastern Orthodox celebration of Christmas on January 7th corresponds to what date on the Gregorian calendar?",
+    "question": "The Eastern Orthodox celebration of Christmas on January 7th corresponds to what date on the Julian calendar?",
     "correct_answer": "December 25th",
     "incorrect_answers": ["January 6th", "January 8th", "December 24th"]
   },
@@ -2419,7 +2419,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What early 20th-century figure is credited with popularizing electric Christmas lights?",
+    "question": "Which business partner of Thomas Edison created the first electric Christmas tree lights in 1882?",
     "correct_answer": "Edward H. Johnson",
     "incorrect_answers": ["Henry Ford", "Thomas Edison", "Nikola Tesla"]
   },
@@ -2530,7 +2530,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What 18th-century Christmas carol was banned by the French Catholic Church for several decades?",
+    "question": "What 19th-century Christmas carol was banned by the French Catholic Church for several decades?",
     "correct_answer": "O Holy Night",
     "incorrect_answers": ["Angels We Have Heard on High", "O Come All Ye Faithful", "It Came Upon the Midnight Clear"]
   },
@@ -2548,7 +2548,7 @@
     "category": "Christmas",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Whose 1843 pamphlet 'The Book of Christmas' helped revive Christmas customs in Victorian England?",
+    "question": "Whose 1836 book 'The Book of Christmas' helped revive Christmas customs in Victorian England?",
     "correct_answer": "Thomas K. Hervey",
     "incorrect_answers": ["Washington Irving", "Clement Moore", "Charles Dickens"]
   },
@@ -2725,7 +2725,7 @@
     "difficulty": "hard",
     "question": "Lithuania’s Christmas Eve meal, Kūčios, traditionally includes dishes made without what ingredient?",
     "correct_answer": "Meat",
-    "incorrect_answers": ["Sugar", "Salt", "Dairy"]
+    "incorrect_answers": ["Sugar", "Salt", "Vegetables"]
   },
   {
     "id": 298,
@@ -2755,5 +2755,3 @@
     "incorrect_answers": ["Norway", "Latvia", "Russia"]
   }
 ]
-
-  
