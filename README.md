@@ -6,7 +6,7 @@
 ## Rules for any change
 - **Never** rename, move or delete a category file.
 - **Never** change field names, field order or the file layout.
-- Every question keeps exactly: `id`, `category`, `type`, `difficulty`, `question`, `correct_answer`, `incorrect_answers` (3 items).
+- Every question keeps: `id`, `category`, `type`, `difficulty`, `question`, `correct_answer`, `incorrect_answers` (3 items). `movies.json` and `tv-shows.json` also have `release_year`. Never add, remove or rename a field.
 - **Never** change or reuse an `id`.
 - Only edit the *text* of questions and answers.
 
