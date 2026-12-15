@@ -17,7 +17,19 @@
 4. If anything breaks, click **Revert** on the pull request and merge the revert.
 
 ## Categories
-Animals · Geography · History · Movies · Music · Science · Seasonal (Christmas) · Sports · TV Shows
+Each file holds 300 questions: 100 easy, 100 medium, 100 hard.
+
+| File | Category |
+|---|---|
+| `animals.json` | Animals |
+| `geography.json` | Geography |
+| `history.json` | History |
+| `movies.json` | Movies |
+| `music.json` | Music |
+| `science.json` | Science |
+| `seasonal-christmas.json` | Christmas (seasonal, swapped in for the holidays) |
+| `sports.json` | Sports |
+| `tv-shows.json` | TV Shows |
 
 ## Copyright
 Copyright © 2025-Present Taz Heath / Web Services Utah LLC
