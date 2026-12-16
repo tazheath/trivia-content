@@ -612,7 +612,7 @@
     "category": "History",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who was known as the 'Father of Modern Science'?",
+    "question": "Which Italian scientist is often called the 'Father of Modern Science'?",
     "correct_answer": "Galileo Galilei",
     "incorrect_answers": ["Isaac Newton", "Albert Einstein", "Nikola Tesla"]
   },
