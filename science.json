@@ -31,9 +31,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is H2O commonly known as?",
-    "correct_answer": "Water",
-    "incorrect_answers": ["Salt", "Oxygen", "Hydrogen"]
+    "question": "What is the common name for sodium chloride?",
+    "correct_answer": "Table salt",
+    "incorrect_answers": ["Baking soda", "Sugar", "Chalk"]
   },
   {
     "id": 5,
@@ -257,9 +257,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What type of energy comes from the Sun?",
-    "correct_answer": "Solar energy",
-    "incorrect_answers": ["Wind energy", "Nuclear energy", "Chemical energy"]
+    "question": "Which of these energy sources is renewable?",
+    "correct_answer": "Sunlight",
+    "incorrect_answers": ["Coal", "Oil", "Natural gas"]
   },
   {
     "id": 30,
@@ -405,14 +405,14 @@
     "difficulty": "easy",
     "question": "What can you use to look at very tiny objects?",
     "correct_answer": "Microscope",
-    "incorrect_answers": ["Telescope", "Binoculars", "Magnifying glass"]
+    "incorrect_answers": ["Telescope", "Binoculars", "Periscope"]
   },
   {
     "id": 46,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "How long does Earth take to complete one rotation?",
+    "question": "About how long does Earth take to complete one rotation?",
     "correct_answer": "24 hours",
     "incorrect_answers": ["12 hours", "7 days", "1 month"]
   },
@@ -421,7 +421,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which material do plants need from sunlight?",
+    "question": "What do plants get from sunlight to help them make food?",
     "correct_answer": "Energy",
     "incorrect_answers": ["Sugar", "Water", "Carbon"]
   },
@@ -458,7 +458,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which gas do humans exhale?",
+    "question": "Which waste gas does your body get rid of when you breathe out?",
     "correct_answer": "Carbon dioxide",
     "incorrect_answers": ["Oxygen", "Helium", "Hydrogen"]
   },
@@ -512,7 +512,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the liquid part of Earth called?",
+    "question": "What is the name for all of the water on Earth?",
     "correct_answer": "Hydrosphere",
     "incorrect_answers": ["Atmosphere", "Biosphere", "Lithosphere"]
   },
@@ -532,7 +532,7 @@
     "difficulty": "easy",
     "question": "What are baby frogs called?",
     "correct_answer": "Tadpoles",
-    "incorrect_answers": ["Cubs", "Chicks", "Larvae"]
+    "incorrect_answers": ["Cubs", "Chicks", "Joeys"]
   },
   {
     "id": 60,
@@ -585,9 +585,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is frozen water called?",
-    "correct_answer": "Ice",
-    "incorrect_answers": ["Vapor", "Steam", "Snowflakes"]
+    "question": "What do we call a scientist who studies weather?",
+    "correct_answer": "Meteorologist",
+    "incorrect_answers": ["Geologist", "Botanist", "Astronomer"]
   },
   {
     "id": 66,
@@ -676,18 +676,18 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What do butterflies start as?",
+    "question": "What are butterflies called when they first hatch from their eggs?",
     "correct_answer": "Caterpillars",
-    "incorrect_answers": ["Beetles", "Larvae", "Tadpoles"]
+    "incorrect_answers": ["Beetles", "Maggots", "Tadpoles"]
   },
   {
     "id": 76,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which body part helps pump blood through the body?",
-    "correct_answer": "Heart",
-    "incorrect_answers": ["Brain", "Lungs", "Stomach"]
+    "question": "Which organ lets you think and remember?",
+    "correct_answer": "Brain",
+    "incorrect_answers": ["Heart", "Lungs", "Stomach"]
   },
   {
     "id": 77,
@@ -712,9 +712,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What element do humans need to breathe?",
-    "correct_answer": "Oxygen",
-    "incorrect_answers": ["Carbon", "Hydrogen", "Nitrogen"]
+    "question": "Which element is the lightest?",
+    "correct_answer": "Hydrogen",
+    "incorrect_answers": ["Helium", "Oxygen", "Carbon"]
   },
   {
     "id": 80,
@@ -778,14 +778,14 @@
     "difficulty": "easy",
     "question": "What do we call a scientist who studies space?",
     "correct_answer": "Astronomer",
-    "incorrect_answers": ["Biologist", "Chemist", "Physicist"]
+    "incorrect_answers": ["Biologist", "Chemist", "Botanist"]
   },
   {
     "id": 87,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which state of matter can flow and take the shape of its container?",
+    "question": "Which state of matter has a definite volume but takes the shape of its container?",
     "correct_answer": "Liquid",
     "incorrect_answers": ["Solid", "Gas", "Plasma"]
   },
@@ -794,9 +794,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the main gas plants release into the air?",
-    "correct_answer": "Oxygen",
-    "incorrect_answers": ["Nitrogen", "Carbon dioxide", "Argon"]
+    "question": "What word describes trees that lose all of their leaves each year?",
+    "correct_answer": "Deciduous",
+    "incorrect_answers": ["Evergreen", "Aquatic", "Carnivorous"]
   },
   {
     "id": 89,
@@ -822,36 +822,36 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which object orbits Earth and affects ocean tides?",
-    "correct_answer": "The Moon",
-    "incorrect_answers": ["The Sun", "Mars", "Venus"]
+    "question": "What causes most of the rise and fall of ocean tides?",
+    "correct_answer": "The Moon’s gravity",
+    "incorrect_answers": ["Wind", "Earthquakes", "Underwater volcanoes"]
   },
   {
     "id": 92,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What part of a tree carries water up from the roots?",
-    "correct_answer": "Trunk",
-    "incorrect_answers": ["Branches", "Leaves", "Seeds"]
+    "question": "Counting the rings inside a tree trunk tells you what?",
+    "correct_answer": "The age of the tree",
+    "incorrect_answers": ["The height of the tree", "The type of tree", "The length of the roots"]
   },
   {
     "id": 93,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which animal can live both on land and in water?",
-    "correct_answer": "Amphibian",
-    "incorrect_answers": ["Mammal", "Bird", "Fish"]
+    "question": "Which group of animals usually starts life in water with gills, then grows lungs?",
+    "correct_answer": "Amphibians",
+    "incorrect_answers": ["Mammals", "Birds", "Reptiles"]
   },
   {
     "id": 94,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the main source of heat for Earth?",
-    "correct_answer": "The Sun",
-    "incorrect_answers": ["The Moon", "Earth’s core", "Volcanoes"]
+    "question": "About how long does sunlight take to reach Earth?",
+    "correct_answer": "8 minutes",
+    "incorrect_answers": ["8 seconds", "8 hours", "8 days"]
   },
   {
     "id": 95,
@@ -867,9 +867,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the name of Earth’s natural satellite?",
-    "correct_answer": "The Moon",
-    "incorrect_answers": ["Europa", "Titan", "Phobos"]
+    "question": "About how long does the Moon take to orbit Earth once?",
+    "correct_answer": "One month",
+    "incorrect_answers": ["One day", "One week", "One year"]
   },
   {
     "id": 97,
@@ -878,14 +878,14 @@
     "difficulty": "easy",
     "question": "What do we call a large body of saltwater?",
     "correct_answer": "Ocean",
-    "incorrect_answers": ["Lake", "River", "Pond"]
+    "incorrect_answers": ["Glacier", "River", "Pond"]
   },
   {
     "id": 98,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which direction does the Sun rise?",
+    "question": "In which direction does the Sun rise?",
     "correct_answer": "East",
     "incorrect_answers": ["West", "North", "South"]
   },
@@ -896,16 +896,16 @@
     "difficulty": "easy",
     "question": "What do plants need from soil to grow?",
     "correct_answer": "Nutrients",
-    "incorrect_answers": ["Carbon dioxide", "Light", "Oxygen"]
+    "incorrect_answers": ["Carbon dioxide", "Light", "Sugar"]
   },
   {
     "id": 100,
     "category": "Science",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What kind of energy is stored in food and fuels?",
-    "correct_answer": "Chemical energy",
-    "incorrect_answers": ["Heat energy", "Light energy", "Sound energy"]
+    "question": "Which of these is a fossil fuel?",
+    "correct_answer": "Coal",
+    "incorrect_answers": ["Wood", "Uranium", "Wind"]
   },
   {
     "id": 101,
@@ -1048,9 +1048,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the process by which liquid water becomes water vapor?",
-    "correct_answer": "Evaporation",
-    "incorrect_answers": ["Condensation", "Sublimation", "Precipitation"]
+    "question": "What term describes the amount of water vapor in the air?",
+    "correct_answer": "Humidity",
+    "incorrect_answers": ["Condensation", "Air pressure", "Precipitation"]
   },
   {
     "id": 117,
@@ -1103,7 +1103,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which part of the cell contains genetic material?",
+    "question": "In animal and plant cells, which structure holds most of the genetic material?",
     "correct_answer": "Nucleus",
     "incorrect_answers": ["Cytoplasm", "Golgi apparatus", "Cell membrane"]
   },
@@ -1140,7 +1140,7 @@
     "type": "multiple",
     "difficulty": "medium",
     "question": "What part of the human eye controls the amount of light entering?",
-    "correct_answer": "Pupil",
+    "correct_answer": "Iris",
     "incorrect_answers": ["Lens", "Cornea", "Retina"]
   },
   {
@@ -1148,7 +1148,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What term refers to an organism that breaks down dead matter?",
+    "question": "What term refers to an organism, such as a fungus, that breaks down dead matter?",
     "correct_answer": "Decomposer",
     "incorrect_answers": ["Producer", "Consumer", "Scavenger"]
   },
@@ -1157,7 +1157,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which gas is most responsible for the greenhouse effect?",
+    "question": "Which gas released by burning fossil fuels contributes most to global warming?",
     "correct_answer": "Carbon dioxide",
     "incorrect_answers": ["Nitrogen", "Oxygen", "Argon"]
   },
@@ -1168,7 +1168,7 @@
     "difficulty": "medium",
     "question": "What substance do enzymes act on during chemical reactions?",
     "correct_answer": "Substrate",
-    "incorrect_answers": ["Solvent", "Catalyst", "Reactant"]
+    "incorrect_answers": ["Solvent", "Catalyst", "Inhibitor"]
   },
   {
     "id": 130,
@@ -1203,9 +1203,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What type of front forms when warm air rises over cold air?",
-    "correct_answer": "Warm front",
-    "incorrect_answers": ["Cold front", "Stationary front", "Occluded front"]
+    "question": "What type of front forms when two air masses meet but neither can move the other?",
+    "correct_answer": "Stationary front",
+    "incorrect_answers": ["Cold front", "Warm front", "Occluded front"]
   },
   {
     "id": 134,
@@ -1214,16 +1214,16 @@
     "difficulty": "medium",
     "question": "Which molecule carries genetic information?",
     "correct_answer": "DNA",
-    "incorrect_answers": ["RNA", "ATP", "Glucose"]
+    "incorrect_answers": ["Hemoglobin", "ATP", "Glucose"]
   },
   {
     "id": 135,
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which organ system includes the heart and blood vessels?",
-    "correct_answer": "Circulatory system",
-    "incorrect_answers": ["Respiratory system", "Digestive system", "Endocrine system"]
+    "question": "Which blood vessels carry blood away from the heart?",
+    "correct_answer": "Arteries",
+    "incorrect_answers": ["Veins", "Capillaries", "Venules"]
   },
   {
     "id": 136,
@@ -1421,9 +1421,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which natural cycle describes the movement of water between Earth’s surface and the atmosphere?",
-    "correct_answer": "Water cycle",
-    "incorrect_answers": ["Nitrogen cycle", "Carbon cycle", "Rock cycle"]
+    "question": "Which cycle includes photosynthesis, respiration, and the burning of fossil fuels?",
+    "correct_answer": "Carbon cycle",
+    "incorrect_answers": ["Nitrogen cycle", "Water cycle", "Rock cycle"]
   },
   {
     "id": 158,
@@ -1439,7 +1439,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "During which phase of matter are particles closest together?",
+    "question": "In which state of matter are particles usually packed closest together?",
     "correct_answer": "Solid",
     "incorrect_answers": ["Liquid", "Gas", "Plasma"]
   },
@@ -1485,9 +1485,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What form of energy is released during nuclear fission?",
-    "correct_answer": "Nuclear energy",
-    "incorrect_answers": ["Chemical energy", "Thermal energy", "Elastic energy"]
+    "question": "Which element is the most widely used fuel in nuclear power plants?",
+    "correct_answer": "Uranium",
+    "incorrect_answers": ["Plutonium", "Radium", "Lead"]
   },
   {
     "id": 165,
@@ -1512,9 +1512,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What term describes the high-density center of an atom?",
-    "correct_answer": "Nucleus",
-    "incorrect_answers": ["Electron cloud", "Proton shell", "Ion core"]
+    "question": "Which particle in an atom has no electric charge?",
+    "correct_answer": "Neutron",
+    "incorrect_answers": ["Proton", "Electron", "Positron"]
   },
   {
     "id": 168,
@@ -1530,7 +1530,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which planets are known as gas giants?",
+    "question": "Which two planets are made mostly of hydrogen and helium?",
     "correct_answer": "Jupiter and Saturn",
     "incorrect_answers": ["Mercury and Venus", "Mars and Earth", "Uranus and Neptune"]
   },
@@ -1576,17 +1576,17 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is Earth's outermost layer?",
-    "correct_answer": "Crust",
-    "incorrect_answers": ["Mantle", "Inner core", "Outer core"]
+    "question": "What are the huge, slowly moving slabs of Earth’s outer shell called?",
+    "correct_answer": "Tectonic plates",
+    "incorrect_answers": ["Fault lines", "Continental shelves", "Lava domes"]
   },
   {
     "id": 175,
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which organ system removes waste products from the body?",
-    "correct_answer": "Excretory system",
+    "question": "Which organ system includes the kidneys and bladder?",
+    "correct_answer": "Urinary system",
     "incorrect_answers": ["Digestive system", "Circulatory system", "Respiratory system"]
   },
   {
@@ -1623,14 +1623,14 @@
     "difficulty": "medium",
     "question": "What determines the pitch of a sound?",
     "correct_answer": "Frequency",
-    "incorrect_answers": ["Amplitude", "Speed", "Wavelength"]
+    "incorrect_answers": ["Amplitude", "Speed", "Duration"]
   },
   {
     "id": 180,
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which planet has the longest day due to its slow rotation?",
+    "question": "Which planet takes the longest to rotate once on its axis?",
     "correct_answer": "Venus",
     "incorrect_answers": ["Earth", "Mercury", "Mars"]
   },
@@ -1649,7 +1649,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which layer of Earth is made of partially melted rock?",
+    "question": "Which layer of Earth is the thickest?",
     "correct_answer": "Mantle",
     "incorrect_answers": ["Crust", "Outer core", "Inner core"]
   },
@@ -1676,18 +1676,18 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "At what temperature does water freeze in Celsius?",
-    "correct_answer": "0°C",
-    "incorrect_answers": ["10°C", "25°C", "–10°C"]
+    "question": "What is the freezing point of water on the Kelvin scale?",
+    "correct_answer": "273.15 K",
+    "incorrect_answers": ["0 K", "100 K", "373.15 K"]
   },
   {
     "id": 186,
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the term for a large region on Earth with its own climate and organisms?",
-    "correct_answer": "Biome",
-    "incorrect_answers": ["Habitat", "Community", "Ecosystem"]
+    "question": "What term describes the unique role a species plays in its ecosystem?",
+    "correct_answer": "Niche",
+    "incorrect_answers": ["Habitat", "Community", "Population"]
   },
   {
     "id": 187,
@@ -1712,9 +1712,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What term describes water moving through a semipermeable membrane?",
+    "question": "What is the movement of water across a semipermeable membrane toward higher solute concentration called?",
     "correct_answer": "Osmosis",
-    "incorrect_answers": ["Diffusion", "Filtration", "Evaporation"]
+    "incorrect_answers": ["Active transport", "Filtration", "Evaporation"]
   },
   {
     "id": 190,
@@ -1731,9 +1731,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which gas makes up the majority of Earth's atmosphere?",
-    "correct_answer": "Nitrogen",
-    "incorrect_answers": ["Oxygen", "Carbon dioxide", "Argon"]
+    "question": "What is the second most abundant gas in Earth’s atmosphere?",
+    "correct_answer": "Oxygen",
+    "incorrect_answers": ["Nitrogen", "Carbon dioxide", "Argon"]
   },
   {
     "id": 192,
@@ -1749,9 +1749,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which organ absorbs nutrients from digested food?",
-    "correct_answer": "Small intestine",
-    "incorrect_answers": ["Large intestine", "Stomach", "Pancreas"]
+    "question": "What are the tiny finger-like projections that line the small intestine called?",
+    "correct_answer": "Villi",
+    "incorrect_answers": ["Alveoli", "Cilia", "Nephrons"]
   },
   {
     "id": 194,
@@ -1767,9 +1767,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which process in plants occurs when pollen moves from the anther to the stigma?",
-    "correct_answer": "Pollination",
-    "incorrect_answers": ["Germination", "Fertilization", "Propagation"]
+    "question": "What is the process in which a seed begins to sprout and grow called?",
+    "correct_answer": "Germination",
+    "incorrect_answers": ["Pollination", "Fertilization", "Transpiration"]
   },
   {
     "id": 196,
@@ -1785,9 +1785,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which organ in plants is responsible for photosynthesis?",
-    "correct_answer": "Leaves",
-    "incorrect_answers": ["Roots", "Stems", "Flowers"]
+    "question": "Which green pigment helps plants absorb light for photosynthesis?",
+    "correct_answer": "Chlorophyll",
+    "incorrect_answers": ["Carotene", "Melanin", "Hemoglobin"]
   },
   {
     "id": 198,
@@ -1812,8 +1812,8 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What type of energy transformation occurs in a flashlight?",
-    "correct_answer": "Chemical energy to light energy",
+    "question": "What energy transformation takes place in a battery that is powering a device?",
+    "correct_answer": "Chemical to electrical",
     "incorrect_answers": ["Mechanical to electrical", "Heat to chemical", "Nuclear to light"]
   },
   {
@@ -1821,9 +1821,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which organelle is responsible for modifying, sorting, and packaging proteins for secretion?",
-    "correct_answer": "Golgi apparatus",
-    "incorrect_answers": ["Endoplasmic reticulum", "Lysosome", "Ribosome"]
+    "question": "Which organelle breaks down fatty acids and contains the enzyme catalase?",
+    "correct_answer": "Peroxisome",
+    "incorrect_answers": ["Golgi apparatus", "Lysosome", "Ribosome"]
   },
   {
     "id": 202,
@@ -1868,7 +1868,7 @@
     "difficulty": "hard",
     "question": "What geological process occurs when tensile stress pulls the crust apart, forming a valley?",
     "correct_answer": "Rifting",
-    "incorrect_answers": ["Subduction", "Orogeny", "Faulting"]
+    "incorrect_answers": ["Subduction", "Orogeny", "Folding"]
   },
   {
     "id": 207,
@@ -1884,9 +1884,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What term describes the capacity of a substance to absorb heat without undergoing a temperature change?",
-    "correct_answer": "Specific heat",
-    "incorrect_answers": ["Thermal conductivity", "Latent heat", "Heat capacity"]
+    "question": "What is the heat absorbed or released during a phase change, at constant temperature, called?",
+    "correct_answer": "Latent heat",
+    "incorrect_answers": ["Thermal conductivity", "Specific heat", "Heat capacity"]
   },
   {
     "id": 209,
@@ -1939,34 +1939,34 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "The Richter scale is used to measure the magnitude of what natural event?",
-    "correct_answer": "Earthquakes",
-    "incorrect_answers": ["Tornadoes", "Volcanic eruptions", "Tsunamis"]
+    "question": "Which scale do scientists now use instead of the Richter scale to measure the size (magnitude) of large earthquakes?",
+    "correct_answer": "Moment magnitude scale",
+    "incorrect_answers": ["Modified Mercalli scale", "Beaufort scale", "Fujita scale"]
   },
   {
     "id": 215,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What name is given to the energy an object has due to its motion?",
-    "correct_answer": "Kinetic energy",
-    "incorrect_answers": ["Potential energy", "Thermal energy", "Chemical energy"]
+    "question": "If an object’s speed doubles, what happens to its kinetic energy?",
+    "correct_answer": "It quadruples",
+    "incorrect_answers": ["It doubles", "It triples", "It stays the same"]
   },
   {
     "id": 216,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which macromolecule stores genetic information in living organisms?",
-    "correct_answer": "Nucleic acids",
-    "incorrect_answers": ["Proteins", "Carbohydrates", "Lipids"]
+    "question": "Which sugar is part of the backbone of DNA?",
+    "correct_answer": "Deoxyribose",
+    "incorrect_answers": ["Ribose", "Glucose", "Sucrose"]
   },
   {
     "id": 217,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the region around a planet where its magnetic field dominates?",
+    "question": "What is the name of the region around Earth that traps charged particles from the solar wind?",
     "correct_answer": "Magnetosphere",
     "incorrect_answers": ["Exosphere", "Ionosphere", "Lithosphere"]
   },
@@ -1984,9 +1984,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which process in plants converts nitrogen gas into forms usable by living organisms?",
-    "correct_answer": "Nitrogen fixation",
-    "incorrect_answers": ["Photosynthesis", "Respiration", "Transpiration"]
+    "question": "Which organisms carry out most of Earth’s biological nitrogen fixation?",
+    "correct_answer": "Bacteria",
+    "incorrect_answers": ["Fungi", "Flowering plants", "Protozoa"]
   },
   {
     "id": 220,
@@ -2012,18 +2012,18 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In chemistry, what term describes a substance that cannot be broken down into simpler substances?",
-    "correct_answer": "Element",
-    "incorrect_answers": ["Compound", "Mixture", "Solution"]
+    "question": "Which metal has the highest melting point?",
+    "correct_answer": "Tungsten",
+    "incorrect_answers": ["Platinum", "Titanium", "Chromium"]
   },
   {
     "id": 223,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the process that creates ATP in mitochondria using oxygen?",
-    "correct_answer": "Aerobic respiration",
-    "incorrect_answers": ["Fermentation", "Photosynthesis", "Glycolysis"]
+    "question": "Which stage of aerobic respiration takes place in the cytoplasm, not the mitochondria?",
+    "correct_answer": "Glycolysis",
+    "incorrect_answers": ["Krebs cycle", "Electron transport chain", "Pyruvate oxidation"]
   },
   {
     "id": 224,
@@ -2057,9 +2057,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What law explains why the frequency of a wave increases as its wavelength decreases?",
-    "correct_answer": "Wave speed equation",
-    "incorrect_answers": ["Boyle’s Law", "Newton’s Second Law", "Snell’s Law"]
+    "question": "If a wave’s speed stays the same but its frequency doubles, what happens to its wavelength?",
+    "correct_answer": "It is cut in half",
+    "incorrect_answers": ["It doubles", "It quadruples", "It stays the same"]
   },
   {
     "id": 228,
@@ -2086,7 +2086,7 @@
     "difficulty": "hard",
     "question": "Which type of reaction involves the splitting of a heavier nucleus into smaller nuclei?",
     "correct_answer": "Nuclear fission",
-    "incorrect_answers": ["Nuclear fusion", "Radioactive decay", "Beta emission"]
+    "incorrect_answers": ["Nuclear fusion", "Electron capture", "Beta emission"]
   },
 
   {
@@ -2094,9 +2094,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which scientist proposed the theory of general relativity?",
-    "correct_answer": "Albert Einstein",
-    "incorrect_answers": ["Isaac Newton", "Niels Bohr", "Max Planck"]
+    "question": "Which 1919 event gave the first confirmation of Einstein’s general theory of relativity?",
+    "correct_answer": "A solar eclipse",
+    "incorrect_answers": ["A transit of Venus", "A supernova", "A comet flyby"]
   },
   {
     "id": 232,
@@ -2123,7 +2123,7 @@
     "difficulty": "hard",
     "question": "What type of chemical reaction occurs when two or more substances combine to form a more complex product?",
     "correct_answer": "Synthesis reaction",
-    "incorrect_answers": ["Decomposition reaction", "Single replacement", "Combustion"]
+    "incorrect_answers": ["Decomposition reaction", "Single replacement", "Double replacement"]
   },
   {
     "id": 235,
@@ -2166,18 +2166,18 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name for a particle that has the same mass as an electron but a positive charge?",
+    "question": "What is the name of the electron’s antiparticle?",
     "correct_answer": "Positron",
-    "incorrect_answers": ["Proton", "Neutrino", "Anti-neutron"]
+    "incorrect_answers": ["Proton", "Neutrino", "Antineutron"]
   },
   {
     "id": 240,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which astronomical object is the remnant of a massive star that has collapsed under its own gravity?",
-    "correct_answer": "Black hole",
-    "incorrect_answers": ["White dwarf", "Neutron star", "Red giant"]
+    "question": "What is left behind when a star like the Sun reaches the end of its life?",
+    "correct_answer": "White dwarf",
+    "incorrect_answers": ["Black hole", "Neutron star", "Red giant"]
   },
 
   {
@@ -2185,9 +2185,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which process describes the movement of water molecules from an area of high concentration to low concentration through a membrane?",
-    "correct_answer": "Osmosis",
-    "incorrect_answers": ["Diffusion", "Filtration", "Active transport"]
+    "question": "What term describes a solution with a lower solute concentration than the cell it surrounds?",
+    "correct_answer": "Hypotonic",
+    "incorrect_answers": ["Hypertonic", "Isotonic", "Saturated"]
   },
   {
     "id": 242,
@@ -2203,9 +2203,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which law states that energy cannot be created or destroyed, only transformed?",
-    "correct_answer": "Law of Conservation of Energy",
-    "incorrect_answers": ["Law of Entropy", "Hooke’s Law", "Ohm’s Law"]
+    "question": "The first law of thermodynamics is a statement of which principle?",
+    "correct_answer": "Conservation of energy",
+    "incorrect_answers": ["Conservation of momentum", "Conservation of charge", "Increase of entropy"]
   },
   {
     "id": 244,
@@ -2230,9 +2230,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which type of stellar explosion occurs when a white dwarf accumulates too much mass from a companion star?",
-    "correct_answer": "Supernova Type Ia",
-    "incorrect_answers": ["Nova", "Gamma-ray burst", "Red giant collapse"]
+    "question": "Which stellar explosion occurs when a white dwarf gains too much mass and is destroyed?",
+    "correct_answer": "Type Ia supernova",
+    "incorrect_answers": ["Nova", "Gamma-ray burst", "Type II supernova"]
   },
   {
     "id": 247,
@@ -2266,9 +2266,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the process by which DNA is copied before cell division?",
-    "correct_answer": "DNA replication",
-    "incorrect_answers": ["Transcription", "Translation", "Meiosis"]
+    "question": "During which phase of the cell cycle is a cell’s DNA copied?",
+    "correct_answer": "S phase",
+    "incorrect_answers": ["G1 phase", "G2 phase", "M phase"]
   },
 
   {
@@ -2294,9 +2294,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which branch of Earth science studies earthquakes and seismic waves?",
-    "correct_answer": "Seismology",
-    "incorrect_answers": ["Volcanology", "Geodesy", "Glaciology"]
+    "question": "Which scientist used seismic waves to discover Earth’s inner core in 1936?",
+    "correct_answer": "Inge Lehmann",
+    "incorrect_answers": ["Beno Gutenberg", "Charles Richter", "Alfred Wegener"]
   },
   {
     "id": 254,
@@ -2305,7 +2305,7 @@
     "difficulty": "hard",
     "question": "In chemistry, what term describes a reaction where electrons are both lost and gained?",
     "correct_answer": "Redox reaction",
-    "incorrect_answers": ["Hydrolysis", "Synthesis", "Combustion"]
+    "incorrect_answers": ["Hydrolysis", "Neutralization", "Precipitation"]
   },
   {
     "id": 255,
@@ -2385,9 +2385,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for a large region of space dominated by a massive black hole and its gravitational influence?",
-    "correct_answer": "Galactic nucleus",
-    "incorrect_answers": ["Event horizon", "Accretion disk", "Magnetosphere"]
+    "question": "What is the name of the supermassive black hole at the center of the Milky Way?",
+    "correct_answer": "Sagittarius A*",
+    "incorrect_answers": ["Cygnus X-1", "M87*", "Centaurus A"]
   },
   {
     "id": 264,
@@ -2412,7 +2412,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which fundamental force is responsible for radioactive decay?",
+    "question": "Which fundamental force is responsible for beta decay?",
     "correct_answer": "Weak nuclear force",
     "incorrect_answers": ["Strong nuclear force", "Electromagnetic force", "Gravitational force"]
   },
@@ -2421,7 +2421,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which layer of a star is visible from Earth?",
+    "question": "What is the visible surface of the Sun called?",
     "correct_answer": "Photosphere",
     "incorrect_answers": ["Chromosphere", "Corona", "Core"]
   },
@@ -2430,7 +2430,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What type of symmetry is found in starfish?",
+    "question": "What type of symmetry is found in adult starfish?",
     "correct_answer": "Radial symmetry",
     "incorrect_answers": ["Bilateral symmetry", "Spherical symmetry", "Asymmetry"]
   },
@@ -2441,7 +2441,7 @@
     "difficulty": "hard",
     "question": "Which organelle contains digestive enzymes used to break down waste?",
     "correct_answer": "Lysosome",
-    "incorrect_answers": ["Mitochondrion", "Centriole", "Vacuole"]
+    "incorrect_answers": ["Mitochondrion", "Centriole", "Ribosome"]
   },
   {
     "id": 270,
@@ -2458,7 +2458,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which scientist first proposed that atoms are indivisible spheres?",
+    "question": "Which scientist’s atomic theory of the early 1800s described atoms as tiny, indivisible particles?",
     "correct_answer": "John Dalton",
     "incorrect_answers": ["J.J. Thomson", "Ernest Rutherford", "Niels Bohr"]
   },
@@ -2476,9 +2476,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which gas is responsible for the blue color of Earth’s sky due to scattering?",
-    "correct_answer": "Nitrogen",
-    "incorrect_answers": ["Oxygen", "Carbon dioxide", "Hydrogen"]
+    "question": "What type of scattering makes the daytime sky look blue?",
+    "correct_answer": "Rayleigh scattering",
+    "incorrect_answers": ["Compton scattering", "Raman scattering", "Mie scattering"]
   },
   {
     "id": 274,
@@ -2487,7 +2487,7 @@
     "difficulty": "hard",
     "question": "What term describes the energy required to remove an electron from an atom?",
     "correct_answer": "Ionization energy",
-    "incorrect_answers": ["Electron affinity", "Electronegativity", "Binding energy"]
+    "incorrect_answers": ["Electron affinity", "Electronegativity", "Lattice energy"]
   },
   {
     "id": 275,
@@ -2539,9 +2539,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which planetary phenomenon occurs when a planet rotates in the opposite direction of its orbit?",
-    "correct_answer": "Retrograde rotation",
-    "incorrect_answers": ["Retrograde orbit", "Axial tilt", "Orbital resonance"]
+    "question": "What term describes the spin of a planet that turns in the opposite direction to its orbit?",
+    "correct_answer": "Retrograde",
+    "incorrect_answers": ["Prograde", "Synchronous", "Precessional"]
   },
 
   {
@@ -2558,9 +2558,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What mathematical relationship describes the inverse-square law of gravity?",
-    "correct_answer": "Force ∝ 1/distance²",
-    "incorrect_answers": ["Force ∝ distance", "Force ∝ mass²", "Force ∝ 1/distance"]
+    "question": "If the distance between two objects triples, what happens to the gravitational force between them?",
+    "correct_answer": "It drops to one-ninth",
+    "incorrect_answers": ["It drops to one-third", "It drops to one-sixth", "It drops to one-half"]
   },
   {
     "id": 283,
@@ -2612,7 +2612,7 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which scientific instrument is used to separate particles based on their mass and charge?",
+    "question": "Which lab instrument identifies substances by turning them into ions and sorting the ions?",
     "correct_answer": "Mass spectrometer",
     "incorrect_answers": ["Chromatograph", "Spectrophotometer", "Electron microscope"]
   },
@@ -2621,16 +2621,16 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which particle is exchanged between atoms during the formation of covalent bonds?",
-    "correct_answer": "Electrons",
-    "incorrect_answers": ["Protons", "Neutrons", "Positrons"]
+    "question": "How many electrons are shared in a double covalent bond?",
+    "correct_answer": "Four",
+    "incorrect_answers": ["Two", "Three", "Six"]
   },
   {
     "id": 290,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the region around a black hole from which nothing can escape?",
+    "question": "What is the boundary around a black hole beyond which nothing can escape called?",
     "correct_answer": "Event horizon",
     "incorrect_answers": ["Singularity", "Accretion disk", "Shadow zone"]
   },
@@ -2640,9 +2640,9 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which law describes the buoyant force exerted on an object immersed in fluid?",
-    "correct_answer": "Archimedes’ Law",
-    "incorrect_answers": ["Boyle’s Law", "Hooke’s Law", "Gauss’s Law"]
+    "question": "Which law says the stretch of a spring is proportional to the force applied to it?",
+    "correct_answer": "Hooke’s Law",
+    "incorrect_answers": ["Boyle’s Law", "Gauss’s Law", "Faraday’s Law"]
   },
   {
     "id": 292,
@@ -2667,18 +2667,18 @@
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which nuclear reaction powers the Sun?",
-    "correct_answer": "Nuclear fusion",
-    "incorrect_answers": ["Nuclear fission", "Radioactive decay", "Beta emission"]
+    "question": "Which fusion process produces most of the Sun’s energy?",
+    "correct_answer": "Proton-proton chain",
+    "incorrect_answers": ["CNO cycle", "Triple-alpha process", "Carbon burning"]
   },
   {
     "id": 295,
     "category": "Science",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What name is given to a substance that increases the rate of a reaction by lowering activation energy?",
-    "correct_answer": "Catalyst",
-    "incorrect_answers": ["Inhibitor", "Reactant", "Solvent"]
+    "question": "Which industrial process uses an iron catalyst to make ammonia from nitrogen and hydrogen?",
+    "correct_answer": "Haber process",
+    "incorrect_answers": ["Contact process", "Ostwald process", "Solvay process"]
   },
   {
     "id": 296,
@@ -2705,7 +2705,7 @@
     "difficulty": "hard",
     "question": "Which part of a chloroplast contains pigments that capture light energy?",
     "correct_answer": "Thylakoid membrane",
-    "incorrect_answers": ["Stroma", "Granum", "Outer membrane"]
+    "incorrect_answers": ["Stroma", "Intermembrane space", "Outer membrane"]
   },
   {
     "id": 299,
