@@ -26,7 +26,7 @@
     "difficulty": "easy",
     "question": "In 'The Office', what is the name of the company the employees work for?",
     "correct_answer": "Dunder Mifflin",
-    "incorrect_answers": ["Staples", "Sabre", "Vance Refrigeration"],
+    "incorrect_answers": ["Staples", "Initech", "Vance Refrigeration"],
     "release_year": 2005
   },
   {
@@ -44,9 +44,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "In 'The Office', who is known for the line 'Bears. Beets. Battlestar Galactica'?",
-    "correct_answer": "Jim (imitating Dwight)",
-    "incorrect_answers": ["Dwight", "Michael", "Andy"],
+    "question": "In 'The Office', who says 'Bears. Beets. Battlestar Galactica.' while imitating Dwight?",
+    "correct_answer": "Jim Halpert",
+    "incorrect_answers": ["Michael Scott", "Andy Bernard", "Ryan Howard"],
     "release_year": 2006
   },
   {
@@ -76,7 +76,7 @@
     "difficulty": "easy",
     "question": "In 'The Office', what is the name of Dwight’s cousin who lives on the beet farm?",
     "correct_answer": "Mose",
-    "incorrect_answers": ["Nate", "Zeke", "Clark"],
+    "incorrect_answers": ["Nate", "Gabe", "Clark"],
     "release_year": 2005
   },
   {
@@ -84,7 +84,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "In 'The Office', who is in the band 'Here Comes Treble'?",
+    "question": "In 'The Office', who sang in the college a cappella group 'Here Comes Treble'?",
     "correct_answer": "Andy Bernard",
     "incorrect_answers": ["Darryl Philbin", "Kevin Malone", "Ryan Howard"],
     "release_year": 2012
@@ -115,7 +115,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which character leads the group of kids in 'Stranger Things'?",
+    "question": "In 'Stranger Things', who is usually the Dungeon Master when the boys play Dungeons & Dragons?",
     "correct_answer": "Mike Wheeler",
     "incorrect_answers": ["Lucas Sinclair", "Dustin Henderson", "Will Byers"],
     "release_year": 2016
@@ -125,7 +125,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the name of the dark parallel dimension in 'Stranger Things'?",
+    "question": "What is the name of the dark, mirror version of Hawkins in 'Stranger Things'?",
     "correct_answer": "The Upside Down",
     "incorrect_answers": ["Shadow Realm", "Dark Zone", "Mind World"],
     "release_year": 2016
@@ -196,9 +196,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who controls the timeline in Marvel's 'Loki'?",
+    "question": "Which organization polices the Sacred Timeline in Marvel's 'Loki'?",
     "correct_answer": "The TVA",
-    "incorrect_answers": ["The TBA", "The Nexus Agency", "Time Masters"],
+    "incorrect_answers": ["S.W.O.R.D.", "The Nexus Agency", "The Time Masters"],
     "release_year": 2021
   },
 
@@ -207,7 +207,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which character in 'The Mandalorian' is known for never removing his helmet?",
+    "question": "Which character in 'The Mandalorian' follows a strict rule against showing his face without his helmet?",
     "correct_answer": "Din Djarin",
     "incorrect_answers": ["Bo-Katan", "Grogu", "Cara Dune"],
     "release_year": 2019
@@ -319,9 +319,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features the character SpongeBob SquarePants?",
-    "correct_answer": "SpongeBob SquarePants",
-    "incorrect_answers": ["The Fairly OddParents", "Adventure Time", "Steven Universe"],
+    "question": "What is the name of SpongeBob’s pet snail?",
+    "correct_answer": "Gary",
+    "incorrect_answers": ["Larry", "Sheldon", "Barnacle"],
     "release_year": 1999
   },
   {
@@ -360,9 +360,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the name of the yellow family in 'The Simpsons'?",
-    "correct_answer": "The Simpsons",
-    "incorrect_answers": ["The Flanders", "The Griffins", "The Marsh Family"],
+    "question": "In 'The Simpsons', what town does the family live in?",
+    "correct_answer": "Springfield",
+    "incorrect_answers": ["Quahog", "South Park", "Shelbyville"],
     "release_year": 1989
   },
   {
@@ -400,7 +400,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features Sherlock Holmes solving crimes in modern-day London?",
+    "question": "Which BBC drama stars Benedict Cumberbatch as a detective living at 221B Baker Street?",
     "correct_answer": "Sherlock",
     "incorrect_answers": ["Elementary", "Luther", "Broadchurch"],
     "release_year": 2010
@@ -441,9 +441,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features a character named The Mandalorian?",
-    "correct_answer": "The Mandalorian",
-    "incorrect_answers": ["Obi-Wan Kenobi", "Andor", "The Clone Wars"],
+    "question": "Which streaming service premiered 'The Mandalorian' on its U.S. launch day?",
+    "correct_answer": "Disney+",
+    "incorrect_answers": ["Netflix", "Hulu", "Prime Video"],
     "release_year": 2019
   },
   {
@@ -451,9 +451,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "In 'The Mandalorian', what is the name of Din Djarin’s ship?",
+    "question": "In 'The Mandalorian', what is the name of Din Djarin’s first ship?",
     "correct_answer": "The Razor Crest",
-    "incorrect_answers": ["The Ghost", "The Starfighter", "The Sandcrawler"],
+    "incorrect_answers": ["The Ghost", "The Millennium Falcon", "The Sandcrawler"],
     "release_year": 2019
   },
 
@@ -502,9 +502,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features a dysfunctional superhero family known as The Umbrella Academy?",
-    "correct_answer": "The Umbrella Academy",
-    "incorrect_answers": ["The Boys", "Doom Patrol", "X-Men"],
+    "question": "In 'The Umbrella Academy', how many children does Sir Reginald Hargreeves adopt?",
+    "correct_answer": "Seven",
+    "incorrect_answers": ["Four", "Ten", "Twelve"],
     "release_year": 2019
   },
 
@@ -513,9 +513,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the name of the fictional paper company in 'The Office'?",
-    "correct_answer": "Dunder Mifflin",
-    "incorrect_answers": ["Sabre", "Staples", "Apex Paper"],
+    "question": "In 'The Office', which HR representative does Michael Scott see as his enemy?",
+    "correct_answer": "Toby Flenderson",
+    "incorrect_answers": ["Oscar Martinez", "Stanley Hudson", "Creed Bratton"],
     "release_year": 2005
   },
   {
@@ -523,9 +523,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who is the main character in 'Doctor Who'?",
-    "correct_answer": "The Doctor",
-    "incorrect_answers": ["The Master", "River Song", "Jack Harkness"],
+    "question": "In 'Doctor Who', what is the name of the Doctor’s time machine?",
+    "correct_answer": "The TARDIS",
+    "incorrect_answers": ["The DeLorean", "The Waverider", "The Time Turner"],
     "release_year": 1963
   },
   {
@@ -596,7 +596,7 @@
     "difficulty": "easy",
     "question": "What color is Bart Simpson’s shirt?",
     "correct_answer": "Orange",
-    "incorrect_answers": ["Red", "Blue", "Yellow"],
+    "incorrect_answers": ["Green", "Blue", "Yellow"],
     "release_year": 1989
   },
   {
@@ -635,9 +635,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which character lives in a pineapple under the sea?",
-    "correct_answer": "SpongeBob SquarePants",
-    "incorrect_answers": ["Patrick Star", "Squidward", "Larry the Lobster"],
+    "question": "What is the name of the underwater city where SpongeBob lives?",
+    "correct_answer": "Bikini Bottom",
+    "incorrect_answers": ["Rock Bottom", "Atlantis", "New Kelp City"],
     "release_year": 1999
   },
   {
@@ -676,9 +676,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features the character Michael Scott?",
-    "correct_answer": "The Office",
-    "incorrect_answers": ["Community", "30 Rock", "Parks and Recreation"],
+    "question": "Which actor plays Michael Scott in the U.S. version of 'The Office'?",
+    "correct_answer": "Steve Carell",
+    "incorrect_answers": ["John Krasinski", "Rainn Wilson", "Ed Helms"],
     "release_year": 2005
   },
   {
@@ -708,7 +708,7 @@
     "difficulty": "easy",
     "question": "Which show stars Pedro Pascal as a bounty hunter?",
     "correct_answer": "The Mandalorian",
-    "incorrect_answers": ["Narcos", "Last of Us", "Obi-Wan"],
+    "incorrect_answers": ["Narcos", "The Last of Us", "Obi-Wan Kenobi"],
     "release_year": 2019
   },
 
@@ -717,7 +717,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the name of the school in 'Stranger Things'?",
+    "question": "What school do Mike, Dustin, Lucas and Will attend in Season 1 of 'Stranger Things'?",
     "correct_answer": "Hawkins Middle School",
     "incorrect_answers": ["Hawkins Prep", "Hawkins High Academy", "Midtown School"],
     "release_year": 2016
@@ -727,9 +727,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who does Leslie Knope work for in 'Parks and Recreation'?",
-    "correct_answer": "Pawnee Parks Department",
-    "incorrect_answers": ["Pawnee Police", "City Council", "Public Works"],
+    "question": "Who plays Leslie Knope in 'Parks and Recreation'?",
+    "correct_answer": "Amy Poehler",
+    "incorrect_answers": ["Tina Fey", "Aubrey Plaza", "Rashida Jones"],
     "release_year": 2009
   },
   {
@@ -737,9 +737,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who is the main detective in 'Sherlock'?",
-    "correct_answer": "Sherlock Holmes",
-    "incorrect_answers": ["John Watson", "Mycroft Holmes", "Moriarty"],
+    "question": "In 'Sherlock', who is Sherlock Holmes’s flatmate and crime-solving partner?",
+    "correct_answer": "Dr. John Watson",
+    "incorrect_answers": ["Mycroft Holmes", "Jim Moriarty", "Greg Lestrade"],
     "release_year": 2010
   },
   {
@@ -810,7 +810,7 @@
     "difficulty": "easy",
     "question": "In 'Stranger Things', which character is known for saying 'Friends don’t lie'?",
     "correct_answer": "Eleven",
-    "incorrect_answers": ["Mike", "Dustin", "Max"],
+    "incorrect_answers": ["Steve", "Dustin", "Max"],
     "release_year": 2016
   },
 
@@ -839,7 +839,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show stars a high-functioning sociopath detective?",
+    "question": "Which show’s detective calls himself a 'high-functioning sociopath'?",
     "correct_answer": "Sherlock",
     "incorrect_answers": ["Luther", "Elementary", "Mindhunter"],
     "release_year": 2010
@@ -890,9 +890,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features the character Eleven escaping from a lab?",
-    "correct_answer": "Stranger Things",
-    "incorrect_answers": ["The OA", "Dark", "Lost"],
+    "question": "In Season 1 of 'Stranger Things', what is the monster that takes Will Byers called?",
+    "correct_answer": "The Demogorgon",
+    "incorrect_answers": ["The Beholder", "The Hydra", "The Basilisk"],
     "release_year": 2016
   },
   {
@@ -924,16 +924,16 @@
     "question": "What is the name of the dragon in 'Game of Thrones' ridden by Daenerys?",
     "correct_answer": "Drogon",
     "incorrect_answers": ["Rhaegal", "Viserion", "Balerion"],
-    "release_year": 2014
+    "release_year": 2015
   },
   {
     "id": 92,
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features a scientific genius named Sheldon Cooper?",
-    "correct_answer": "The Big Bang Theory",
-    "incorrect_answers": ["Young Sheldon", "Community", "Scrubs"],
+    "question": "What word does Sheldon Cooper say after playing a joke in 'The Big Bang Theory'?",
+    "correct_answer": "Bazinga!",
+    "incorrect_answers": ["Gotcha!", "Eureka!", "Kaboom!"],
     "release_year": 2007
   },
   {
@@ -951,9 +951,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What kind of creature is Plankton in 'SpongeBob SquarePants'?",
-    "correct_answer": "A tiny plankton",
-    "incorrect_answers": ["A crab", "A fish", "A starfish"],
+    "question": "In 'SpongeBob SquarePants', what is Plankton always trying to steal?",
+    "correct_answer": "The Krabby Patty formula",
+    "incorrect_answers": ["Mr. Krabs’ money", "SpongeBob’s spatula", "Squidward’s clarinet"],
     "release_year": 1999
   },
   {
@@ -992,9 +992,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which show features a magical dog named Jake?",
-    "correct_answer": "Adventure Time",
-    "incorrect_answers": ["Gravity Falls", "Steven Universe", "Star vs. the Forces of Evil"],
+    "question": "In 'Adventure Time', which villain is known for kidnapping princesses?",
+    "correct_answer": "The Ice King",
+    "incorrect_answers": ["Marceline", "BMO", "Gunter"],
     "release_year": 2010
   },
   {
@@ -1004,7 +1004,7 @@
     "difficulty": "easy",
     "question": "Which show takes place in the fictional town of Pawnee?",
     "correct_answer": "Parks and Recreation",
-    "incorrect_answers": ["Scranton", "Quahog", "Stars Hollow"],
+    "incorrect_answers": ["The Office", "Family Guy", "Gilmore Girls"],
     "release_year": 2009
   },
   {
@@ -1022,7 +1022,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Stranger Things', what arcade game does Dustin love playing in Season 2?",
+    "question": "In 'Stranger Things' Season 2, on which arcade game does 'MADMAX' beat Dustin’s high score?",
     "correct_answer": "Dig Dug",
     "incorrect_answers": ["Pac-Man", "Galaga", "Asteroids"],
     "release_year": 2017
@@ -1032,7 +1032,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'The Office', what is the name of Angela's favorite cat?",
+    "question": "In 'The Office', which of Angela’s cats does Dwight put in the freezer?",
     "correct_answer": "Sprinkles",
     "incorrect_answers": ["Bandit", "Garbage", "Princess Lady"],
     "release_year": 2007
@@ -1042,9 +1042,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Breaking Bad', what is the name of Jesse Pinkman's first partner-in-crime before Walt?",
-    "correct_answer": "Krazy-8",
-    "incorrect_answers": ["Tuco", "Combo", "Badger"],
+    "question": "In the first episode of 'Breaking Bad', who is Jesse Pinkman’s partner and Krazy-8’s cousin?",
+    "correct_answer": "Emilio Koyama",
+    "incorrect_answers": ["Tuco Salamanca", "Combo", "Badger"],
     "release_year": 2008
   },
   {
@@ -1092,9 +1092,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character is known for creating illusions in Marvel's 'Loki'?",
-    "correct_answer": "Sylvie",
-    "incorrect_answers": ["Mobius", "Classic Loki", "Hunter B-15"],
+    "question": "In 'Loki', who conjures a giant illusion of Asgard to distract Alioth?",
+    "correct_answer": "Classic Loki",
+    "incorrect_answers": ["Sylvie", "Kid Loki", "Mobius"],
     "release_year": 2021
   },
   {
@@ -1112,7 +1112,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character becomes the new manager at Dunder Mifflin after Michael leaves?",
+    "question": "Who becomes the new Regional Manager at the start of Season 8 of 'The Office'?",
     "correct_answer": "Andy Bernard",
     "incorrect_answers": ["Jim Halpert", "Dwight Schrute", "Robert California"],
     "release_year": 2011
@@ -1123,7 +1123,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Parks and Recreation', what is Tom Haverford’s entertainment company called?",
+    "question": "In 'Parks and Recreation', what company does Tom Haverford start with Jean-Ralphio?",
     "correct_answer": "Entertainment 720",
     "incorrect_answers": ["Tom’s Tunes", "Haverford Media", "Pawnee Productions"],
     "release_year": 2011
@@ -1174,7 +1174,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Game of Thrones', who trains Arya in the art of sword fighting?",
+    "question": "In 'Game of Thrones', who is hired to teach Arya sword fighting in King’s Landing?",
     "correct_answer": "Syrio Forel",
     "incorrect_answers": ["Jaqen H’ghar", "Brienne of Tarth", "Sandor Clegane"],
     "release_year": 2011
@@ -1184,9 +1184,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character becomes director of the TVA in 'Loki'?",
-    "correct_answer": "Mobius",
-    "incorrect_answers": ["Hunter B-15", "Sylvie", "Ravonna"],
+    "question": "In 'Loki', which TVA judge is Mobius’s superior?",
+    "correct_answer": "Ravonna Renslayer",
+    "incorrect_answers": ["Hunter B-15", "Sylvie", "Miss Minutes"],
     "release_year": 2021
   },
   {
@@ -1204,9 +1204,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'The Office', what is the name of Creed’s blog?",
-    "correct_answer": "Creed Thoughts",
-    "incorrect_answers": ["Creed World", "The Creed Feed", "Scranton Speaks"],
+    "question": "In 'The Office', whose 'blog' is really just a Word document that Ryan set up?",
+    "correct_answer": "Creed Bratton",
+    "incorrect_answers": ["Kevin Malone", "Meredith Palmer", "Stanley Hudson"],
     "release_year": 2007
   },
   {
@@ -1214,9 +1214,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Avatar: The Last Airbender', what animal hybrid pulls the Earth King's carriage?",
+    "question": "In 'Avatar: The Last Airbender', what kind of animal is the Earth King’s pet, Bosco?",
     "correct_answer": "Bear",
-    "incorrect_answers": ["Platypus-bear", "Ostrich-horse", "Badgermole"],
+    "incorrect_answers": ["Platypus bear", "Ostrich horse", "Badgermole"],
     "release_year": 2006
   },
 
@@ -1225,9 +1225,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character in 'Stranger Things' loves ham radio equipment?",
-    "correct_answer": "Will Byers",
-    "incorrect_answers": ["Mike Wheeler", "Jonathan Byers", "Lucas Sinclair"],
+    "question": "In 'Stranger Things', which teacher encourages the boys’ interest in science?",
+    "correct_answer": "Mr. Clarke",
+    "incorrect_answers": ["Dr. Owens", "Bob Newby", "Principal Coleman"],
     "release_year": 2016
   },
   {
@@ -1245,7 +1245,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which 'The Office' character launches the Pyramid Scheme 'WUPHF.com'?",
+    "question": "Which 'The Office' character launches the website 'WUPHF.com'?",
     "correct_answer": "Ryan Howard",
     "incorrect_answers": ["Michael Scott", "Jim Halpert", "Dwight Schrute"],
        "release_year": 2010
@@ -1255,9 +1255,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Parks and Recreation', which animal constantly terrorizes Ron Swanson?",
-    "correct_answer": "The raccoon",
-    "incorrect_answers": ["A goose", "A squirrel", "A possum"],
+    "question": "In 'Parks and Recreation', what kind of animal is Pawnee’s beloved celebrity Li’l Sebastian?",
+    "correct_answer": "A miniature horse",
+    "incorrect_answers": ["A raccoon", "A goose", "A possum"],
     "release_year": 2009
   },
   {
@@ -1267,7 +1267,7 @@
     "difficulty": "medium",
     "question": "Which character in 'Avatar: The Last Airbender' can see using seismic sense?",
     "correct_answer": "Toph",
-    "incorrect_answers": ["Aang", "Sokka", "Ty Lee"],
+    "incorrect_answers": ["Katara", "Sokka", "Ty Lee"],
     "release_year": 2006
   },
 
@@ -1279,16 +1279,16 @@
     "question": "In 'Stranger Things', what does Steve work as in Season 3?",
     "correct_answer": "Scoops Ahoy employee",
     "incorrect_answers": ["Gas station worker", "Hardware clerk", "Record shop cashier"],
-    "release_year": 2017
+    "release_year": 2019
   },
   {
     "id": 127,
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'The Witcher', what is Geralt’s signature sword material?",
+    "question": "In 'The Witcher', which two metals are Geralt’s swords made of?",
     "correct_answer": "Steel and silver",
-    "incorrect_answers": ["Bronze and gold", "Titanium", "Cold iron"],
+    "incorrect_answers": ["Bronze and gold", "Titanium and iron", "Copper and steel"],
     "release_year": 2019
   },
   {
@@ -1296,9 +1296,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the fictional town where 'Gravity Falls' takes place?",
-    "correct_answer": "Gravity Falls, Oregon",
-    "incorrect_answers": ["Pioneer Hills", "Crescent Cove", "Maple Woods"],
+    "question": "In which U.S. state is the town of Gravity Falls located?",
+    "correct_answer": "Oregon",
+    "incorrect_answers": ["Washington", "Idaho", "Maine"],
     "release_year": 2012
   },
   {
@@ -1306,9 +1306,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which group is dedicated to protecting Mandalorian traditions?",
-    "correct_answer": "The Children of the Watch",
-    "incorrect_answers": ["The Night Owls", "The Death Watch", "The Crimson Dawn"],
+    "question": "In 'The Mandalorian' Season 2, which Jedi reveals that the Child’s name is Grogu?",
+    "correct_answer": "Ahsoka Tano",
+    "incorrect_answers": ["Luke Skywalker", "Obi-Wan Kenobi", "Ezra Bridger"],
     "release_year": 2020
   },
   {
@@ -1316,7 +1316,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which 'The Office' character created the 'Serenity by Jan' candle line?",
+    "question": "Which 'The Office' character starts a scented candle business?",
     "correct_answer": "Jan Levinson",
     "incorrect_answers": ["Angela Martin", "Phyllis Vance", "Pam Beesly"],
     "release_year": 2007
@@ -1327,9 +1327,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is Bo-Katan’s claim to leadership rooted in within 'The Mandalorian'?",
-    "correct_answer": "Mandalorian nobility",
-    "incorrect_answers": ["Clone Wars rank", "Darksaber ownership", "Jedi training"],
+    "question": "Which actress plays Bo-Katan Kryze in 'The Mandalorian'?",
+    "correct_answer": "Katee Sackhoff",
+    "incorrect_answers": ["Ming-Na Wen", "Rosario Dawson", "Gina Carano"],
     "release_year": 2020
   },
   {
@@ -1337,9 +1337,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which group does Aang join to stop the Fire Nation?",
-    "correct_answer": "Team Avatar",
-    "incorrect_answers": ["The White Lotus", "The Freedom Fighters", "The Dai Li"],
+    "question": "In 'Avatar: The Last Airbender', about how long was Aang frozen in the iceberg?",
+    "correct_answer": "100 years",
+    "incorrect_answers": ["10 years", "50 years", "1,000 years"],
     "release_year": 2005
   },
   {
@@ -1357,9 +1357,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who runs the pawn shop in 'Gravity Falls'?",
+    "question": "Who runs the Mystery Shack for most of 'Gravity Falls'?",
     "correct_answer": "Grunkle Stan",
-    "incorrect_answers": ["Soos", "Gideon", "Wendy"],
+    "incorrect_answers": ["Old Man McGucket", "Gideon", "Wendy"],
     "release_year": 2012
   },
   {
@@ -1367,9 +1367,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which hero team does Homelander lead?",
-    "correct_answer": "The Seven",
-    "incorrect_answers": ["The Guardians", "The Elite", "Vanguard"],
+    "question": "In 'The Boys', who leads the vigilante group that fights corrupt superheroes?",
+    "correct_answer": "Billy Butcher",
+    "incorrect_answers": ["Hughie Campbell", "Frenchie", "Mother’s Milk"],
     "release_year": 2019
   },
 
@@ -1378,9 +1378,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Rick and Morty', what store does Jerry work for in multiple timelines?",
-    "correct_answer": "The advertising agency",
-    "incorrect_answers": ["Best Buy", "Pewter City Ads", "Morningstar Marketing"],
+    "question": "In 'Rick and Morty', what kind of business does Jerry work for before he is fired?",
+    "correct_answer": "An advertising agency",
+    "incorrect_answers": ["An insurance company", "A bank", "A car dealership"],
     "release_year": 2013
   },
   {
@@ -1388,7 +1388,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character in 'Avatar' was once banished from the Fire Nation?",
+    "question": "Which character in 'Avatar' was banished from the Fire Nation by his own father?",
     "correct_answer": "Zuko",
     "incorrect_answers": ["Iroh", "Ozai", "Jeong Jeong"],
     "release_year": 2005
@@ -1418,7 +1418,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which TVA employee uses a jet ski metaphor for life?",
+    "question": "Which TVA employee in 'Loki' is fascinated by jet skis?",
     "correct_answer": "Mobius",
     "incorrect_answers": ["Hunter B-15", "O.B.", "He Who Remains"],
     "release_year": 2021
@@ -1449,7 +1449,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which animated show features a secret agent hamster named Perry?",
+    "question": "Which animated show features a secret agent platypus named Perry?",
     "correct_answer": "Phineas and Ferb",
     "incorrect_answers": ["Kim Possible", "Adventure Time", "Gumball"],
     "release_year": 2007
@@ -1459,9 +1459,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What job does Walter White take at the car wash?",
-    "correct_answer": "Car wash cashier",
-    "incorrect_answers": ["Mechanic", "Assistant manager", "Detailer"],
+    "question": "In 'Breaking Bad', where does Walter White work a second job at the start of the series?",
+    "correct_answer": "A car wash",
+    "incorrect_answers": ["A gas station", "A hardware store", "A pharmacy"],
     "release_year": 2008
   },
   {
@@ -1469,7 +1469,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which group leads Ba Sing Se’s secret police in 'Avatar'?",
+    "question": "What is the name of Ba Sing Se’s secret police in 'Avatar: The Last Airbender'?",
     "correct_answer": "The Dai Li",
     "incorrect_answers": ["The White Lotus", "The Freedom Fighters", "Earth Guard"],
     "release_year": 2006
@@ -1482,7 +1482,7 @@
     "difficulty": "medium",
     "question": "In 'Game of Thrones', which city is known for its fighting pits?",
     "correct_answer": "Meereen",
-    "incorrect_answers": ["Braavos", "Astapor", "King’s Landing"],
+    "incorrect_answers": ["Braavos", "Oldtown", "King’s Landing"],
     "release_year": 2015
   },
   {
@@ -1490,9 +1490,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who is the host of 'The Midnight Gospel' series?",
+    "question": "What is the name of the spacecaster who stars in 'The Midnight Gospel'?",
     "correct_answer": "Clancy",
-    "incorrect_answers": ["Duncan", "Barry", "Finn"],
+    "incorrect_answers": ["Steven", "Barry", "Finn"],
     "release_year": 2020
   },
   {
@@ -1520,7 +1520,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What organization secretly helps Aang during the war?",
+    "question": "What secret society does Iroh belong to in 'Avatar: The Last Airbender'?",
     "correct_answer": "The Order of the White Lotus",
     "incorrect_answers": ["The Rough Rhinos", "The Sun Warriors", "The Sandbenders"],
     "release_year": 2006
@@ -1531,7 +1531,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'The Mandalorian', who runs the planet Nevarro after the fall of the Empire?",
+    "question": "In 'The Mandalorian', who becomes the Magistrate of Nevarro?",
     "correct_answer": "Greef Karga",
     "incorrect_answers": ["Moff Gideon", "Bo-Katan", "Cara Dune"],
     "release_year": 2020
@@ -1543,7 +1543,7 @@
     "difficulty": "medium",
     "question": "Which show features the character Jesse Pinkman?",
     "correct_answer": "Breaking Bad",
-    "incorrect_answers": ["Better Call Saul", "Fargo", "Ozark"],
+    "incorrect_answers": ["Narcos", "Fargo", "Ozark"],
     "release_year": 2008
   },
   {
@@ -1551,9 +1551,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which sport does Troy Bolton excel in on 'High School Musical: The Series'?",
-    "correct_answer": "Basketball",
-    "incorrect_answers": ["Baseball", "Football", "Soccer"],
+    "question": "In 'High School Musical: The Musical: The Series', which role does Ricky play in the school show?",
+    "correct_answer": "Troy Bolton",
+    "incorrect_answers": ["Ryan Evans", "Chad Danforth", "Zeke Baylor"],
     "release_year": 2019
   },
   {
@@ -1561,9 +1561,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which rescue group is featured in 'Paw Patrol'?",
-    "correct_answer": "Paw Patrol",
-    "incorrect_answers": ["Rescue Pups", "Adventure Crew", "Patrol Squad"],
+    "question": "In 'Paw Patrol', what breed of dog is Chase?",
+    "correct_answer": "German Shepherd",
+    "incorrect_answers": ["Dalmatian", "Bulldog", "Labrador"],
     "release_year": 2013
   },
   {
@@ -1571,9 +1571,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character does NOT work at McKinley High in 'Glee'?",
-    "correct_answer": "Kurt Hummel",
-    "incorrect_answers": ["Will Schuester", "Sue Sylvester", "Emma Pillsbury"],
+    "question": "What is the name of McKinley High’s glee club in 'Glee'?",
+    "correct_answer": "New Directions",
+    "incorrect_answers": ["Vocal Adrenaline", "The Warblers", "Aural Intensity"],
     "release_year": 2009
   },
 
@@ -1584,7 +1584,7 @@
     "difficulty": "medium",
     "question": "Which law firm appears in 'Better Call Saul'?",
     "correct_answer": "Hamlin, Hamlin & McGill",
-    "incorrect_answers": ["Pearson Specter Litt", "Lockheart Gardner", "Crane, Poole & Schmidt"],
+    "incorrect_answers": ["Pearson Specter Litt", "Lockhart Gardner", "Crane, Poole & Schmidt"],
     "release_year": 2015
   },
   {
@@ -1592,9 +1592,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who is the ruler of the Upside Down in 'Stranger Things'?",
+    "question": "In 'Stranger Things' Season 4, which villain is revealed to be Henry Creel?",
     "correct_answer": "Vecna",
-    "incorrect_answers": ["The Mind Flayer", "The Demogorgon", "The Shadow Monster"],
+    "incorrect_answers": ["The Mind Flayer", "The Demogorgon", "Dr. Brenner"],
     "release_year": 2022
   },
   {
@@ -1612,7 +1612,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which dark sci-fi show focuses on parallel worlds in Germany?",
+    "question": "Which German Netflix series follows four families and time travel in the town of Winden?",
     "correct_answer": "Dark",
     "incorrect_answers": ["1899", "Black Mirror", "The Rain"],
     "release_year": 2017
@@ -1622,7 +1622,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who trains Sokka and Katara in waterbending culture?",
+    "question": "Who teaches Katara waterbending at the Northern Water Tribe?",
     "correct_answer": "Master Pakku",
     "incorrect_answers": ["Hama", "Suki", "Jeong Jeong"],
     "release_year": 2005
@@ -1643,9 +1643,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In 'Game of Thrones', who is the Three-Eyed Raven before Bran?",
-    "correct_answer": "Brynden Rivers",
-    "incorrect_answers": ["Maester Luwin", "Jojen Reed", "Max von Sydow"],
+    "question": "In 'Game of Thrones', what title does Bran take over from an old man who lives beneath a weirwood tree?",
+    "correct_answer": "The Three-Eyed Raven",
+    "incorrect_answers": ["The Night King", "The High Septon", "The King Beyond the Wall"],
     "release_year": 2014
   },
   {
@@ -1694,9 +1694,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What does Brenner call Eleven in 'Stranger Things'?",
-    "correct_answer": "My Child",
-    "incorrect_answers": ["The Lost One", "The Weapon", "008’s sister"],
+    "question": "What does Eleven call Dr. Brenner in 'Stranger Things'?",
+    "correct_answer": "Papa",
+    "incorrect_answers": ["Doc", "Boss", "Uncle"],
     "release_year": 2016
   },
   {
@@ -1714,9 +1714,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which Mandalorian clan does the Armorer belong to?",
-    "correct_answer": "The Tribe",
-    "incorrect_answers": ["The Night Owls", "Death Watch", "The Protectors"],
+    "question": "In 'The Mandalorian', which droid does Kuiil reprogram to protect the Child?",
+    "correct_answer": "IG-11",
+    "incorrect_answers": ["IG-88", "R5-D4", "Q9-0"],
     "release_year": 2019
   },
   {
@@ -1735,9 +1735,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Whose memories does Loki view when he visits the Time Theater?",
-    "correct_answer": "His own future",
-    "incorrect_answers": ["Thor's memories", "Mobius's memories", "He Who Remains' memories"],
+    "question": "Whose future does Loki watch in the TVA’s Time Theater?",
+    "correct_answer": "His own",
+    "incorrect_answers": ["Thor’s", "Mobius’s", "Sylvie’s"],
     "release_year": 2021
   },
   {
@@ -1775,7 +1775,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What color Lightning Bolt appears on The Flash’s suit?",
+    "question": "What color lightning bolt appears on The Flash’s suit?",
     "correct_answer": "Yellow",
     "incorrect_answers": ["Red", "Blue", "White"],
     "release_year": 2014
@@ -1786,7 +1786,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Where does 'Stranger Things' Season 4 feature a major storyline?",
+    "question": "In 'Stranger Things' Season 4, which state have the Byers family and Eleven moved to?",
     "correct_answer": "California",
     "incorrect_answers": ["Texas", "Florida", "Oregon"],
     "release_year": 2022
@@ -1796,9 +1796,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What kind of store does Ruth Langmore work at in 'Ozark'?",
-    "correct_answer": "Strip club",
-    "incorrect_answers": ["Grocery store", "Hardware store", "Diner"],
+    "question": "In 'Ozark', what crime does Marty Byrde commit for a drug cartel?",
+    "correct_answer": "Money laundering",
+    "incorrect_answers": ["Art theft", "Car theft", "Identity theft"],
     "release_year": 2017
   },
   {
@@ -1816,7 +1816,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character in The Boys possesses superhuman strength and healing despite never speaking?",
+    "question": "Which member of Butcher’s team in 'The Boys' has superhuman strength and rapid healing?",
     "correct_answer": "Kimiko",
     "incorrect_answers": ["Starlight", "Queen Maeve", "Stormfront"],
     "release_year": 2019
@@ -1837,9 +1837,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which show features a TVA variant known as Classic Loki?",
-    "correct_answer": "Loki",
-    "incorrect_answers": ["WandaVision", "Hawkeye", "Moon Knight"],
+    "question": "In 'Loki', what is the name of the TVA’s animated clock mascot?",
+    "correct_answer": "Miss Minutes",
+    "incorrect_answers": ["Madam Midnight", "Tick-Tock", "Lady Timely"],
     "release_year": 2021
   },
   {
@@ -1867,9 +1867,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which sitcom focuses on an eccentric group of scientists?",
-    "correct_answer": "The Big Bang Theory",
-    "incorrect_answers": ["Community", "Scrubs", "The IT Crowd"],
+    "question": "In 'The Big Bang Theory', at which university do Sheldon and Leonard work?",
+    "correct_answer": "Caltech",
+    "incorrect_answers": ["MIT", "Stanford", "Harvard"],
     "release_year": 2007
   },
   {
@@ -1930,7 +1930,7 @@
     "difficulty": "medium",
     "question": "In 'House', what instrument does Dr. House play?",
     "correct_answer": "Piano",
-    "incorrect_answers": ["Guitar", "Violin", "Saxophone"],
+    "incorrect_answers": ["Cello", "Violin", "Saxophone"],
     "release_year": 2004
   },
 
@@ -1949,9 +1949,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the name of Michael’s paper company in 'The Office'?",
-    "correct_answer": "The Michael Scott Paper Company",
-    "incorrect_answers": ["Scott’s Tots", "Regional Paper Supply", "Scranton Paper Co."],
+    "question": "Which two coworkers join Michael Scott when he starts his own paper company?",
+    "correct_answer": "Pam and Ryan",
+    "incorrect_answers": ["Jim and Dwight", "Kevin and Oscar", "Andy and Kelly"],
     "release_year": 2009
   },
   {
@@ -1969,9 +1969,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which show features a schoolteacher who becomes a criminal mastermind?",
-    "correct_answer": "Breaking Bad",
-    "incorrect_answers": ["Barry", "Ozark", "Narcos"],
+    "question": "What alias does Walter White use in the drug trade in 'Breaking Bad'?",
+    "correct_answer": "Heisenberg",
+    "incorrect_answers": ["Oppenheimer", "Schrödinger", "Einstein"],
     "release_year": 2008
   },
   {
@@ -1979,9 +1979,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What species is Grogu confirmed to be?",
-    "correct_answer": "Unknown",
-    "incorrect_answers": ["Yoda’s species", "Dwarf Jedi", "Elderling"],
+    "question": "About how old is Grogu when Din Djarin finds him in 'The Mandalorian'?",
+    "correct_answer": "50 years old",
+    "incorrect_answers": ["5 years old", "100 years old", "500 years old"],
     "release_year": 2019
   },
 
@@ -1990,9 +1990,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Where does the TVA operate outside of?",
-    "correct_answer": "The Sacred Timeline",
-    "incorrect_answers": ["The Quantum Realm", "The Outer Void", "The Nexus Path"],
+    "question": "What does 'TVA' stand for in Marvel’s 'Loki'?",
+    "correct_answer": "Time Variance Authority",
+    "incorrect_answers": ["Temporal Variant Agency", "Timeline Verification Authority", "Time Vortex Alliance"],
     "release_year": 2021
   },
   {
@@ -2020,9 +2020,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character runs the Vought crime analytics division in 'The Boys'?",
-    "correct_answer": "Ashley Barrett",
-    "incorrect_answers": ["Hughie Campbell", "Frenchie", "Deep"],
+    "question": "In 'The Boys', which superhero accidentally kills Hughie’s girlfriend, Robin?",
+    "correct_answer": "A-Train",
+    "incorrect_answers": ["The Deep", "Translucent", "Black Noir"],
     "release_year": 2019
   },
   {
@@ -2030,9 +2030,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which character in 'Avatar' becomes a Kyoshi Warrior?",
-    "correct_answer": "Sokka",
-    "incorrect_answers": ["Aang", "Zuko", "Suki"],
+    "question": "In 'Avatar: The Last Airbender', who disguises herself as a Kyoshi Warrior to sneak into Ba Sing Se?",
+    "correct_answer": "Azula",
+    "incorrect_answers": ["Katara", "Toph", "June"],
     "release_year": 2006
   },
   {
@@ -2050,9 +2050,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which group controls the Undercity of Ba Sing Se in 'Avatar: The Last Airbender'?",
-    "correct_answer": "The Dai Li",
-    "incorrect_answers": ["The Rough Rhinos", "The White Lotus", "The Yu Dao Militia"],
+    "question": "In 'Avatar: The Last Airbender', the Dai Li’s secret facility is hidden under which lake?",
+    "correct_answer": "Lake Laogai",
+    "incorrect_answers": ["Lake Gaoling", "Lake Senlin", "Lake Makapu"],
     "release_year": 2006
   },
   {
@@ -2070,9 +2070,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'Game of Thrones', who commands the Unsullied before Daenerys?",
+    "question": "In 'Game of Thrones', which slave master trades the Unsullied to Daenerys?",
     "correct_answer": "Kraznys mo Nakloz",
-    "incorrect_answers": ["Grey Worm", "Daario Naharis", "Missandei"],
+    "incorrect_answers": ["Grey Worm", "Daario Naharis", "Hizdahr zo Loraq"],
     "release_year": 2013
   },
   {
@@ -2091,9 +2091,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the supernatural map Ford Pines creates in 'Gravity Falls'?",
-    "correct_answer": "The Shapeshifter Map",
-    "incorrect_answers": ["The Cipher Map", "Journal Index", "Pines Cartograph"],
+    "question": "In 'Gravity Falls', which secret society erases townspeople’s memories of the strange things they see?",
+    "correct_answer": "The Society of the Blind Eye",
+    "incorrect_answers": ["The Order of the Cipher", "The Pines Circle", "The Brotherhood of the Gnomes"],
     "release_year": 2014
   },
   {
@@ -2101,9 +2101,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'The Mandalorian', what is the name of the creature that attacks during the Mudhorn trial?",
-    "correct_answer": "Mudhorn",
-    "incorrect_answers": ["Rancor", "Blurrg", "Krayt Beast"],
+    "question": "In 'The Mandalorian', what must Din Djarin bring the Jawas to get his stolen ship parts back?",
+    "correct_answer": "A mudhorn egg",
+    "incorrect_answers": ["A krayt dragon pearl", "A bar of beskar", "A blurrg saddle"],
     "release_year": 2019
   },
   {
@@ -2111,9 +2111,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which division of the TVA analyzes timelines for branching events?",
-    "correct_answer": "The Temporal Analysis Department",
-    "incorrect_answers": ["The Chronal Bureau", "The Variant Watch Unit", "Reality Integrity Division"],
+    "question": "In 'Loki', what did Kid Loki do to create his nexus event?",
+    "correct_answer": "He killed Thor",
+    "incorrect_answers": ["He stole the Tesseract", "He freed Surtur", "He became king of Asgard"],
     "release_year": 2021
   },
   {
@@ -2121,7 +2121,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who leads the clandestine freedom movement known as 'The Resistance' in 'The Handmaid’s Tale'?",
+    "question": "What is the name of the underground resistance network in 'The Handmaid’s Tale'?",
     "correct_answer": "Mayday",
     "incorrect_answers": ["Gilead Watch", "The Lanterns", "New Eden"],
     "release_year": 2017
@@ -2142,9 +2142,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the true identity of the ruler known as the 'Dark One' in 'Wheel of Time'?",
+    "question": "What is the true name of the Dark One in 'The Wheel of Time'?",
     "correct_answer": "Shai'tan",
-    "incorrect_answers": ["Ishamael", "Lews Therin", "The Forsaken"],
+    "incorrect_answers": ["Ishamael", "Lews Therin", "Rahvin"],
     "release_year": 2021
   },
   {
@@ -2154,7 +2154,7 @@
     "difficulty": "hard",
     "question": "Which creature is responsible for the tunnel network in 'Stranger Things' Season 2?",
     "correct_answer": "The Mind Flayer",
-    "incorrect_answers": ["The Demogorgon", "Vecna", "The Creeper"],
+    "incorrect_answers": ["The Demogorgon", "The Thessalhydra", "The Creeper"],
     "release_year": 2017
   },
   {
@@ -2162,9 +2162,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which city does the Fire Nation conquer that forces Aang into hiding in 'Avatar: The Last Airbender'?",
-    "correct_answer": "The Southern Air Temple",
-    "incorrect_answers": ["The Northern Air Temple", "Omashu", "Ba Sing Se"],
+    "question": "In 'Avatar: The Last Airbender', which city is ruled by Aang’s old friend King Bumi?",
+    "correct_answer": "Omashu",
+    "incorrect_answers": ["Ba Sing Se", "Gaoling", "Yu Dao"],
     "release_year": 2005
   },
   {
@@ -2182,9 +2182,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the material used to forge weapons in 'The Witcher'?",
-    "correct_answer": "Meteorite iron",
-    "incorrect_answers": ["Wyvern steel", "Deep ore", "Runestone alloy"],
+    "question": "In 'The Witcher', Ciri is the crown princess of which kingdom?",
+    "correct_answer": "Cintra",
+    "incorrect_answers": ["Nilfgaard", "Redania", "Temeria"],
     "release_year": 2019
   },
 
@@ -2193,9 +2193,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'Better Call Saul', what type of law does Chuck believe Jimmy is unfit to practice?",
+    "question": "In 'Better Call Saul', which area of law does Jimmy McGill build a practice around in Season 1?",
     "correct_answer": "Elder law",
-    "incorrect_answers": ["Corporate law", "Criminal defense", "Civil litigation"],
+    "incorrect_answers": ["Corporate law", "Tax law", "Divorce law"],
     "release_year": 2015
   },
   {
@@ -2223,9 +2223,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who built the first portal gun in 'Rick and Morty'?",
-    "correct_answer": "Rick Sanchez",
-    "incorrect_answers": ["Morty Smith", "Evil Rick", "President Morty"],
+    "question": "In 'Rick and Morty', what is the dimension designation of the show’s main Rick?",
+    "correct_answer": "C-137",
+    "incorrect_answers": ["D-99", "B-212", "X-401"],
     "release_year": 2014
   },
   {
@@ -2233,9 +2233,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Fire Nation general leads the drill attack on Ba Sing Se?",
-    "correct_answer": "General Sung",
-    "incorrect_answers": ["General Zhao", "General Iroh", "General P’eng"],
+    "question": "In 'Avatar: The Last Airbender', which game does Iroh use to signal the Order of the White Lotus?",
+    "correct_answer": "Pai Sho",
+    "incorrect_answers": ["Mahjong", "Go", "Xiangqi"],
     "release_year": 2006
   },
 
@@ -2244,9 +2244,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'Game of Thrones', what metal is believed to kill White Walkers aside from Valyrian steel?",
+    "question": "In 'Game of Thrones', what material can kill White Walkers besides Valyrian steel?",
     "correct_answer": "Dragonglass",
-    "incorrect_answers": ["Duskmetal", "Cold iron", "Obsidian steel"],
+    "incorrect_answers": ["Weirwood", "Cold iron", "Castle-forged steel"],
     "release_year": 2013
   },
   {
@@ -2264,19 +2264,19 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which organization created the Clones in 'Star Wars: The Clone Wars'?",
-    "correct_answer": "Kaminoan cloners",
-    "incorrect_answers": ["The Republic", "The Jedi Council", "The CIS"],
-    "release_year": 2002
+    "question": "Cloners from which planet created the Republic’s army in 'Star Wars: The Clone Wars'?",
+    "correct_answer": "Kamino",
+    "incorrect_answers": ["Geonosis", "Coruscant", "Mandalore"],
+    "release_year": 2008
   },
   {
     "id": 224,
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In the TVA, what term refers to a timeline that branches beyond repair?",
-    "correct_answer": "A Multiversal War Timeline",
-    "incorrect_answers": ["A Broken Thread", "A Terminal Branch", "A Lost Stream"],
+    "question": "In 'Loki', on which doomed moon are Loki and Sylvie stranded?",
+    "correct_answer": "Lamentis-1",
+    "incorrect_answers": ["Titan", "Morag", "Vormir"],
     "release_year": 2021
   },
   {
@@ -2295,9 +2295,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What name is given to the extra-dimensional parasites in 'Rick and Morty'?",
-    "correct_answer": "Memory parasites",
-    "incorrect_answers": ["Thought leeches", "Mind clones", "Dream invaders"],
+    "question": "In the 'Rick and Morty' episode 'Total Rickall', what do the alien parasites plant in people’s minds?",
+    "correct_answer": "Fake memories",
+    "incorrect_answers": ["Nightmares", "Secret commands", "Alien languages"],
     "release_year": 2015
   },
   {
@@ -2305,7 +2305,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which elite Fire Nation unit wears blue, flame-resistant armor?",
+    "question": "In 'Avatar: The Last Airbender', which elite marksmen capture Aang for Admiral Zhao?",
     "correct_answer": "The Yuyan Archers",
     "incorrect_answers": ["The Rough Rhinos", "The Sun Warriors", "The Fire Elite"],
     "release_year": 2005
@@ -2315,9 +2315,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'The Boys', which substance can weaken Homelander?",
-    "correct_answer": "None confirmed",
-    "incorrect_answers": ["Temp V overdose", "Radiation", "Starlight energy"],
+    "question": "In 'The Boys', under what name was Stormfront a superhero in earlier decades?",
+    "correct_answer": "Liberty",
+    "incorrect_answers": ["Victory", "Lady Justice", "Crimson Countess"],
     "release_year": 2020
   },
   {
@@ -2325,9 +2325,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What ancient creature slumbers beneath the Earth Kingdom in 'Avatar'?",
-    "correct_answer": "The Library’s Knowledge Spirit, Wan Shi Tong",
-    "incorrect_answers": ["The First Lion Turtle", "The Earth Dragon", "The Badgermole King"],
+    "question": "In 'Avatar: The Last Airbender', what fighting name does Toph use in underground earthbending matches?",
+    "correct_answer": "The Blind Bandit",
+    "incorrect_answers": ["The Boulder", "The Hippo", "The Gecko"],
     "release_year": 2006
   },
   {
@@ -2337,7 +2337,7 @@
     "difficulty": "hard",
     "question": "In 'Game of Thrones', who leads the mercenary company known as the Second Sons?",
     "correct_answer": "Daario Naharis",
-    "incorrect_answers": ["Jorah Mormont", "Bronn", "The Titan’s Bastard"],
+    "incorrect_answers": ["Jorah Mormont", "Bronn", "Euron Greyjoy"],
     "release_year": 2013
   },
 
@@ -2346,7 +2346,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who was Aang's predecessor as the Avatar?",
+    "question": "Which past Avatar was a childhood friend of Fire Lord Sozin?",
     "correct_answer": "Avatar Roku",
     "incorrect_answers": ["Avatar Kyoshi", "Avatar Yangchen", "Avatar Kuruk"],
     "release_year": 2005
@@ -2366,9 +2366,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'Breaking Bad', what alias does Walt use when dealing with Gus?",
-    "correct_answer": "Heisenberg",
-    "incorrect_answers": ["Mr. Lambert", "The Cook", "Blue Sky"],
+    "question": "Under what street name is Walter White’s meth sold in 'Breaking Bad'?",
+    "correct_answer": "Blue Sky",
+    "incorrect_answers": ["Cloud Nine", "Ice Storm", "Desert Snow"],
     "release_year": 2009
   },
   {
@@ -2397,9 +2397,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who is the ancient Firebender who teaches Zuko and Aang the true meaning of firebending?",
-    "correct_answer": "The Sun Warriors",
-    "incorrect_answers": ["The Dragon Council", "The Ember Sages", "The White Lotus"],
+    "question": "What are the names of the two dragons who teach Aang and Zuko the true meaning of firebending?",
+    "correct_answer": "Ran and Shaw",
+    "incorrect_answers": ["Tui and La", "Lo and Li", "Druk and Fang"],
     "release_year": 2007
   },
   {
@@ -2407,7 +2407,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Heretic leads a family of witch-vampires in 'The Vampire Diaries'?",
+    "question": "Which vampire leads the Heretics, a group of witch-vampire hybrids, in 'The Vampire Diaries'?",
     "correct_answer": "Lily Salvatore",
     "incorrect_answers": ["Esther Mikaelson", "Qetsiyah", "Amara"],
     "release_year": 2015
@@ -2437,9 +2437,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'Stranger Things', what symbolic object does Max use during critical emotional moments?",
-    "correct_answer": "Her Walkman",
-    "incorrect_answers": ["Her journal", "Her skateboard", "Her necklace"],
+    "question": "In 'Stranger Things' Season 4, which Kate Bush song helps save Max from Vecna?",
+    "correct_answer": "Running Up That Hill",
+    "incorrect_answers": ["Wuthering Heights", "Babooshka", "Cloudbusting"],
     "release_year": 2022
   },
 
@@ -2458,9 +2458,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which corporation funds the Hawkins National Laboratory?",
-    "correct_answer": "The U.S. Department of Energy",
-    "incorrect_answers": ["CIA", "DARPA", "NASA"],
+    "question": "Which U.S. government department runs Hawkins National Laboratory in 'Stranger Things'?",
+    "correct_answer": "The Department of Energy",
+    "incorrect_answers": ["The Department of Defense", "NASA", "The FBI"],
     "release_year": 2016
   },
   {
@@ -2468,9 +2468,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the official name of the magical glyphs used in 'The Owl House'?",
-    "correct_answer": "Wild magic glyphs",
-    "incorrect_answers": ["Hex scripts", "Elemental runes", "Coven glyphs"],
+    "question": "Who voices King in 'The Owl House'?",
+    "correct_answer": "Alex Hirsch",
+    "incorrect_answers": ["Justin Roiland", "Pendleton Ward", "Daron Nefcy"],
     "release_year": 2020
   },
   {
@@ -2478,9 +2478,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which character founded the Red Lotus in 'The Legend of Korra'?",
+    "question": "Who leads the Red Lotus when it tries to capture Korra in 'The Legend of Korra'?",
     "correct_answer": "Zaheer",
-    "incorrect_answers": ["Amon", "Unalaq", "Hiroshi Sato"],
+    "incorrect_answers": ["Amon", "Kuvira", "Hiroshi Sato"],
     "release_year": 2014
   },
   {
@@ -2499,9 +2499,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which US state is the Byers family originally from?",
-    "correct_answer": "Indiana",
-    "incorrect_answers": ["Maine", "Ohio", "Illinois"],
+    "question": "What was the original working title of 'Stranger Things'?",
+    "correct_answer": "Montauk",
+    "incorrect_answers": ["Hawkins", "The Gate", "Mirkwood"],
     "release_year": 2016
   },
   {
@@ -2509,9 +2509,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the energy source used to power TVA equipment?",
-    "correct_answer": "Temporal aura signatures",
-    "incorrect_answers": ["Quantum cores", "Time crystals", "Nexus energy"],
+    "question": "In 'Loki', who is revealed to be the real power behind the TVA?",
+    "correct_answer": "He Who Remains",
+    "incorrect_answers": ["The Time-Keepers", "Ravonna Renslayer", "Alioth"],
     "release_year": 2021
   },
   {
@@ -2529,9 +2529,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'Sherlock', what is the name of the covert British intelligence organization associated with Mycroft?",
-    "correct_answer": "MI6",
-    "incorrect_answers": ["The Shadow Bureau", "MI0", "The East Wind Unit"],
+    "question": "In which 2012 'Sherlock' episode does Sherlock Holmes appear to jump to his death?",
+    "correct_answer": "The Reichenbach Fall",
+    "incorrect_answers": ["A Scandal in Belgravia", "The Hounds of Baskerville", "The Great Game"],
     "release_year": 2012
   },
   {
@@ -2550,9 +2550,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which monster resides in the spirit library during 'Avatar: The Last Airbender'?",
+    "question": "Which spirit guards the great library in 'Avatar: The Last Airbender'?",
     "correct_answer": "Wan Shi Tong",
-    "incorrect_answers": ["Hei Bai", "Ko the Face Stealer", "The Painted Lady"],
+    "incorrect_answers": ["Hei Bai", "Koh the Face Stealer", "The Painted Lady"],
     "release_year": 2006
   },
   {
@@ -2560,9 +2560,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the primary export of Mandalore before its fall?",
+    "question": "In 'The Mandalorian', what rare metal is used to make Mandalorian armor?",
     "correct_answer": "Beskar",
-    "incorrect_answers": ["Spice", "Hyperfuel", "Starship parts"],
+    "incorrect_answers": ["Durasteel", "Cortosis", "Carbonite"],
     "release_year": 2019
   },
   {
@@ -2570,9 +2570,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which character survives the 'Button House' haunting in 'Ghosts'?",
+    "question": "In the British sitcom 'Ghosts', who can see Button House’s ghosts after a near-death fall?",
     "correct_answer": "Alison",
-    "incorrect_answers": ["Mike", "Mary", "Thomas"],
+    "incorrect_answers": ["Mike", "Barclay", "Fiona"],
     "release_year": 2019
   },
   {
@@ -2580,9 +2580,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What powerful magical artifact does Eda steal in 'The Owl House'?",
-    "correct_answer": "The King's Crown",
-    "incorrect_answers": ["Titan's Heart", "The Emperor's Seal", "Glyph Codex"],
+    "question": "In 'The Owl House', who placed the curse on Eda?",
+    "correct_answer": "Lilith",
+    "incorrect_answers": ["Emperor Belos", "Kikimora", "Principal Bump"],
     "release_year": 2020
   },
   {
@@ -2601,9 +2601,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who is the mythical founder of the Firebender nation according to the Sun Warriors?",
-    "correct_answer": "The First People of the Sun",
-    "incorrect_answers": ["Roku’s Line", "The Dragon Elders", "The Golden Tribe"],
+    "question": "In 'Avatar: The Last Airbender', which sword master trains Sokka?",
+    "correct_answer": "Piandao",
+    "incorrect_answers": ["Jeong Jeong", "Pakku", "Long Feng"],
     "release_year": 2007
   },
   {
@@ -2611,9 +2611,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which alien race builds biological mechs known as Jaeger mimics in 'Pacific Rim: The Black'?",
+    "question": "In the world of 'Pacific Rim: The Black', which alien race created the Kaiju?",
     "correct_answer": "The Precursors",
-    "incorrect_answers": ["Kaiju Lords", "Terraformers", "Neural Beasts"],
+    "incorrect_answers": ["The Overlords", "The Terraformers", "The Neural Beasts"],
     "release_year": 2021
   },
   {
@@ -2621,8 +2621,8 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'The Mandalorian', which creature nearly kills Mando on Maldo Kreis?",
-    "correct_answer": "Ravinek",
+    "question": "In the first episode of 'The Mandalorian', which creature bursts through the ice on Pagodon and attacks Mando and his bounty?",
+    "correct_answer": "Ravinak",
     "incorrect_answers": ["Mudhorn", "Krayt Dragon", "Blurrg"],
     "release_year": 2019
   },
@@ -2631,9 +2631,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What weapon does Azula use during her duel with Zuko in 'Avatar'?",
-    "correct_answer": "Blue fire",
-    "incorrect_answers": ["Dragon flame", "Lightning dagger", "Phoenix flame"],
+    "question": "In the final Agni Kai of 'Avatar: The Last Airbender', who does Azula aim her lightning at to trick Zuko?",
+    "correct_answer": "Katara",
+    "incorrect_answers": ["Aang", "Iroh", "Sokka"],
     "release_year": 2008
   },
   {
@@ -2641,7 +2641,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which villain is responsible for Project MKUltra in 'Stranger Things'?",
+    "question": "Which scientist runs the secret experiments on children at Hawkins Lab in 'Stranger Things'?",
     "correct_answer": "Dr. Brenner",
     "incorrect_answers": ["Dr. Owens", "Dr. Samuels", "Mr. Clarke"],
     "release_year": 2016
@@ -2662,9 +2662,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What rare magical status does Luz possess in 'The Owl House'?",
-    "correct_answer": "Wild magic practitioner",
-    "incorrect_answers": ["Glyphborn", "Light mage", "Non-coven witch"],
+    "question": "In 'The Owl House', what is the name of Eda’s owl palisman?",
+    "correct_answer": "Owlbert",
+    "incorrect_answers": ["Flapjack", "Hooty", "Stringbean"],
     "release_year": 2020
   },
   {
@@ -2672,9 +2672,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which species created the Protoculture in 'Robotech'?",
-    "correct_answer": "The Invid",
-    "incorrect_answers": ["The Zentraedi", "The Masters", "The Robotech Elders"],
+    "question": "In 'Robotech', which scientist is known as the father of Protoculture?",
+    "correct_answer": "Zor",
+    "incorrect_answers": ["Dr. Lang", "Breetai", "Khyron"],
     "release_year": 1985
   },
   {
@@ -2684,7 +2684,7 @@
     "difficulty": "hard",
     "question": "In 'Lost', what number sequence appears repeatedly throughout the show?",
     "correct_answer": "4, 8, 15, 16, 23, 42",
-    "incorrect_answers": ["3, 7, 12, 19, 24", "1, 2, 5, 11, 20", "6, 10, 14, 21, 29"],
+    "incorrect_answers": ["3, 7, 12, 19, 24, 38", "1, 2, 5, 11, 20, 37", "6, 10, 14, 21, 29, 45"],
     "release_year": 2004
   },
   {
@@ -2692,9 +2692,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the gang of child thieves in 'Avatar: The Last Airbender'?",
+    "question": "What is the name of the band of young rebels led by Jet in 'Avatar: The Last Airbender'?",
     "correct_answer": "The Freedom Fighters",
-    "incorrect_answers": ["The Foggy Swamp Tribe", "The Rough Rhinos", "The Jetliners"],
+    "incorrect_answers": ["The Foggy Swamp Tribe", "The Rough Rhinos", "The Yuyan Archers"],
     "release_year": 2005
   },
 
@@ -2703,9 +2703,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which cult worships the Titan in 'The Owl House'?",
-    "correct_answer": "The Emperor’s Coven",
-    "incorrect_answers": ["The Titan’s Hand", "The Eternal Flame Cult", "The Wild Coven"],
+    "question": "Which school of magic does Luz attend in 'The Owl House'?",
+    "correct_answer": "Hexside",
+    "incorrect_answers": ["Glandus High", "Grimwood Academy", "Nevermore"],
     "release_year": 2020
   },
   {
@@ -2713,9 +2713,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What material can block bending in 'Avatar: The Last Airbender'?",
-    "correct_answer": "Platinum",
-    "incorrect_answers": ["Copper", "Obsidian", "Spirit Stone"],
+    "question": "In 'Avatar: The Last Airbender', who forces Katara to learn bloodbending?",
+    "correct_answer": "Hama",
+    "incorrect_answers": ["Kanna", "Yugoda", "Ursa"],
     "release_year": 2008
   },
   {
@@ -2723,9 +2723,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which character in 'The Boys' infiltrates Vought as an analyst?",
-    "correct_answer": "Hughie Campbell",
-    "incorrect_answers": ["Mother’s Milk", "Frenchie", "Stan Edgar"],
+    "question": "In 'The Boys', what is the real name of the superhero A-Train?",
+    "correct_answer": "Reggie Franklin",
+    "incorrect_answers": ["Kevin Moskowitz", "Marvin Milk", "Earving"],
     "release_year": 2019
   },
   {
@@ -2743,9 +2743,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What corrupted timeline region is known as 'The Void' in the TVA?",
-    "correct_answer": "The end of time where pruned matter accumulates",
-    "incorrect_answers": ["A broken timeline loop", "A nexus rupture zone", "A forbidden branch domain"],
+    "question": "In 'Loki', where do people pruned by the TVA end up?",
+    "correct_answer": "The Void",
+    "incorrect_answers": ["The Quantum Realm", "The Time Theater", "The Dark Dimension"],
     "release_year": 2021
   },
 
@@ -2774,7 +2774,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who is the last surviving human host of the Fleetwood Program in 'The Expanse'?",
+    "question": "In 'The Expanse', which missing woman is Detective Miller hired to find?",
     "correct_answer": "Julie Mao",
     "incorrect_answers": ["Clarissa Mao", "Bobbie Draper", "Drummer"],
     "release_year": 2015
@@ -2784,9 +2784,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What does Vecna feed on emotionally in 'Stranger Things'?",
-    "correct_answer": "Trauma",
-    "incorrect_answers": ["Fear", "Anger", "Loneliness"],
+    "question": "In 'Stranger Things' Season 4, which object appears in the visions of Vecna’s victims?",
+    "correct_answer": "A grandfather clock",
+    "incorrect_answers": ["A music box", "A rotary phone", "A cracked mirror"],
     "release_year": 2022
   },
   {
@@ -2794,7 +2794,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What mystical creature do the Sun Warriors train with?",
+    "question": "What supposedly extinct creatures still live among the Sun Warriors in 'Avatar: The Last Airbender'?",
     "correct_answer": "Dragons",
     "incorrect_answers": ["Phoenixes", "Lion turtles", "Spirit wolves"],
     "release_year": 2007
@@ -2805,9 +2805,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Where is the Endless Library located in the spirit world of 'The Owl House'?",
-    "correct_answer": "Inside the Titan’s skull",
-    "incorrect_answers": ["The Boiling Isles’ heart", "Witch’s Hollow", "Glimmer Caverns"],
+    "question": "In 'The Owl House', what is the Golden Guard’s real name?",
+    "correct_answer": "Hunter",
+    "incorrect_answers": ["Edric", "Darius", "Alador"],
     "release_year": 2021
   },
   {
@@ -2815,9 +2815,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the Fire Nation’s secret police force called?",
-    "correct_answer": "The Kemurikage",
-    "incorrect_answers": ["The Red Guard", "The Ember Watch", "The Ash Division"],
+    "question": "In 'Avatar: The Last Airbender', what masked identity does Zuko use to rescue Aang from Zhao?",
+    "correct_answer": "The Blue Spirit",
+    "incorrect_answers": ["The Painted Lady", "The Shadow Dragon", "The Phoenix King"],
     "release_year": 2005
   },
   {
@@ -2835,9 +2835,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the robotic police force in 'Black Mirror: Metalhead'?",
-    "correct_answer": "Dog units",
-    "incorrect_answers": ["Tracker bots", "Stalker mechs", "Hunter drones"],
+    "question": "What animal do the killer robots resemble in the 'Black Mirror' episode 'Metalhead'?",
+    "correct_answer": "Dogs",
+    "incorrect_answers": ["Spiders", "Scorpions", "Birds"],
     "release_year": 2017
   },
   {
@@ -2856,9 +2856,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the name of the realm where Aang learns spirit projection?",
-    "correct_answer": "The Spirit World Oasis",
-    "incorrect_answers": ["The Energy Pool", "The Spirit Well", "The Lotus Lake"],
+    "question": "In 'Avatar: The Last Airbender', who helps Aang open his chakras at the Eastern Air Temple?",
+    "correct_answer": "Guru Pathik",
+    "incorrect_answers": ["Monk Gyatso", "Guru Laghima", "Avatar Yangchen"],
     "release_year": 2006
   },
   {
@@ -2866,9 +2866,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who built the Vault under Hawkins Lab?",
-    "correct_answer": "The Department of Energy",
-    "incorrect_answers": ["Nina Project", "MKUltra Division", "Argyle’s Delivery Co."],
+    "question": "In 'Stranger Things' Season 3, what is hidden beneath Starcourt Mall?",
+    "correct_answer": "A secret Soviet base",
+    "incorrect_answers": ["A second Hawkins Lab", "A nuclear bunker", "An abandoned mine"],
     "release_year": 2019
   },
   {
@@ -2876,9 +2876,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Titan part forms the foundation of the Boiling Isles in 'The Owl House'?",
-    "correct_answer": "The Titan’s body",
-    "incorrect_answers": ["The Titan’s ribs", "The Titan’s skull", "The Titan’s heart"],
+    "question": "In 'The Owl House', what are the Boiling Isles formed from?",
+    "correct_answer": "The remains of a dead Titan",
+    "incorrect_answers": ["The shell of a giant turtle", "The ruins of a flying castle", "A fallen star"],
     "release_year": 2020
   },
   {
@@ -2886,9 +2886,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the true identity of the Witch Queen in 'The Wheel of Time'?",
-    "correct_answer": "Moiraine Sedai",
-    "incorrect_answers": ["Nynaeve", "Elaida", "Siuan Sanche"],
+    "question": "In 'The Wheel of Time', who is revealed as the Dragon Reborn in Season 1?",
+    "correct_answer": "Rand al'Thor",
+    "incorrect_answers": ["Mat Cauthon", "Perrin Aybara", "Egwene al'Vere"],
     "release_year": 2021
   },
   {
@@ -2896,9 +2896,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which material can contain the Power of the Dragon in 'The Last Airbender' universe?",
-    "correct_answer": "Sunstone",
-    "incorrect_answers": ["Obsidian Flame", "Spirit Ore", "Fire Ruby"],
+    "question": "In 'Avatar: The Last Airbender', what is General Iroh’s nickname?",
+    "correct_answer": "The Dragon of the West",
+    "incorrect_answers": ["The Lion of the East", "The Phoenix of the North", "The Tiger of Ba Sing Se"],
     "release_year": 2007
   },
 
@@ -2917,9 +2917,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What name is used for alternate Ricks united politically?",
+    "question": "In 'Rick and Morty', what is the Citadel’s ruling body called before Rick wipes it out?",
     "correct_answer": "The Council of Ricks",
-    "incorrect_answers": ["The Rick Union", "The Grand Citadel", "The Infinite Collective"],
+    "incorrect_answers": ["The Rick Union", "The Galactic Federation", "The Infinite Collective"],
     "release_year": 2014
   },
   {
@@ -2927,9 +2927,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What magical creature created the Demon Realm in 'The Owl House'?",
-    "correct_answer": "The Titan",
-    "incorrect_answers": ["The Emperor", "The Collector", "The Wild Witch"],
+    "question": "In 'The Owl House', what is the name of the event Emperor Belos claims will purge wild magic?",
+    "correct_answer": "The Day of Unity",
+    "incorrect_answers": ["The Night of Covens", "The Titan’s Eclipse", "The Great Sealing"],
     "release_year": 2021
   },
   {
@@ -2937,9 +2937,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which character is known as 'The Deceiver' in 'The Witcher' series lore?",
-    "correct_answer": "Avallac'h",
-    "incorrect_answers": ["Eredin", "Vilgefortz", "Imlerith"],
+    "question": "In 'The Witcher' Season 2, at which fortress does Geralt train Ciri?",
+    "correct_answer": "Kaer Morhen",
+    "incorrect_answers": ["Aretuza", "Stygga", "Vizima"],
     "release_year": 2021
   },
   {
@@ -2958,9 +2958,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which secret group protects magical artifacts in 'The Owl House'?",
-    "correct_answer": "The Bonesborough Keepers",
-    "incorrect_answers": ["Coven of Secrets", "Wild Mage Watch", "Hollow Sentinels"],
+    "question": "In 'The Owl House', what is Emperor Belos’s real name?",
+    "correct_answer": "Philip Wittebane",
+    "incorrect_answers": ["Caleb Wittebane", "Alador Blight", "Raine Whispers"],
     "release_year": 2022
   },
   {
@@ -2968,9 +2968,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which command does the Mind Flayer use to influence hosts?",
-    "correct_answer": "To build",
-    "incorrect_answers": ["To hunt", "To listen", "To obey"],
+    "question": "In 'Stranger Things' Season 3, which movie theme do Dustin and Suzie sing over the radio?",
+    "correct_answer": "The NeverEnding Story",
+    "incorrect_answers": ["Ghostbusters", "Fame", "Flashdance"],
     "release_year": 2019
   },
   {
@@ -2978,9 +2978,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What rare bending ability allows users to resist the Avatar State?",
-    "correct_answer": "Energybending immunity",
-    "incorrect_answers": ["Spirit shielding", "Metal-resistance", "Fire-nullification"],
+    "question": "What is the title of the first episode of 'Sherlock', which aired in 2010?",
+    "correct_answer": "A Study in Pink",
+    "incorrect_answers": ["A Study in Scarlet", "The Blind Banker", "The Great Game"],
     "release_year": 2010
   },
   {
@@ -2988,7 +2988,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Rick variant is considered the most dangerous?",
+    "question": "In 'Rick and Morty', which Rick is blamed for the death of Rick C-137’s wife, Diane?",
     "correct_answer": "Rick Prime",
     "incorrect_answers": ["Evil Rick", "Doofus Rick", "Tall Rick"],
     "release_year": 2022
@@ -2998,9 +2998,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What ancient weapon can slay Titans in 'Attack on Titan'?",
-    "correct_answer": "The Thunder Spear",
-    "incorrect_answers": ["Hardened Blade", "Titan Breaker", "The Survey Hook"],
+    "question": "In 'Attack on Titan', what explosive weapon do the Scouts use against the Armored Titan?",
+    "correct_answer": "Thunder Spears",
+    "incorrect_answers": ["Hardened Blades", "Titan Breakers", "Survey Hooks"],
     "release_year": 2019
   },
 
@@ -3009,9 +3009,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What rare power does Ciri possess that makes her essential to multiple factions?",
-    "correct_answer": "The Elder Blood gene",
-    "incorrect_answers": ["Dragon Dreaming", "Echo Sight", "Witcher Potential"],
+    "question": "In 'The Witcher', what custom does Geralt invoke that unknowingly binds him to Ciri?",
+    "correct_answer": "The Law of Surprise",
+    "incorrect_answers": ["The Trial of the Grasses", "The Oath of Swords", "The Rite of Destiny"],
     "release_year": 2019
   },
   {
@@ -3020,8 +3020,8 @@
     "type": "multiple",
     "difficulty": "hard",
     "question": "Which spirit steals faces in 'Avatar: The Last Airbender'?",
-    "correct_answer": "Ko the Face Stealer",
-    "incorrect_answers": ["The Painted Lady", "Hei Bai", "The Blue Spirit"],
+    "correct_answer": "Koh",
+    "incorrect_answers": ["Tui", "Hei Bai", "Wan Shi Tong"],
     "release_year": 2005
   },
   {
@@ -3029,9 +3029,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In 'The Boys', what is the name of the facility experimenting on children with Compound V?",
-    "correct_answer": "The Sage Grove Center",
-    "incorrect_answers": ["Vought Academy", "The V-Lab", "Project Dawn"],
+    "question": "In 'The Boys', what is the psychiatric hospital where Vought secretly tests Compound V?",
+    "correct_answer": "Sage Grove Center",
+    "incorrect_answers": ["Briarwood Hospital", "Pinehurst Institute", "Red River Clinic"],
     "release_year": 2020
   },
   {
@@ -3039,9 +3039,9 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What rare bending feat allows a master to generate heat without flame?",
-    "correct_answer": "Combustionbending",
-    "incorrect_answers": ["Pressure bending", "Thermal bending", "Flame shaping"],
+    "question": "In 'Avatar: The Last Airbender', what does Sokka name the assassin Zuko hires to kill Aang?",
+    "correct_answer": "Combustion Man",
+    "incorrect_answers": ["Boom Boy", "The Third Eye", "Fire Fist"],
     "release_year": 2008
   },
   {
@@ -3049,7 +3049,7 @@
     "category": "TV Shows",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which ancient creature does Bo-Katan seek to validate her claim to rule Mandalore?",
+    "question": "In 'The Mandalorian' Season 3, which legendary creature does Bo-Katan see beneath Mandalore?",
     "correct_answer": "The Mythosaur",
     "incorrect_answers": ["The Krayt Dragon", "The Mudhorn", "The Great Beast"],
     "release_year": 2023
