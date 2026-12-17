@@ -58,9 +58,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the main object hit in golf?",
-    "correct_answer": "Golf ball",
-    "incorrect_answers": ["Tennis ball", "Puck", "Baseball"]
+    "question": "What is the small peg that holds up a golf ball for the first shot of a hole?",
+    "correct_answer": "Tee",
+    "incorrect_answers": ["Flag", "Cup", "Club"]
   },
   {
     "id": 8,
@@ -76,7 +76,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the line called where basketball players shoot free throws?",
+    "question": "In basketball, where does a player stand to take an unguarded shot after being fouled?",
     "correct_answer": "Free-throw line",
     "incorrect_answers": ["End line", "Three-point line", "Midcourt line"]
   },
@@ -130,9 +130,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the object that tennis players hit back and forth?",
-    "correct_answer": "Tennis ball",
-    "incorrect_answers": ["Shuttlecock", "Puck", "Baseball"]
+    "question": "In tennis, what is the shot that starts every point called?",
+    "correct_answer": "Serve",
+    "incorrect_answers": ["Volley", "Lob", "Smash"]
   },
   {
     "id": 16,
@@ -185,9 +185,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the primary surface used in ice hockey?",
-    "correct_answer": "Ice",
-    "incorrect_answers": ["Grass", "Hard court", "Field turf"]
+    "question": "What is the machine that smooths the ice between periods of a hockey game commonly called?",
+    "correct_answer": "Zamboni",
+    "incorrect_answers": ["Snowplow", "Bulldozer", "Steamroller"]
   },
   {
     "id": 22,
@@ -203,9 +203,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the main piece of equipment used in bowling?",
-    "correct_answer": "Bowling ball",
-    "incorrect_answers": ["Baseball bat", "Golf club", "Tennis racket"]
+    "question": "How many pins are set up at the start of each frame in bowling?",
+    "correct_answer": "10",
+    "incorrect_answers": ["8", "9", "12"]
   },
   {
     "id": 24,
@@ -239,9 +239,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which sport uses a racket and a shuttlecock?",
-    "correct_answer": "Badminton",
-    "incorrect_answers": ["Tennis", "Pickleball", "Squash"]
+    "question": "In which sport do players bump, set, and spike a ball over a net?",
+    "correct_answer": "Volleyball",
+    "incorrect_answers": ["Tennis", "Badminton", "Basketball"]
   },
   {
     "id": 28,
@@ -273,13 +273,13 @@
 
   {
     "id": 31, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What sport uses the term 'home run'?",
-    "correct_answer": "Baseball",
-    "incorrect_answers": ["Soccer", "Tennis", "Golf"]
+    "question": "How many innings are in a standard Major League Baseball game?",
+    "correct_answer": "9",
+    "incorrect_answers": ["6", "8", "10"]
   },
   {
     "id": 32, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "How many quarters are in a basketball game?",
+    "question": "How many quarters are in an NBA basketball game?",
     "correct_answer": "4",
     "incorrect_answers": ["2", "3", "5"]
   },
@@ -291,9 +291,9 @@
   },
   {
     "id": 34, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What is the object that hockey players hit with their sticks?",
+    "question": "What is the object that ice hockey players hit with their sticks?",
     "correct_answer": "Puck",
-    "incorrect_answers": ["Ball", "Shuttlecock", "Disc"]
+    "incorrect_answers": ["Ball", "Shuttlecock", "Frisbee"]
   },
   {
     "id": 35, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -317,7 +317,7 @@
     "id": 38, "category": "Sports", "type": "multiple", "difficulty": "easy",
     "question": "What is the term for hitting the ball out of the park in baseball?",
     "correct_answer": "Home run",
-    "incorrect_answers": ["Strikeout", "Double", "Foul ball"]
+    "incorrect_answers": ["Strikeout", "Double", "Bunt"]
   },
   {
     "id": 39, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -334,15 +334,15 @@
 
   {
     "id": 41, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport features the Stanley Cup Finals?",
-    "correct_answer": "Hockey",
-    "incorrect_answers": ["Baseball", "Basketball", "Soccer"]
+    "question": "How many periods are in a regulation NHL game?",
+    "correct_answer": "3",
+    "incorrect_answers": ["2", "4", "5"]
   },
   {
     "id": 42, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport uses the term 'slam dunk'?",
-    "correct_answer": "Basketball",
-    "incorrect_answers": ["Tennis", "Golf", "Soccer"]
+    "question": "In which sport do athletes compete on the balance beam and uneven bars?",
+    "correct_answer": "Gymnastics",
+    "incorrect_answers": ["Wrestling", "Diving", "Figure skating"]
   },
   {
     "id": 43, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -364,9 +364,9 @@
   },
   {
     "id": 46, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport uses the term 'goalkeeper'?",
-    "correct_answer": "Soccer",
-    "incorrect_answers": ["Tennis", "Baseball", "Golf"]
+    "question": "Which swimming stroke is done while lying face-up in the water?",
+    "correct_answer": "Backstroke",
+    "incorrect_answers": ["Butterfly", "Breaststroke", "Freestyle"]
   },
   {
     "id": 47, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -384,7 +384,7 @@
     "id": 49, "category": "Sports", "type": "multiple", "difficulty": "easy",
     "question": "Which sport uses a net, a racket, and a small yellow ball?",
     "correct_answer": "Tennis",
-    "incorrect_answers": ["Soccer", "Baseball", "Pickleball"]
+    "incorrect_answers": ["Soccer", "Baseball", "Badminton"]
   },
   {
     "id": 50, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -407,9 +407,9 @@
   },
   {
     "id": 53, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What is scored when a basketball goes through the hoop from behind the three-point line?",
-    "correct_answer": "Three points",
-    "incorrect_answers": ["Two points", "One point", "Four points"]
+    "question": "In basketball, how many points is a layup worth?",
+    "correct_answer": "2",
+    "incorrect_answers": ["1", "3", "4"]
   },
   {
     "id": 54, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -419,13 +419,13 @@
   },
   {
     "id": 55, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport uses a hoop attached to a backboard?",
-    "correct_answer": "Basketball",
-    "incorrect_answers": ["Tennis", "Soccer", "Hockey"]
+    "question": "How many players from each team are on the court during a basketball game?",
+    "correct_answer": "5",
+    "incorrect_answers": ["4", "6", "7"]
   },
   {
     "id": 56, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport includes the term 'strike'?",
+    "question": "Which sport uses the terms 'strike', 'spare', and 'gutter ball'?",
     "correct_answer": "Bowling",
     "incorrect_answers": ["Soccer", "Tennis", "Golf"]
   },
@@ -468,9 +468,9 @@
   },
   {
     "id": 63, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport’s championship event is called the World Cup?",
-    "correct_answer": "Soccer",
-    "incorrect_answers": ["Baseball", "Golf", "Basketball"]
+    "question": "What sport is the Tour de France?",
+    "correct_answer": "Cycling",
+    "incorrect_answers": ["Horse racing", "Motorcycle racing", "Sailing"]
   },
   {
     "id": 64, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -486,9 +486,9 @@
   },
   {
     "id": 66, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What sport uses a hoop and a net and is played on a court?",
-    "correct_answer": "Basketball",
-    "incorrect_answers": ["Tennis", "Hockey", "Golf"]
+    "question": "In basketball, what is it called when a player grabs the ball after a missed shot?",
+    "correct_answer": "Rebound",
+    "incorrect_answers": ["Steal", "Assist", "Turnover"]
   },
   {
     "id": 67, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -504,32 +504,32 @@
   },
   {
     "id": 69, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What sport does the NBA belong to?",
-    "correct_answer": "Basketball",
-    "incorrect_answers": ["Soccer", "Hockey", "Tennis"]
+    "question": "In which sport do players slide heavy stones across the ice toward a target?",
+    "correct_answer": "Curling",
+    "incorrect_answers": ["Ice hockey", "Luge", "Speed skating"]
   },
   {
     "id": 70, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "In soccer, what do you call it when the ball completely crosses the goal line?",
+    "question": "In soccer, what do you call it when the whole ball crosses the line between the posts and under the crossbar?",
     "correct_answer": "A goal",
     "incorrect_answers": ["A foul", "A save", "A corner"]
   },
 
   {
     "id": 71, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Where does a baseball pitcher throw from?",
+    "question": "What do you call the small raised hill in the middle of a baseball infield?",
     "correct_answer": "The pitcher's mound",
     "incorrect_answers": ["Home plate", "The batter's box", "The dugout"]
   },
   {
     "id": 72, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What sport uses a wooden or aluminum bat?",
-    "correct_answer": "Baseball",
-    "incorrect_answers": ["Tennis", "Soccer", "Golf"]
+    "question": "In American football, how many yards must a team gain to earn a first down?",
+    "correct_answer": "10",
+    "incorrect_answers": ["5", "15", "20"]
   },
   {
     "id": 73, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport includes layups and three-pointers?",
+    "question": "Which sport includes layups and jump shots?",
     "correct_answer": "Basketball",
     "incorrect_answers": ["Soccer", "Hockey", "Tennis"]
   },
@@ -553,9 +553,9 @@
   },
   {
     "id": 77, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport features the NBA Draft?",
-    "correct_answer": "Basketball",
-    "incorrect_answers": ["Football", "Baseball", "Hockey"]
+    "question": "What color belt do beginners traditionally wear in karate?",
+    "correct_answer": "White",
+    "incorrect_answers": ["Black", "Brown", "Green"]
   },
   {
     "id": 78, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -593,7 +593,7 @@
     "id": 83, "category": "Sports", "type": "multiple", "difficulty": "easy",
     "question": "What is it called when a player scores in hockey?",
     "correct_answer": "Goal",
-    "incorrect_answers": ["Touchdown", "Point", "Run"]
+    "incorrect_answers": ["Touchdown", "Basket", "Run"]
   },
   {
     "id": 84, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -615,27 +615,27 @@
   },
   {
     "id": 87, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport uses a bright yellow ball and rackets?",
-    "correct_answer": "Tennis",
-    "incorrect_answers": ["Baseball", "Hockey", "Soccer"]
+    "question": "What color medal is awarded for second place at the Olympics?",
+    "correct_answer": "Silver",
+    "incorrect_answers": ["Gold", "Bronze", "Platinum"]
   },
   {
     "id": 88, "category": "Sports", "type": "multiple", "difficulty": "easy",
     "question": "Which sport includes a penalty box?",
     "correct_answer": "Hockey",
-    "incorrect_answers": ["Golf", "Tennis", "Soccer"]
+    "incorrect_answers": ["Golf", "Tennis", "Baseball"]
   },
   {
     "id": 89, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "How many bases are there on a baseball field?",
+    "question": "How many bases are there on a baseball field, counting home plate?",
     "correct_answer": "4",
     "incorrect_answers": ["3", "5", "6"]
   },
   {
     "id": 90, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport features the quarterback throwing a pass?",
-    "correct_answer": "American Football",
-    "incorrect_answers": ["Baseball", "Soccer", "Basketball"]
+    "question": "How long is an American football field from goal line to goal line?",
+    "correct_answer": "100 yards",
+    "incorrect_answers": ["50 yards", "80 yards", "120 yards"]
   },
 
   {
@@ -646,9 +646,9 @@
   },
   {
     "id": 92, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "Which sport has a championship known as the Super Bowl?",
-    "correct_answer": "American Football",
-    "incorrect_answers": ["Soccer", "Hockey", "Tennis"]
+    "question": "How many players does each team have on the field in American football?",
+    "correct_answer": "11",
+    "incorrect_answers": ["9", "10", "12"]
   },
   {
     "id": 93, "category": "Sports", "type": "multiple", "difficulty": "easy",
@@ -670,13 +670,13 @@
   },
   {
     "id": 96, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What sport features the goalkeeper wearing gloves?",
-    "correct_answer": "Soccer",
-    "incorrect_answers": ["Tennis", "Basketball", "Golf"]
+    "question": "In soccer, what is it called when a player uses both hands to put the ball back in play from the sideline?",
+    "correct_answer": "Throw-in",
+    "incorrect_answers": ["Corner kick", "Goal kick", "Free kick"]
   },
   {
     "id": 97, "category": "Sports", "type": "multiple", "difficulty": "easy",
-    "question": "What piece of equipment do golfers use to hit long shots off the tee?",
+    "question": "Which golf club is designed to hit the ball the farthest off the tee?",
     "correct_answer": "Driver",
     "incorrect_answers": ["Putter", "Wedge", "Iron"]
   },
@@ -757,9 +757,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What position does Lionel Messi primarily play?",
-    "correct_answer": "Forward",
-    "incorrect_answers": ["Midfielder", "Defender", "Goalkeeper"]
+    "question": "Which player scored a hat trick in the 2022 FIFA World Cup final?",
+    "correct_answer": "Kylian Mbappé",
+    "incorrect_answers": ["Lionel Messi", "Ángel Di María", "Olivier Giroud"]
   },
   {
     "id": 108,
@@ -775,9 +775,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In which sport would you perform a 'double bogey'?",
-    "correct_answer": "Golf",
-    "incorrect_answers": ["Tennis", "Bowling", "Baseball"]
+    "question": "In golf, what is another name for a double eagle, a score of three under par on one hole?",
+    "correct_answer": "Albatross",
+    "incorrect_answers": ["Condor", "Birdie", "Bogey"]
   },
   {
     "id": 110,
@@ -848,7 +848,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which tennis player holds the record for the fastest serve ever recorded in a match at 157 mph?",
+    "question": "Which tennis player hit the fastest serve officially recognized by the ATP, at 157 mph?",
     "correct_answer": "John Isner",
     "incorrect_answers": ["Nick Kyrgios", "Andy Roddick", "Milos Raonic"]
   },
@@ -985,7 +985,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who was the first woman to win 23 Grand Slam singles titles in tennis?",
+    "question": "Which woman has won the most Grand Slam singles titles in tennis's Open Era, with 23?",
     "correct_answer": "Serena Williams",
     "incorrect_answers": ["Martina Navratilova", "Steffi Graf", "Venus Williams"]
   },
@@ -1067,16 +1067,16 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which soccer star was nicknamed 'The Pharaoh'?",
-    "correct_answer": "Mohamed Salah",
-    "incorrect_answers": ["Sadio Mané", "Karim Benzema", "Mesut Özil"]
+    "question": "Which three countries co-hosted the 2026 FIFA World Cup?",
+    "correct_answer": "United States, Canada, and Mexico",
+    "incorrect_answers": ["United States, Mexico, and Costa Rica", "Spain, Portugal, and Morocco", "Argentina, Uruguay, and Paraguay"]
   },
   {
     "id": 142,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which NFL team was originally located in St. Louis before relocating to Los Angeles in 2016?",
+    "question": "Which NFL team moved from St. Louis to Los Angeles in 2016?",
     "correct_answer": "Rams",
     "incorrect_answers": ["Raiders", "Chargers", "Cardinals"]
   },
@@ -1085,7 +1085,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "How many games must a tennis player win to win a standard set?",
+    "question": "What is the minimum number of games a tennis player must win to take a standard set?",
     "correct_answer": "Six",
     "incorrect_answers": ["Four", "Seven", "Five"]
   },
@@ -1121,7 +1121,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who won the 2015 Super Bowl with a famous goal-line interception?",
+    "question": "Which team won Super Bowl XLIX in February 2015 with a famous goal-line interception?",
     "correct_answer": "New England Patriots",
     "incorrect_answers": ["Seattle Seahawks", "Green Bay Packers", "Denver Broncos"]
   },
@@ -1130,7 +1130,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In which sport is the World Snooker Championship held?",
+    "question": "In which sport can a player score a maximum break of 147?",
     "correct_answer": "Snooker",
     "incorrect_answers": ["Darts", "Cricket", "Bowling"]
   },
@@ -1139,18 +1139,18 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country has won the most Rugby World Cups?",
-    "correct_answer": "New Zealand",
-    "incorrect_answers": ["England", "South Africa", "Australia"]
+    "question": "Which country has won the most men's Rugby World Cups?",
+    "correct_answer": "South Africa",
+    "incorrect_answers": ["England", "New Zealand", "Australia"]
   },
   {
     "id": 150,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which sport includes events like the long jump and shot put?",
-    "correct_answer": "Track and field",
-    "incorrect_answers": ["Gymnastics", "Rowing", "Cycling"]
+    "question": "How many events make up the men's Olympic decathlon?",
+    "correct_answer": "Ten",
+    "incorrect_answers": ["Five", "Seven", "Twelve"]
   },
 
   {
@@ -1194,9 +1194,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In soccer, what is the term for a goal scored from outside the penalty box?",
-    "correct_answer": "Long-range goal",
-    "incorrect_answers": ["Volley", "Tap-in", "Header"]
+    "question": "In soccer, what is the term for a match in which a team does not allow any goals?",
+    "correct_answer": "Clean sheet",
+    "incorrect_answers": ["Golden goal", "Nutmeg", "Own goal"]
   },
   {
     "id": 156,
@@ -1221,9 +1221,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In baseball, how many strikes result in a strikeout?",
-    "correct_answer": "Three",
-    "incorrect_answers": ["Two", "Four", "Five"]
+    "question": "In baseball, what does the pitching statistic ERA stand for?",
+    "correct_answer": "Earned run average",
+    "incorrect_answers": ["Extra run allowance", "Error rate average", "Expected run amount"]
   },
   {
     "id": 159,
@@ -1239,7 +1239,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What year did the Golden State Warriors break the NBA single-season win record?",
+    "question": "In what year did the Golden State Warriors win their 73rd game to break the NBA single-season wins record?",
     "correct_answer": "2016",
     "incorrect_answers": ["2015", "2017", "2018"]
   },
@@ -1285,9 +1285,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which baseball team is known as the 'Dodgers'?",
-    "correct_answer": "Los Angeles",
-    "incorrect_answers": ["San Diego", "San Francisco", "Oakland"]
+    "question": "Where did the Dodgers play before moving to Los Angeles in 1958?",
+    "correct_answer": "Brooklyn",
+    "incorrect_answers": ["Boston", "Philadelphia", "Chicago"]
   },
   {
     "id": 166,
@@ -1349,18 +1349,18 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which tennis player is known for the 'tweener' shot?",
+    "question": "Which tennis player hit a famous 'tweener' to set up match point in his 2009 US Open semifinal win over Novak Djokovic?",
     "correct_answer": "Roger Federer",
-    "incorrect_answers": ["Novak Djokovic", "Rafael Nadal", "Andy Murray"]
+    "incorrect_answers": ["Rafael Nadal", "Andy Murray", "Andy Roddick"]
   },
   {
     "id": 173,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country hosts the Tour de France?",
-    "correct_answer": "France",
-    "incorrect_answers": ["Italy", "Spain", "Germany"]
+    "question": "What color jersey does the overall leader of the Tour de France wear?",
+    "correct_answer": "Yellow",
+    "incorrect_answers": ["Green", "White", "Red"]
   },
   {
     "id": 174,
@@ -1431,7 +1431,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which boxer was nicknamed 'Iron Mike'?",
+    "question": "Which boxer became the youngest heavyweight champion in history in 1986, at age 20?",
     "correct_answer": "Mike Tyson",
     "incorrect_answers": ["Evander Holyfield", "Muhammad Ali", "George Foreman"]
   },
@@ -1440,9 +1440,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "How many rings appear on the Olympic symbol?",
-    "correct_answer": "Five",
-    "incorrect_answers": ["Four", "Six", "Seven"]
+    "question": "What do the interlocking rings on the Olympic flag represent?",
+    "correct_answer": "The union of the five continents",
+    "incorrect_answers": ["The first five host cities", "The five original sports", "The five founding nations"]
   },
   {
     "id": 183,
@@ -1476,9 +1476,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "How many outs are in each half-inning of a baseball game?",
-    "correct_answer": "Three",
-    "incorrect_answers": ["Two", "Four", "Five"]
+    "question": "How many batters in a row must a pitcher retire to throw a nine-inning perfect game?",
+    "correct_answer": "27",
+    "incorrect_answers": ["18", "24", "30"]
   },
   {
     "id": 187,
@@ -1558,7 +1558,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "In rugby, how many points is a try worth?",
+    "question": "In rugby union, how many points is a try worth?",
     "correct_answer": "Five",
     "incorrect_answers": ["Three", "Four", "Six"]
   },
@@ -1703,9 +1703,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which soccer manager won the UEFA Champions League with two different clubs before 2010?",
-    "correct_answer": "José Mourinho",
-    "incorrect_answers": ["Carlo Ancelotti", "Pep Guardiola", "Alex Ferguson"]
+    "question": "Which manager won the UEFA Champions League with Borussia Dortmund in 1997 and Bayern Munich in 2001?",
+    "correct_answer": "Ottmar Hitzfeld",
+    "incorrect_answers": ["Jupp Heynckes", "Carlo Ancelotti", "Alex Ferguson"]
   },
   {
     "id": 212,
@@ -1739,9 +1739,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which boxer retired undefeated with a record of 50–0?",
+    "question": "Which boxer passed Rocky Marciano's 49–0 mark by reaching 50–0 in 2017?",
     "correct_answer": "Floyd Mayweather Jr.",
-    "incorrect_answers": ["Rocky Marciano", "Joe Calzaghe", "Andre Ward"]
+    "incorrect_answers": ["Canelo Álvarez", "Joe Calzaghe", "Andre Ward"]
   },
   {
     "id": 216,
@@ -1803,9 +1803,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who holds the record for the fastest 100m freestyle swim in history?",
-    "correct_answer": "César Cielo",
-    "incorrect_answers": ["Michael Phelps", "Caeleb Dressel", "Alain Bernard"]
+    "question": "Which swimmer won the men's 100m freestyle at the 2024 Paris Olympics in a world-record 46.40 seconds?",
+    "correct_answer": "Pan Zhanle",
+    "incorrect_answers": ["Kyle Chalmers", "David Popovici", "Caeleb Dressel"]
   },
   {
     "id": 223,
@@ -1821,9 +1821,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In golf, which tournament is known as 'The Open Championship'?",
-    "correct_answer": "The British Open",
-    "incorrect_answers": ["The U.S. Open", "The Masters", "PGA Championship"]
+    "question": "Which course has hosted golf's Open Championship the most times?",
+    "correct_answer": "St Andrews",
+    "incorrect_answers": ["Prestwick", "Muirfield", "Royal St George's"]
   },
   {
     "id": 225,
@@ -1912,7 +1912,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who was the first pitcher to record 400 career strikeouts in a single MLB season?",
+    "question": "Which pitcher set MLB's modern-era record with 383 strikeouts in a single season?",
     "correct_answer": "Nolan Ryan",
     "incorrect_answers": ["Sandy Koufax", "Bob Gibson", "Randy Johnson"]
   },
@@ -1948,27 +1948,27 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which NHL team drafted Wayne Gretzky?",
-    "correct_answer": "None",
-    "incorrect_answers": ["Edmonton Oilers", "Montreal Canadiens", "Los Angeles Kings"]
+    "question": "From which WHA team did the Edmonton Oilers acquire Wayne Gretzky in 1978?",
+    "correct_answer": "Indianapolis Racers",
+    "incorrect_answers": ["Birmingham Bulls", "Cincinnati Stingers", "Winnipeg Jets"]
   },
   {
     "id": 239,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In soccer, which team did Leicester City overtake to win the Premier League in 2016 with 81 points?",
-    "correct_answer": "Tottenham Hotspur",
-    "incorrect_answers": ["Arsenal", "Manchester City", "Chelsea"]
+    "question": "Which team finished second behind Leicester City in the 2015–16 Premier League season?",
+    "correct_answer": "Arsenal",
+    "incorrect_answers": ["Tottenham Hotspur", "Manchester City", "Chelsea"]
   },
   {
     "id": 240,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who is the only golfer to complete the Grand Slam on both the PGA and Senior Tours?",
+    "question": "Which golfer became the first non-American to complete the career Grand Slam by winning the 1965 U.S. Open?",
     "correct_answer": "Gary Player",
-    "incorrect_answers": ["Jack Nicklaus", "Tom Watson", "Ben Hogan"]
+    "incorrect_answers": ["Peter Thomson", "Bobby Locke", "Roberto De Vicenzo"]
   },
 
   {
@@ -1996,14 +1996,14 @@
     "difficulty": "hard",
     "question": "In cricket, what is the term for scoring 100 runs by a single batter in one innings?",
     "correct_answer": "Century",
-    "incorrect_answers": ["Half-century", "Ton", "Double century"]
+    "incorrect_answers": ["Half-century", "Maiden", "Double century"]
   },
   {
     "id": 244,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which boxer famously fought in the 'Rumble in the Jungle'?",
+    "question": "Which boxer won the 'Rumble in the Jungle' in 1974?",
     "correct_answer": "Muhammad Ali",
     "incorrect_answers": ["George Foreman", "Joe Frazier", "Ken Norton"]
   },
@@ -2021,9 +2021,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who is the only athlete to win Olympic gold medals in both the decathlon and the heptathlon?",
-    "correct_answer": "No one",
-    "incorrect_answers": ["Jim Thorpe", "Ashton Eaton", "Jackie Joyner-Kersee"]
+    "question": "Which American won the Olympic decathlon in both 2012 and 2016?",
+    "correct_answer": "Ashton Eaton",
+    "incorrect_answers": ["Trey Hardee", "Bryan Clay", "Dan O'Brien"]
   },
   {
     "id": 247,
@@ -2048,7 +2048,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which country has won the most Olympic gold medals in men's hockey?",
+    "question": "Which country has won the most Olympic gold medals in men's field hockey?",
     "correct_answer": "India",
     "incorrect_answers": ["Pakistan", "Germany", "Netherlands"]
   },
@@ -2095,8 +2095,8 @@
     "type": "multiple",
     "difficulty": "hard",
     "question": "Who won the FIFA World Player of the Year award in 2006?",
-    "correct_answer": "Ronaldinho",
-    "incorrect_answers": ["Zinedine Zidane", "Kaká", "Thierry Henry"]
+    "correct_answer": "Fabio Cannavaro",
+    "incorrect_answers": ["Zinedine Zidane", "Ronaldinho", "Thierry Henry"]
   },
   {
     "id": 255,
@@ -2139,7 +2139,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "How many horses compete in the Kentucky Derby?",
+    "question": "What is the maximum number of horses that can start in the Kentucky Derby?",
     "correct_answer": "20",
     "incorrect_answers": ["16", "18", "22"]
   },
@@ -2176,16 +2176,16 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who was the first WNBA player to dunk in a game?",
-    "correct_answer": "Lisa Leslie",
-    "incorrect_answers": ["Brittney Griner", "Candace Parker", "Cheryl Miller"]
+    "question": "Who scored a hat trick in the 2015 FIFA Women's World Cup final?",
+    "correct_answer": "Carli Lloyd",
+    "incorrect_answers": ["Alex Morgan", "Abby Wambach", "Megan Rapinoe"]
   },
   {
     "id": 264,
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which F1 driver won the 1992 World Championship with a record nine wins in a season?",
+    "question": "Which F1 driver won the 1992 World Championship with a then-record nine wins in a season?",
     "correct_answer": "Nigel Mansell",
     "incorrect_answers": ["Ayrton Senna", "Michael Schumacher", "Alain Prost"]
   },
@@ -2241,7 +2241,7 @@
     "difficulty": "hard",
     "question": "Which Greek runner famously won the first modern Olympic marathon?",
     "correct_answer": "Spyridon Louis",
-    "incorrect_answers": ["Hacine Hariri", "Panagiotis Velkou", "Ioannis Kouros"]
+    "incorrect_answers": ["Charilaos Vasilakos", "Spyridon Belokas", "Ioannis Kouros"]
   },
 
   {
@@ -2267,9 +2267,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which F1 driver competed in five different decades?",
+    "question": "Which American driver won the 1978 Formula 1 World Championship?",
     "correct_answer": "Mario Andretti",
-    "incorrect_answers": ["Jack Brabham", "Jim Clark", "Graham Hill"]
+    "incorrect_answers": ["Phil Hill", "Dan Gurney", "Peter Revson"]
   },
   {
     "id": 274,
@@ -2332,7 +2332,7 @@
     "difficulty": "hard",
     "question": "Which soccer manager led Greece to a shocking Euro 2004 triumph?",
     "correct_answer": "Otto Rehhagel",
-    "incorrect_answers": ["Luis Aragonés", "Felipão", "Marcello Lippi"]
+    "incorrect_answers": ["Luis Aragonés", "Luiz Felipe Scolari", "Marcello Lippi"]
   },
 
   {
@@ -2340,7 +2340,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which golfer won the 2003 Masters after a miraculous chip-in on the 16th hole?",
+    "question": "Which golfer won the 2005 Masters after a miraculous chip-in on the 16th hole?",
     "correct_answer": "Tiger Woods",
     "incorrect_answers": ["Phil Mickelson", "Mike Weir", "Vijay Singh"]
   },
@@ -2376,7 +2376,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which cyclist holds the record for the most Giro d’Italia victories?",
+    "question": "Who was the first cyclist to win the Giro d’Italia five times?",
     "correct_answer": "Alfredo Binda",
     "incorrect_answers": ["Eddy Merckx", "Fausto Coppi", "Gino Bartali"]
   },
@@ -2385,9 +2385,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who scored the 'Hand of God' goal in the 1986 World Cup quarterfinals?",
-    "correct_answer": "Diego Maradona",
-    "incorrect_answers": ["Jorge Valdano", "Claudio Borghi", "Mario Kempes"]
+    "question": "Who won the Golden Boot as top scorer at the 1986 FIFA World Cup?",
+    "correct_answer": "Gary Lineker",
+    "incorrect_answers": ["Diego Maradona", "Careca", "Emilio Butragueño"]
   },
   {
     "id": 287,
@@ -2440,7 +2440,7 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Formula 1 driver was known as 'The Flying Finn'?",
+    "question": "Which Finnish driver won back-to-back Formula 1 world titles in 1998 and 1999?",
     "correct_answer": "Mika Häkkinen",
     "incorrect_answers": ["Kimi Räikkönen", "Valtteri Bottas", "Heikki Kovalainen"]
   },
@@ -2512,9 +2512,9 @@
     "category": "Sports",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which tennis player ended Steffi Graf’s 186-week streak at No. 1 by taking the top spot in March 1997?",
-    "correct_answer": "Martina Hingis",
-    "incorrect_answers": ["Monica Seles", "Arantxa Sánchez Vicario", "Lindsay Davenport"]
+    "question": "Which tennis player ended Steffi Graf’s 186-week streak at No. 1 by taking the top spot in March 1991?",
+    "correct_answer": "Monica Seles",
+    "incorrect_answers": ["Martina Navratilova", "Arantxa Sánchez Vicario", "Gabriela Sabatini"]
   }
 ]
 
