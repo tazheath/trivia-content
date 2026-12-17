@@ -295,9 +295,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which singer released the 2008 hit 'Single Ladies'?",
-    "correct_answer": "Beyoncé",
-    "incorrect_answers": ["Alicia Keys", "Rihanna", "Kelly Rowland"]
+    "question": "How many strings does a standard violin have?",
+    "correct_answer": "Four",
+    "incorrect_answers": ["Five", "Six", "Eight"]
   },
   {
     "id": 34,
@@ -349,9 +349,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who performed the hit 'Uptown Funk'?",
-    "correct_answer": "Mark Ronson & Bruno Mars",
-    "incorrect_answers": ["Bruno Mars", "Pharrell Williams", "Justin Timberlake"]
+    "question": "Which family of instruments does the trumpet belong to?",
+    "correct_answer": "Brass",
+    "incorrect_answers": ["Woodwind", "Percussion", "String"]
   },
   {
     "id": 40,
@@ -377,9 +377,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which singer released the upbeat pop song 'Shake It Off'?",
-    "correct_answer": "Taylor Swift",
-    "incorrect_answers": ["Selena Gomez", "Ariana Grande", "Katy Perry"]
+    "question": "How many keys does a standard modern piano have?",
+    "correct_answer": "88",
+    "incorrect_answers": ["61", "76", "100"]
   },
   {
     "id": 43,
@@ -395,7 +395,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which singer starred in and released the hit 'Shallow'?",
+    "question": "Which singer starred in the 2018 film 'A Star Is Born' and sang its hit song 'Shallow'?",
     "correct_answer": "Lady Gaga",
     "incorrect_answers": ["Adele", "Katy Perry", "Sia"]
   },
@@ -413,7 +413,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which singer released the tropical pop hit 'Rude' with his band?",
+    "question": "Which band released the reggae-pop hit 'Rude'?",
     "correct_answer": "MAGIC!",
     "incorrect_answers": ["Maroon 5", "Fun.", "OneRepublic"]
   },
@@ -459,7 +459,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who released the 2020 song 'Watermelon Sugar'?",
+    "question": "Who released the hit song 'Watermelon Sugar'?",
     "correct_answer": "Harry Styles",
     "incorrect_answers": ["Niall Horan", "Shawn Mendes", "Charlie Puth"]
   },
@@ -486,18 +486,18 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who released the song 'Roar'?",
-    "correct_answer": "Katy Perry",
-    "incorrect_answers": ["Adele", "Taylor Swift", "Lady Gaga"]
+    "question": "Which British band released the 1969 album 'Abbey Road'?",
+    "correct_answer": "The Beatles",
+    "incorrect_answers": ["The Rolling Stones", "The Who", "The Kinks"]
   },
   {
     "id": 55,
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which EDM duo released the 2014 hit 'Selfie'?",
+    "question": "Which EDM duo released the 2014 hit '#Selfie'?",
     "correct_answer": "The Chainsmokers",
-    "incorrect_answers": ["Martin Garrix", "Calvin Harris", "Zedd"]
+    "incorrect_answers": ["Disclosure", "Galantis", "Daft Punk"]
   },
   {
     "id": 56,
@@ -522,7 +522,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which R&B star released the hit 'No Scrubs' with her group?",
+    "question": "Which R&B girl group released the 1999 hit 'No Scrubs'?",
     "correct_answer": "TLC",
     "incorrect_answers": ["En Vogue", "SWV", "Destiny's Child"]
   },
@@ -568,9 +568,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who performed the hit 'Sunflower' from Spider-Man: Into the Spider-Verse?",
-    "correct_answer": "Post Malone & Swae Lee",
-    "incorrect_answers": ["Drake", "The Weeknd", "Juice WRLD"]
+    "question": "Which soul singer had a No. 1 hit with 'Respect' in 1967?",
+    "correct_answer": "Aretha Franklin",
+    "incorrect_answers": ["Diana Ross", "Tina Turner", "Gladys Knight"]
   },
   {
     "id": 64,
@@ -586,9 +586,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who released the 2014 hit 'Shake It Off'?",
-    "correct_answer": "Taylor Swift",
-    "incorrect_answers": ["Selena Gomez", "Katy Perry", "Ariana Grande"]
+    "question": "Which singer released the 1982 album 'Thriller'?",
+    "correct_answer": "Michael Jackson",
+    "incorrect_answers": ["Prince", "Stevie Wonder", "Lionel Richie"]
   },
   {
     "id": 66,
@@ -622,9 +622,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who released the hit song 'Happy'?",
-    "correct_answer": "Pharrell Williams",
-    "incorrect_answers": ["Bruno Mars", "Usher", "Ne-Yo"]
+    "question": "Which composer's Ninth Symphony includes the famous 'Ode to Joy'?",
+    "correct_answer": "Ludwig van Beethoven",
+    "incorrect_answers": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Frédéric Chopin"]
   },
   {
     "id": 70,
@@ -641,9 +641,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who performed the hit 'Shape of You'?",
-    "correct_answer": "Ed Sheeran",
-    "incorrect_answers": ["Sam Smith", "Lewis Capaldi", "Charlie Puth"]
+    "question": "Which British band released 'Bohemian Rhapsody' in 1975?",
+    "correct_answer": "Queen",
+    "incorrect_answers": ["Led Zeppelin", "Pink Floyd", "The Rolling Stones"]
   },
   {
     "id": 72,
@@ -695,9 +695,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who performed the song 'Counting Stars'?",
-    "correct_answer": "OneRepublic",
-    "incorrect_answers": ["Maroon 5", "Imagine Dragons", "The Script"]
+    "question": "Which country star had a hit with 'Jolene' in 1974?",
+    "correct_answer": "Dolly Parton",
+    "incorrect_answers": ["Loretta Lynn", "Tammy Wynette", "Reba McEntire"]
   },
   {
     "id": 78,
@@ -722,7 +722,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which pop singer released 'Break Free' with Ariana Grande?",
+    "question": "Which DJ and producer teamed up with Ariana Grande on the hit 'Break Free'?",
     "correct_answer": "Zedd",
     "incorrect_answers": ["Calvin Harris", "Kygo", "The Chainsmokers"]
   },
@@ -741,9 +741,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who released the hit song 'Roar'?",
-    "correct_answer": "Katy Perry",
-    "incorrect_answers": ["Adele", "Lady Gaga", "Taylor Swift"]
+    "question": "In sheet music, what does 'forte' tell a musician to do?",
+    "correct_answer": "Play loudly",
+    "incorrect_answers": ["Play softly", "Play slowly", "Play quickly"]
   },
   {
     "id": 83,
@@ -823,9 +823,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who released the song 'Truth Hurts'?",
-    "correct_answer": "Lizzo",
-    "incorrect_answers": ["Doja Cat", "Nicki Minaj", "Megan Thee Stallion"]
+    "question": "Which reggae star released the 1977 album 'Exodus' with the Wailers?",
+    "correct_answer": "Bob Marley",
+    "incorrect_answers": ["Jimmy Cliff", "Shaggy", "Sean Paul"]
   },
   {
     "id": 92,
@@ -850,9 +850,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which singer released the hit 'drivers license'?",
-    "correct_answer": "Olivia Rodrigo",
-    "incorrect_answers": ["Sabrina Carpenter", "Ariana Grande", "Billie Eilish"]
+    "question": "Which singer had a huge hit with 'I Will Always Love You' in 1992?",
+    "correct_answer": "Whitney Houston",
+    "incorrect_answers": ["Mariah Carey", "Celine Dion", "Toni Braxton"]
   },
   {
     "id": 95,
@@ -868,34 +868,34 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which artist released the 2019 hit 'Bad Guy'?",
-    "correct_answer": "Billie Eilish",
-    "incorrect_answers": ["Halsey", "Lorde", "Dua Lipa"]
+    "question": "Which singer released the 2024 hit 'Espresso'?",
+    "correct_answer": "Sabrina Carpenter",
+    "incorrect_answers": ["Olivia Rodrigo", "Tate McRae", "Chappell Roan"]
   },
   {
     "id": 97,
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Who performed the hit 'Senorita' with Camila Cabello?",
-    "correct_answer": "Shawn Mendes",
-    "incorrect_answers": ["Ed Sheeran", "Zayn", "Charlie Puth"]
+    "question": "Which superstar released the 2024 album 'Cowboy Carter'?",
+    "correct_answer": "Beyoncé",
+    "incorrect_answers": ["Taylor Swift", "Lady Gaga", "Rihanna"]
   },
   {
     "id": 98,
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which artist released 'Levitating'?",
-    "correct_answer": "Dua Lipa",
-    "incorrect_answers": ["Ariana Grande", "Sabrina Carpenter", "Rita Ora"]
+    "question": "Which K-pop girl group released the 2020 hit 'How You Like That'?",
+    "correct_answer": "Blackpink",
+    "incorrect_answers": ["Twice", "Red Velvet", "Itzy"]
   },
   {
     "id": 99,
     "category": "Music",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which singer released the hit 'Easy On Me'?",
+    "question": "Which singer released the hit 'Easy on Me'?",
     "correct_answer": "Adele",
     "incorrect_answers": ["Dua Lipa", "Kelly Clarkson", "Sia"]
   },
@@ -922,7 +922,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which hip-hop group released the 1993 album 'Enter the Wu-Tang (36 Chambers)'?",
+    "question": "Which hip-hop group released the 1994 single 'C.R.E.A.M.'?",
     "correct_answer": "Wu-Tang Clan",
     "incorrect_answers": ["Public Enemy", "A Tribe Called Quest", "N.W.A"]
   },
@@ -931,7 +931,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country singer appeared on the remix of Lil Nas X’s hit 'Old Town Road'?",
+    "question": "Which country singer appeared on the remix of Lil Nas X's hit 'Old Town Road'?",
     "correct_answer": "Billy Ray Cyrus",
     "incorrect_answers": ["Keith Urban", "Blake Shelton", "Luke Bryan"]
   },
@@ -967,9 +967,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who released the hit song 'Bad Guy'?",
-    "correct_answer": "Billie Eilish",
-    "incorrect_answers": ["Halsey", "Camila Cabello", "Lorde"]
+    "question": "Which jazz great recorded 'What a Wonderful World'?",
+    "correct_answer": "Louis Armstrong",
+    "incorrect_answers": ["Miles Davis", "Duke Ellington", "Dizzy Gillespie"]
   },
   {
     "id": 108,
@@ -1031,7 +1031,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which R&B group is known for the 1994 hit 'Waterfalls'?",
+    "question": "Which R&B group is known for the 1995 hit 'Waterfalls'?",
     "correct_answer": "TLC",
     "incorrect_answers": ["SWV", "En Vogue", "Boyz II Men"]
   },
@@ -1042,7 +1042,7 @@
     "difficulty": "medium",
     "question": "Who released the 2011 album 'Born This Way'?",
     "correct_answer": "Lady Gaga",
-    "incorrect_answers": ["Katy Perry", "Pink", "Demi Lovato"]
+    "incorrect_answers": ["Katy Perry", "P!nk", "Demi Lovato"]
   },
   {
     "id": 116,
@@ -1087,7 +1087,7 @@
     "difficulty": "medium",
     "question": "Which rock band performed 'Sweet Child o' Mine'?",
     "correct_answer": "Guns N' Roses",
-    "incorrect_answers": ["Bon Jovi", "Poison", "Motley Crue"]
+    "incorrect_answers": ["Bon Jovi", "Poison", "Mötley Crüe"]
   },
 
   {
@@ -1222,9 +1222,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which rock band released 'Boulevard of Broken Dreams'?",
-    "correct_answer": "Green Day",
-    "incorrect_answers": ["Blink-182", "My Chemical Romance", "Fall Out Boy"]
+    "question": "Which band released the 1973 album 'The Dark Side of the Moon'?",
+    "correct_answer": "Pink Floyd",
+    "incorrect_answers": ["Led Zeppelin", "Genesis", "The Who"]
   },
   {
     "id": 136,
@@ -1304,7 +1304,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who released the 2014 single 'Habits (Stay High)'?",
+    "question": "Who released the hit single 'Habits (Stay High)'?",
     "correct_answer": "Tove Lo",
     "incorrect_answers": ["Lorde", "Halsey", "Sia"]
   },
@@ -1324,7 +1324,7 @@
     "difficulty": "medium",
     "question": "Which singer released 'Toxic'?",
     "correct_answer": "Britney Spears",
-    "incorrect_answers": ["Christina Aguilera", "Pink", "Jessica Simpson"]
+    "incorrect_answers": ["Christina Aguilera", "P!nk", "Jessica Simpson"]
   },
   {
     "id": 147,
@@ -1395,9 +1395,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who is known for the 2011 song 'Someone Like You'?",
-    "correct_answer": "Adele",
-    "incorrect_answers": ["Lana Del Rey", "Kelly Clarkson", "Florence Welch"]
+    "question": "Which composer wrote the opera 'The Magic Flute'?",
+    "correct_answer": "Wolfgang Amadeus Mozart",
+    "incorrect_answers": ["Joseph Haydn", "Franz Schubert", "Ludwig van Beethoven"]
   },
   {
     "id": 155,
@@ -1540,7 +1540,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What singer released the 2011 hit 'Born to Die'?",
+    "question": "What singer released the 2012 album 'Born to Die'?",
     "correct_answer": "Lana Del Rey",
     "incorrect_answers": ["Florence Welch", "Adele", "Halsey"]
   },
@@ -1559,7 +1559,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What group released the 2013 song 'Safe and Sound'?",
+    "question": "What group released the hit song 'Safe and Sound'?",
     "correct_answer": "Capital Cities",
     "incorrect_answers": ["Foster the People", "Passion Pit", "Empire of the Sun"]
   },
@@ -1622,7 +1622,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which artist wrote and recorded 'Weight of the World'?",
+    "question": "Which band recorded the 1975 song 'That's the Way of the World'?",
     "correct_answer": "Earth, Wind & Fire",
     "incorrect_answers": ["Kool & The Gang", "The Isley Brothers", "Sly & The Family Stone"]
   },
@@ -1704,9 +1704,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What band released the hit 'The Middle' with Zedd?",
-    "correct_answer": "Maren Morris & Grey",
-    "incorrect_answers": ["Halsey", "Florida Georgia Line", "Julia Michaels"]
+    "question": "Which country singer sang on Zedd and Grey's 2018 hit 'The Middle'?",
+    "correct_answer": "Maren Morris",
+    "incorrect_answers": ["Kelsea Ballerini", "Carrie Underwood", "Kacey Musgraves"]
   },
   {
     "id": 189,
@@ -1741,18 +1741,18 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which band released the song 'Radioactive'?",
-    "correct_answer": "Imagine Dragons",
-    "incorrect_answers": ["The Killers", "Coldplay", "Fall Out Boy"]
+    "question": "Which 1977 Fleetwood Mac album includes 'Dreams' and 'Go Your Own Way'?",
+    "correct_answer": "Rumours",
+    "incorrect_answers": ["Tusk", "Mirage", "Tango in the Night"]
   },
   {
     "id": 193,
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What rapper released 'Rockstar' with 21 Savage?",
-    "correct_answer": "Post Malone",
-    "incorrect_answers": ["Drake", "Lil Baby", "Kodak Black"]
+    "question": "Which guitarist led the band behind the 1967 album 'Are You Experienced'?",
+    "correct_answer": "Jimi Hendrix",
+    "incorrect_answers": ["Eric Clapton", "Jimmy Page", "Carlos Santana"]
   },
   {
     "id": 194,
@@ -1761,7 +1761,7 @@
     "difficulty": "medium",
     "question": "What group released the pop hit 'Cool Kids'?",
     "correct_answer": "Echosmith",
-    "incorrect_answers": ["Foster the People", "Paramore", "Chvrches"]
+    "incorrect_answers": ["Foster the People", "Paramore", "CHVRCHES"]
   },
   {
     "id": 195,
@@ -1777,9 +1777,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who performed the hit 'Habibi'?",
-    "correct_answer": "Ricky Rich",
-    "incorrect_answers": ["Maluma", "J Balvin", "Bad Bunny"]
+    "question": "Which Motown star released 'Superstition' in 1972?",
+    "correct_answer": "Stevie Wonder",
+    "incorrect_answers": ["Marvin Gaye", "Smokey Robinson", "Lionel Richie"]
   },
   {
     "id": 197,
@@ -1795,7 +1795,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Who is known for the hit single 'Ride'? ",
+    "question": "Who is known for the hit single 'Ride'?",
     "correct_answer": "Twenty One Pilots",
     "incorrect_answers": ["The Neighbourhood", "AJR", "Imagine Dragons"]
   },
@@ -1867,18 +1867,18 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which singer released the 1998 debut single '...Baby One More Time'?",
-    "correct_answer": "Britney Spears",
-    "incorrect_answers": ["Christina Aguilera", "Jessica Simpson", "Mandy Moore"]
+    "question": "Who wrote Britney Spears's debut single '...Baby One More Time'?",
+    "correct_answer": "Max Martin",
+    "incorrect_answers": ["RedOne", "Shellback", "Ryan Tedder"]
   },
   {
     "id": 207,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which punk-influenced rock band released the 2004 concept album 'American Idiot'?",
-    "correct_answer": "Green Day",
-    "incorrect_answers": ["Blink-182", "My Chemical Romance", "Sum 41"]
+    "question": "Which Green Day album won the Grammy for Best Rock Album in 2005?",
+    "correct_answer": "American Idiot",
+    "incorrect_answers": ["Dookie", "Nimrod", "21st Century Breakdown"]
   },
   {
     "id": 208,
@@ -1894,9 +1894,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the 2017 hit single 'Shape of You'?",
-    "correct_answer": "Ed Sheeran",
-    "incorrect_answers": ["Sam Smith", "George Ezra", "James Bay"]
+    "question": "Which composer's ballet 'The Rite of Spring' caused an uproar at its 1913 Paris premiere?",
+    "correct_answer": "Igor Stravinsky",
+    "incorrect_answers": ["Sergei Prokofiev", "Claude Debussy", "Maurice Ravel"]
   },
   {
     "id": 210,
@@ -1969,7 +1969,7 @@
     "difficulty": "hard",
     "question": "Which British band released the post-punk album 'London Calling' in 1979?",
     "correct_answer": "The Clash",
-    "incorrect_answers": ["The Jam", "The Sex Pistols", "Buzzcocks"]
+    "incorrect_answers": ["The Jam", "Sex Pistols", "Buzzcocks"]
   },
   {
     "id": 218,
@@ -1994,9 +1994,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which virtual band created by Damon Albarn released their debut album in 2001?",
+    "question": "Which virtual band, co-created by Damon Albarn and Jamie Hewlett, released its self-titled debut album in 2001?",
     "correct_answer": "Gorillaz",
-    "incorrect_answers": ["Blur", "The Good, the Bad & the Queen", "Massive Attack"]
+    "incorrect_answers": ["The Archies", "Dethklok", "Studio Killers"]
   },
 
   {
@@ -2022,9 +2022,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which hip-hop duo released the critically acclaimed album 'Madvillainy'?",
-    "correct_answer": "Madvillain",
-    "incorrect_answers": ["Black Star", "Run the Jewels", "Eric B. & Rakim"]
+    "question": "Which rapper teamed up with producer Madlib on the 2004 album 'Madvillainy'?",
+    "correct_answer": "MF DOOM",
+    "incorrect_answers": ["Freddie Gibbs", "Talib Kweli", "Aesop Rock"]
   },
   {
     "id": 224,
@@ -2049,16 +2049,16 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What band released the 1997 indie classic 'Either/Or'?",
+    "question": "Which singer-songwriter released the 1997 indie classic 'Either/Or'?",
     "correct_answer": "Elliott Smith",
-    "incorrect_answers": ["Bright Eyes", "Death Cab for Cutie", "Beck"]
+    "incorrect_answers": ["Beck", "Conor Oberst", "Jeff Buckley"]
   },
   {
     "id": 227,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which group released the influential horrorcore album 'Enter the Twilight Zone'?",
+    "question": "Which group released the influential 1995 horrorcore album 'Mystic Stylez'?",
     "correct_answer": "Three 6 Mafia",
     "incorrect_answers": ["Bone Thugs-N-Harmony", "Geto Boys", "Insane Clown Posse"]
   },
@@ -2149,9 +2149,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which synth-pop band released the 1985 album 'Hounds of Love' featuring 'Running Up That Hill'?",
+    "question": "Which singer released the 1985 album 'Hounds of Love' featuring 'Running Up That Hill'?",
     "correct_answer": "Kate Bush",
-    "incorrect_answers": ["Annie Lennox", "Siouxsie Sioux", "Sinead O'Connor"]
+    "incorrect_answers": ["Annie Lennox", "Siouxsie Sioux", "Sinéad O'Connor"]
   },
   {
     "id": 238,
@@ -2167,7 +2167,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the experimental jazz album 'Blackstar'?",
+    "question": "Who released the jazz-influenced 2016 art rock album 'Blackstar'?",
     "correct_answer": "David Bowie",
     "incorrect_answers": ["Nick Cave", "Peter Gabriel", "Brian Eno"]
   },
@@ -2186,7 +2186,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the hip-hop album 'The Chronic 2001'?",
+    "question": "Who released the 1999 hip-hop album '2001'?",
     "correct_answer": "Dr. Dre",
     "incorrect_answers": ["Snoop Dogg", "Ice Cube", "Eminem"]
   },
@@ -2267,9 +2267,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What rapper released the 2012 album 'good kid, m.A.A.d city'?",
-    "correct_answer": "Kendrick Lamar",
-    "incorrect_answers": ["Drake", "J. Cole", "Schoolboy Q"]
+    "question": "Which jazz trumpeter released the 1959 album 'Kind of Blue'?",
+    "correct_answer": "Miles Davis",
+    "incorrect_answers": ["Chet Baker", "Dizzy Gillespie", "Lee Morgan"]
   },
 
   {
@@ -2286,7 +2286,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the alternative R&B album 'House of Balloons'?",
+    "question": "Who released the 2011 alternative R&B mixtape 'House of Balloons'?",
     "correct_answer": "The Weeknd",
     "incorrect_answers": ["Frank Ocean", "The Neighbourhood", "PARTYNEXTDOOR"]
   },
@@ -2295,9 +2295,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the concept album 'Born to Die' in 2012?",
-    "correct_answer": "Lana Del Rey",
-    "incorrect_answers": ["Florence Welch", "Lorde", "Halsey"]
+    "question": "Which singer-songwriter released the 1971 album 'Blue'?",
+    "correct_answer": "Joni Mitchell",
+    "incorrect_answers": ["Carole King", "Carly Simon", "Joan Baez"]
   },
   {
     "id": 254,
@@ -2331,7 +2331,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who produced the album 'Channel Orange'?",
+    "question": "Who released the 2012 album 'Channel Orange'?",
     "correct_answer": "Frank Ocean",
     "incorrect_answers": ["The Weeknd", "Miguel", "Tyler, The Creator"]
   },
@@ -2358,9 +2358,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which hip-hop duo released the album 'Run the Jewels 2'?",
-    "correct_answer": "Run the Jewels",
-    "incorrect_answers": ["OutKast", "Mobb Deep", "Black Star"]
+    "question": "Which rapper and producer is Killer Mike's partner in the hip-hop duo Run the Jewels?",
+    "correct_answer": "El-P",
+    "incorrect_answers": ["Aesop Rock", "Danger Mouse", "Big Boi"]
   },
 
   {
@@ -2386,7 +2386,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which indie rock band released the 2013 album 'The Bones of What You Believe'?",
+    "question": "Which synth-pop band released the 2013 album 'The Bones of What You Believe'?",
     "correct_answer": "CHVRCHES",
     "incorrect_answers": ["Purity Ring", "M83", "Sylvan Esso"]
   },
@@ -2449,7 +2449,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What group released the 2013 hip-hop album 'Old'?",
+    "question": "Which rapper released the 2013 hip-hop album 'Old'?",
     "correct_answer": "Danny Brown",
     "incorrect_answers": ["A$AP Rocky", "Tyler, The Creator", "Earl Sweatshirt"]
   },
@@ -2513,7 +2513,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which indie singer released the 2017 breakthrough album 'Flower Boy'?",
+    "question": "Which rapper and producer released the 2017 album 'Flower Boy'?",
     "correct_answer": "Tyler, The Creator",
     "incorrect_answers": ["Frank Ocean", "Kevin Abstract", "Childish Gambino"]
   },
@@ -2531,16 +2531,16 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the acclaimed 2020 Americana album 'Punisher'?",
-    "correct_answer": "Phoebe Bridgers",
-    "incorrect_answers": ["Brandi Carlile", "Julien Baker", "Margo Price"]
+    "question": "Which 1966 Beach Boys album includes 'Wouldn't It Be Nice' and 'God Only Knows'?",
+    "correct_answer": "Pet Sounds",
+    "incorrect_answers": ["Smiley Smile", "Wild Honey", "Surf's Up"]
   },
   {
     "id": 280,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which singer released the acclaimed debut album 'For Emma, Forever Ago'?",
+    "question": "Which indie folk act released the acclaimed debut album 'For Emma, Forever Ago'?",
     "correct_answer": "Bon Iver",
     "incorrect_answers": ["Iron & Wine", "The Tallest Man on Earth", "Fleet Foxes"]
   },
@@ -2568,16 +2568,16 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which singer released the 2014 indie pop album 'Broke with Expensive Taste'?",
+    "question": "Which rapper released the 2014 album 'Broke with Expensive Taste'?",
     "correct_answer": "Azealia Banks",
-    "incorrect_answers": ["Charli XCX", "Marina", "Sky Ferreira"]
+    "incorrect_answers": ["Angel Haze", "Iggy Azalea", "Rapsody"]
   },
   {
     "id": 284,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who released the concept album 'American IV: The Man Comes Around'?",
+    "question": "Who released the 2002 album 'American IV: The Man Comes Around'?",
     "correct_answer": "Johnny Cash",
     "incorrect_answers": ["Willie Nelson", "Chris Stapleton", "Sturgill Simpson"]
   },
@@ -2604,9 +2604,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which singer-songwriter released the 2017 album 'A Deeper Understanding'?",
+    "question": "Which rock band released the 2017 album 'A Deeper Understanding'?",
     "correct_answer": "The War on Drugs",
-    "incorrect_answers": ["Kurt Vile", "The National", "Wilco"]
+    "incorrect_answers": ["My Morning Jacket", "The National", "Wilco"]
   },
   {
     "id": 288,
@@ -2631,9 +2631,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What pop group released the album 'Emotion: Side B'?",
+    "question": "Which pop singer released the 2016 follow-up 'Emotion: Side B'?",
     "correct_answer": "Carly Rae Jepsen",
-    "incorrect_answers": ["Charli XCX", "Lorde", "HAIM"]
+    "incorrect_answers": ["Charli XCX", "Lorde", "Robyn"]
   },
 
   {
@@ -2643,14 +2643,14 @@
     "difficulty": "hard",
     "question": "Which alternative rapper released the album 'Veteran'?",
     "correct_answer": "JPEGMAFIA",
-    "incorrect_answers": ["Denzel Curry", "Brockhampton", "Vince Staples"]
+    "incorrect_answers": ["Denzel Curry", "Earl Sweatshirt", "Vince Staples"]
   },
   {
     "id": 292,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who composed the soundtrack for the video game 'Halo'?",
+    "question": "Who co-composed the music for the 2001 video game 'Halo: Combat Evolved'?",
     "correct_answer": "Martin O'Donnell",
     "incorrect_answers": ["Nobuo Uematsu", "Koji Kondo", "Yuzo Koshiro"]
   },
@@ -2668,7 +2668,7 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Who produced the album 'In Colour'?",
+    "question": "Which producer released the 2015 solo album 'In Colour'?",
     "correct_answer": "Jamie xx",
     "incorrect_answers": ["Four Tet", "Caribou", "Disclosure"]
   },
@@ -2688,25 +2688,25 @@
     "difficulty": "hard",
     "question": "Which rapper released the 2016 album 'Atrocity Exhibition'?",
     "correct_answer": "Danny Brown",
-    "incorrect_answers": ["Denzel Curry", "A$AP Rocky", "Flatbush Zombies"]
+    "incorrect_answers": ["Denzel Curry", "A$AP Rocky", "Freddie Gibbs"]
   },
   {
     "id": 297,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which singer released the album 'Titanic Rising'?",
-    "correct_answer": "Weyes Blood",
-    "incorrect_answers": ["Angel Olsen", "Lorde", "Julia Holter"]
+    "question": "Which of these keys has three sharps in its key signature?",
+    "correct_answer": "A major",
+    "incorrect_answers": ["D major", "E major", "G major"]
   },
   {
     "id": 298,
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which EDM group created the track 'Strobe'?",
+    "question": "Which electronic music producer created the 2009 track 'Strobe'?",
     "correct_answer": "Deadmau5",
-    "incorrect_answers": ["Above & Beyond", "Skrillex", "Trivecta"]
+    "incorrect_answers": ["Skrillex", "Kaskade", "Eric Prydz"]
   },
   {
     "id": 299,
@@ -2722,9 +2722,9 @@
     "category": "Music",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which rock band released the 1999 album 'Californication'?",
-    "correct_answer": "Red Hot Chili Peppers",
-    "incorrect_answers": ["Foo Fighters", "Green Day", "Stone Temple Pilots"]
+    "question": "Which singer-songwriter released the 1986 album 'Graceland'?",
+    "correct_answer": "Paul Simon",
+    "incorrect_answers": ["James Taylor", "Randy Newman", "Jackson Browne"]
   }
 ]
 
