@@ -51,7 +51,7 @@
     "difficulty": "easy",
     "question": "What animal is known for its black and white stripes?",
     "correct_answer": "Zebra",
-    "incorrect_answers": ["Tiger", "Panda", "Skunk"]
+    "incorrect_answers": ["Tiger", "Panda", "Cheetah"]
   },
   {
     "id": 7,
@@ -78,7 +78,7 @@
     "difficulty": "easy",
     "question": "Which animal carries its home on its back?",
     "correct_answer": "Turtle",
-    "incorrect_answers": ["Crab", "Lobster", "Armadillo"]
+    "incorrect_answers": ["Frog", "Lobster", "Armadillo"]
   },
   {
     "id": 10,
@@ -177,7 +177,7 @@
     "difficulty": "easy",
     "question": "Which animal produces wool?",
     "correct_answer": "Sheep",
-    "incorrect_answers": ["Goat", "Cow", "Pig"]
+    "incorrect_answers": ["Horse", "Cow", "Pig"]
   },
   {
     "id": 21,
@@ -195,7 +195,7 @@
     "difficulty": "easy",
     "question": "Which ocean animal has eight arms?",
     "correct_answer": "Octopus",
-    "incorrect_answers": ["Squid", "Starfish", "Jellyfish"]
+    "incorrect_answers": ["Crab", "Seahorse", "Lobster"]
   },
   {
     "id": 23,
@@ -211,9 +211,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which reptile has a shell?",
-    "correct_answer": "Turtle",
-    "incorrect_answers": ["Snake", "Lizard", "Crocodile"]
+    "question": "What body part does a snake flick out to pick up smells?",
+    "correct_answer": "Tongue",
+    "incorrect_answers": ["Tail", "Ear", "Fang"]
   },
   {
     "id": 25,
@@ -283,9 +283,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which animal is known for its very long neck?",
+    "question": "Which mammal is known for its very long neck?",
     "correct_answer": "Giraffe",
-    "incorrect_answers": ["Swan", "Ostrich", "Camel"]
+    "incorrect_answers": ["Elephant", "Zebra", "Moose"]
   },
   {
     "id": 33,
@@ -321,7 +321,7 @@
     "difficulty": "easy",
     "question": "Which animal sleeps hanging upside down?",
     "correct_answer": "Bat",
-    "incorrect_answers": ["Sloth", "Monkey", "Koala"]
+    "incorrect_answers": ["Squirrel", "Monkey", "Koala"]
   },
   {
     "id": 37,
@@ -411,7 +411,7 @@
     "difficulty": "easy",
     "question": "Which animal sprays a smelly liquid when scared?",
     "correct_answer": "Skunk",
-    "incorrect_answers": ["Porcupine", "Badger", "Weasel"]
+    "incorrect_answers": ["Porcupine", "Raccoon", "Rabbit"]
   },
   {
     "id": 47,
@@ -429,7 +429,7 @@
     "difficulty": "easy",
     "question": "Which animal has sharp quills for protection?",
     "correct_answer": "Porcupine",
-    "incorrect_answers": ["Hedgehog", "Armadillo", "Beaver"]
+    "incorrect_answers": ["Skunk", "Armadillo", "Beaver"]
   },
   {
     "id": 49,
@@ -490,7 +490,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is a female horse called?",
+    "question": "What is an adult female horse called?",
     "correct_answer": "Mare",
     "incorrect_answers": ["Stallion", "Filly", "Colt"]
   },
@@ -501,7 +501,7 @@
     "difficulty": "easy",
     "question": "Which animal curls into a ball when threatened?",
     "correct_answer": "Armadillo",
-    "incorrect_answers": ["Porcupine", "Turtle", "Skunk"]
+    "incorrect_answers": ["Raccoon", "Turtle", "Skunk"]
   },
   {
     "id": 57,
@@ -564,7 +564,7 @@
     "difficulty": "easy",
     "question": "What is a group of crows called?",
     "correct_answer": "Murder",
-    "incorrect_answers": ["Flock", "Gaggle", "Herd"]
+    "incorrect_answers": ["Pack", "Gaggle", "Herd"]
   },
   {
     "id": 64,
@@ -600,7 +600,7 @@
     "difficulty": "easy",
     "question": "What is a baby frog called?",
     "correct_answer": "Tadpole",
-    "incorrect_answers": ["Froglet", "Spawn", "Larva"]
+    "incorrect_answers": ["Fry", "Kit", "Chick"]
   },
   {
     "id": 68,
@@ -618,7 +618,7 @@
     "difficulty": "easy",
     "question": "What covers a turtle's body for protection?",
     "correct_answer": "Shell",
-    "incorrect_answers": ["Scales", "Fur", "Feathers"]
+    "incorrect_answers": ["Quills", "Fur", "Feathers"]
   },
   {
     "id": 70,
@@ -636,7 +636,7 @@
     "difficulty": "easy",
     "question": "What is a group of geese called?",
     "correct_answer": "Gaggle",
-    "incorrect_answers": ["Flock", "Herd", "Pack"]
+    "incorrect_answers": ["Pride", "Herd", "Pack"]
   },
   {
     "id": 72,
@@ -654,7 +654,7 @@
     "difficulty": "easy",
     "question": "What is a baby deer called?",
     "correct_answer": "Fawn",
-    "incorrect_answers": ["Calf", "Foal", "Kid"]
+    "incorrect_answers": ["Foal", "Lamb", "Joey"]
   },
   {
     "id": 74,
@@ -663,7 +663,7 @@
     "difficulty": "easy",
     "question": "Which animal starts life in water and later lives on land?",
     "correct_answer": "Frog",
-    "incorrect_answers": ["Fish", "Crab", "Snake"]
+    "incorrect_answers": ["Fish", "Dolphin", "Snake"]
   },
   {
     "id": 75,
@@ -672,16 +672,16 @@
     "difficulty": "easy",
     "question": "What is a baby swan called?",
     "correct_answer": "Cygnet",
-    "incorrect_answers": ["Chick", "Duckling", "Gosling"]
+    "incorrect_answers": ["Owlet", "Duckling", "Gosling"]
   },
   {
     "id": 76,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which animal digs for ants and termites to eat?",
-    "correct_answer": "Anteater",
-    "incorrect_answers": ["Armadillo", "Mole", "Groundhog"]
+    "question": "What word describes animals that are active at night?",
+    "correct_answer": "Nocturnal",
+    "incorrect_answers": ["Endangered", "Extinct", "Domesticated"]
   },
   {
     "id": 77,
@@ -724,9 +724,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is one of the slowest animals in the world?",
+    "question": "Which mammal is famous for being extremely slow?",
     "correct_answer": "Sloth",
-    "incorrect_answers": ["Koala", "Panda", "Turtle"]
+    "incorrect_answers": ["Koala", "Panda", "Rabbit"]
   },
   {
     "id": 82,
@@ -735,7 +735,7 @@
     "difficulty": "easy",
     "question": "Which large bird can spread its wings over 10 feet wide?",
     "correct_answer": "Albatross",
-    "incorrect_answers": ["Eagle", "Hawk", "Pelican"]
+    "incorrect_answers": ["Eagle", "Hawk", "Owl"]
   },
   {
     "id": 83,
@@ -780,7 +780,7 @@
     "difficulty": "easy",
     "question": "What is a baby rabbit called?",
     "correct_answer": "Kit",
-    "incorrect_answers": ["Bunny", "Pup", "Cub"]
+    "incorrect_answers": ["Calf", "Fawn", "Cub"]
   },
   {
     "id": 88,
@@ -805,9 +805,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which bird travels from the Arctic to Antarctica each year?",
-    "correct_answer": "Arctic tern",
-    "incorrect_answers": ["Penguin", "Seagull", "Puffin"]
+    "question": "Which bird drums on tree trunks with its beak?",
+    "correct_answer": "Woodpecker",
+    "incorrect_answers": ["Robin", "Crow", "Duck"]
   },
   {
     "id": 91,
@@ -832,9 +832,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is a baby duck called?",
-    "correct_answer": "Duckling",
-    "incorrect_answers": ["Chick", "Gosling", "Cygnet"]
+    "question": "What is a baby whale called?",
+    "correct_answer": "Calf",
+    "incorrect_answers": ["Cub", "Kit", "Fry"]
   },
   {
     "id": 94,
@@ -895,18 +895,18 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which caterpillar produces silk thread?",
-    "correct_answer": "Silkworm",
-    "incorrect_answers": ["Monarch caterpillar", "Woolly bear", "Hornworm"]
+    "question": "Which insect makes its own light to attract a mate?",
+    "correct_answer": "Firefly",
+    "incorrect_answers": ["Moth", "Cricket", "Dragonfly"]
   },
   {
     "id": 101,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the only continent where giraffes live in the wild?",
-    "correct_answer": "Africa",
-    "incorrect_answers": ["Asia", "South America", "Australia"]
+    "question": "What is the giraffe's closest living relative?",
+    "correct_answer": "Okapi",
+    "incorrect_answers": ["Zebra", "Camel", "Moose"]
   },
   {
     "id": 102,
@@ -924,7 +924,7 @@
     "difficulty": "medium",
     "question": "What is the collective noun for a group of owls?",
     "correct_answer": "Parliament",
-    "incorrect_answers": ["Murder", "Flock", "Congress"]
+    "incorrect_answers": ["Murder", "Gaggle", "Congress"]
   },
   {
     "id": 104,
@@ -942,14 +942,14 @@
     "difficulty": "medium",
     "question": "What is the process called when a snake sheds its skin?",
     "correct_answer": "Molting",
-    "incorrect_answers": ["Shedding", "Peeling", "Scaling"]
+    "incorrect_answers": ["Brooding", "Metamorphosis", "Regeneration"]
   },
   {
     "id": 106,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which great ape shares about 98% of its DNA with humans?",
+    "question": "Along with the bonobo, which great ape is the closest living relative of humans?",
     "correct_answer": "Chimpanzee",
     "incorrect_answers": ["Gorilla", "Orangutan", "Gibbon"]
   },
@@ -960,7 +960,7 @@
     "difficulty": "medium",
     "question": "What is a group of ravens called?",
     "correct_answer": "Unkindness",
-    "incorrect_answers": ["Murder", "Parliament", "Conspiracy"]
+    "incorrect_answers": ["Murder", "Parliament", "Kettle"]
   },
   {
     "id": 108,
@@ -1012,9 +1012,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is a baby kangaroo called?",
-    "correct_answer": "Joey",
-    "incorrect_answers": ["Kit", "Pup", "Cub"]
+    "question": "What is a baby hare called?",
+    "correct_answer": "Leveret",
+    "incorrect_answers": ["Cygnet", "Fawn", "Joey"]
   },
   {
     "id": 114,
@@ -1057,9 +1057,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which South American fish can deliver an electric shock?",
-    "correct_answer": "Electric eel",
-    "incorrect_answers": ["Piranha", "Arapaima", "Catfish"]
+    "question": "Despite its name, the electric eel is not a true eel. What kind of fish is it?",
+    "correct_answer": "Knifefish",
+    "incorrect_answers": ["Catfish", "Lamprey", "Lungfish"]
   },
   {
     "id": 119,
@@ -1075,7 +1075,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which ancient sea creature has blue blood?",
+    "question": "Which sea creature's blue blood is used to test medical products for bacterial toxins?",
     "correct_answer": "Horseshoe crab",
     "incorrect_answers": ["Lobster", "Sea urchin", "Starfish"]
   },
@@ -1113,7 +1113,7 @@
     "difficulty": "medium",
     "question": "Which North American frog can survive being partially frozen?",
     "correct_answer": "Wood frog",
-    "incorrect_answers": ["Bullfrog", "Tree frog", "Leopard frog"]
+    "incorrect_answers": ["Bullfrog", "Pickerel frog", "Leopard frog"]
   },
   {
     "id": 125,
@@ -1122,14 +1122,14 @@
     "difficulty": "medium",
     "question": "What is a group of flamingos called?",
     "correct_answer": "Flamboyance",
-    "incorrect_answers": ["Flock", "Colony", "Stand"]
+    "incorrect_answers": ["Prickle", "Gaggle", "Parliament"]
   },
   {
     "id": 126,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which African mammal has one of the strongest bite forces of any land animal?",
+    "question": "Which African land mammal has the strongest bite, measured at about 1,800 psi?",
     "correct_answer": "Hippopotamus",
     "incorrect_answers": ["Lion", "Gorilla", "Hyena"]
   },
@@ -1176,14 +1176,14 @@
     "difficulty": "medium",
     "question": "What is a group of jellyfish called?",
     "correct_answer": "Smack",
-    "incorrect_answers": ["Bloom", "Swarm", "School"]
+    "incorrect_answers": ["Shiver", "Pod", "Gaggle"]
   },
   {
     "id": 132,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which whale can hold its breath for over two hours?",
+    "question": "Which whale made a record dive lasting 222 minutes?",
     "correct_answer": "Cuvier's beaked whale",
     "incorrect_answers": ["Sperm whale", "Blue whale", "Humpback whale"]
   },
@@ -1192,18 +1192,18 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the fastest fish in the ocean?",
+    "question": "Which fish is often called the ocean's fastest, based on a claimed speed of 68 mph?",
     "correct_answer": "Sailfish",
-    "incorrect_answers": ["Marlin", "Swordfish", "Tuna"]
+    "incorrect_answers": ["Barracuda", "Swordfish", "Mackerel"]
   },
   {
     "id": 134,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which insect has a brain that takes up a large portion of its body?",
-    "correct_answer": "Ant",
-    "incorrect_answers": ["Bee", "Beetle", "Fly"]
+    "question": "Which insect does a waggle dance to tell nestmates where food is?",
+    "correct_answer": "Honeybee",
+    "incorrect_answers": ["Fire ant", "Monarch butterfly", "Termite"]
   },
   {
     "id": 135,
@@ -1219,18 +1219,18 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which Australian lizard displays a large frill when threatened?",
-    "correct_answer": "Frilled lizard",
-    "incorrect_answers": ["Bearded dragon", "Blue-tongued skink", "Thorny devil"]
+    "question": "Which Australian desert lizard collects water through channels in its skin that lead to its mouth?",
+    "correct_answer": "Thorny devil",
+    "incorrect_answers": ["Frilled lizard", "Bearded dragon", "Blue-tongued skink"]
   },
   {
     "id": 137,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What percentage of DNA do humans share with bananas?",
-    "correct_answer": "About 60%",
-    "incorrect_answers": ["About 25%", "About 85%", "About 10%"]
+    "question": "Which bird is the fastest animal in the world, topping 200 mph in a dive?",
+    "correct_answer": "Peregrine falcon",
+    "incorrect_answers": ["Golden eagle", "Osprey", "Common swift"]
   },
   {
     "id": 138,
@@ -1239,7 +1239,7 @@
     "difficulty": "medium",
     "question": "Which marine mammal sleeps with half its brain at a time?",
     "correct_answer": "Dolphin",
-    "incorrect_answers": ["Seal", "Sea lion", "Manatee"]
+    "incorrect_answers": ["Sea otter", "Polar bear", "Harp seal"]
   },
   {
     "id": 139,
@@ -1264,9 +1264,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "How long does an adult mayfly typically live?",
-    "correct_answer": "24 hours or less",
-    "incorrect_answers": ["1 week", "1 month", "3 days"]
+    "question": "Which insect has a species whose adult females live less than five minutes?",
+    "correct_answer": "Mayfly",
+    "incorrect_answers": ["Dragonfly", "Cicada", "Housefly"]
   },
   {
     "id": 142,
@@ -1311,7 +1311,7 @@
     "difficulty": "medium",
     "question": "Which insect can lift 50 times its own body weight?",
     "correct_answer": "Ant",
-    "incorrect_answers": ["Beetle", "Grasshopper", "Bee"]
+    "incorrect_answers": ["Butterfly", "Grasshopper", "Bee"]
   },
   {
     "id": 147,
@@ -1320,7 +1320,7 @@
     "difficulty": "medium",
     "question": "What is a group of rhinoceroses called?",
     "correct_answer": "Crash",
-    "incorrect_answers": ["Herd", "Pod", "Gang"]
+    "incorrect_answers": ["Bloat", "Pod", "Gang"]
   },
   {
     "id": 148,
@@ -1345,7 +1345,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which microscopic animal can survive extreme heat, cold, and radiation?",
+    "question": "Which microscopic animal survived 10 days in the vacuum of space in 2007?",
     "correct_answer": "Tardigrade",
     "incorrect_answers": ["Amoeba", "Rotifer", "Nematode"]
   },
@@ -1354,9 +1354,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is an animal that primarily eats insects called?",
-    "correct_answer": "Insectivore",
-    "incorrect_answers": ["Carnivore", "Omnivore", "Herbivore"]
+    "question": "What do piscivores mainly eat?",
+    "correct_answer": "Fish",
+    "incorrect_answers": ["Fruit", "Seeds", "Insects"]
   },
   {
     "id": 152,
@@ -1374,7 +1374,7 @@
     "difficulty": "medium",
     "question": "What is a group of kangaroos called?",
     "correct_answer": "Mob",
-    "incorrect_answers": ["Herd", "Pack", "Troop"]
+    "incorrect_answers": ["Pride", "Pack", "Pod"]
   },
   {
     "id": 154,
@@ -1383,7 +1383,7 @@
     "difficulty": "medium",
     "question": "Which fish can breathe air and walk on land using its fins?",
     "correct_answer": "Mudskipper",
-    "incorrect_answers": ["Catfish", "Lungfish", "Carp"]
+    "incorrect_answers": ["Swordfish", "Trout", "Carp"]
   },
   {
     "id": 155,
@@ -1399,7 +1399,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which tropical bird is famous for elaborate courtship dances?",
+    "question": "Which colorful animal of New Guinea is famous for its elaborate courtship dances?",
     "correct_answer": "Bird of paradise",
     "incorrect_answers": ["Peacock", "Toucan", "Macaw"]
   },
@@ -1426,9 +1426,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is a group of crows called?",
-    "correct_answer": "Murder",
-    "incorrect_answers": ["Flock", "Parliament", "Colony"]
+    "question": "Crows, ravens, jays, and magpies all belong to which bird group?",
+    "correct_answer": "Corvids",
+    "incorrect_answers": ["Raptors", "Finches", "Waterfowl"]
   },
   {
     "id": 160,
@@ -1444,7 +1444,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the largest invertebrate on Earth?",
+    "question": "What is the heaviest invertebrate on Earth?",
     "correct_answer": "Colossal squid",
     "incorrect_answers": ["Giant squid", "Japanese spider crab", "Giant Pacific octopus"]
   },
@@ -1498,7 +1498,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the only marsupial native to North America?",
+    "question": "What is the only marsupial native to the United States and Canada?",
     "correct_answer": "Virginia opossum",
     "incorrect_answers": ["Raccoon", "Armadillo", "Groundhog"]
   },
@@ -1518,16 +1518,16 @@
     "difficulty": "medium",
     "question": "What is a group of butterflies called?",
     "correct_answer": "Kaleidoscope",
-    "incorrect_answers": ["Flutter", "Swarm", "Cloud"]
+    "incorrect_answers": ["Gaggle", "Pride", "Smack"]
   },
   {
     "id": 170,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which large mammal sleeps only about 30 minutes per day?",
-    "correct_answer": "Giraffe",
-    "incorrect_answers": ["Horse", "Elephant", "Deer"]
+    "question": "Which large land mammal averages only about two hours of sleep a day in the wild?",
+    "correct_answer": "African elephant",
+    "incorrect_answers": ["Lion", "Hippopotamus", "Baboon"]
   },
   {
     "id": 171,
@@ -1536,7 +1536,7 @@
     "difficulty": "medium",
     "question": "What is the largest species of lizard?",
     "correct_answer": "Komodo dragon",
-    "incorrect_answers": ["Monitor lizard", "Green iguana", "Gila monster"]
+    "incorrect_answers": ["Perentie", "Green iguana", "Gila monster"]
   },
   {
     "id": 172,
@@ -1597,9 +1597,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which insect can see ultraviolet light?",
-    "correct_answer": "Bee",
-    "incorrect_answers": ["Ant", "Beetle", "Grasshopper"]
+    "question": "Honeybees can see blue, green, and which kind of light that is invisible to humans?",
+    "correct_answer": "Ultraviolet",
+    "incorrect_answers": ["Infrared", "Radio waves", "X-rays"]
   },
   {
     "id": 179,
@@ -1626,16 +1626,16 @@
     "difficulty": "medium",
     "question": "Which land mammal is unable to jump?",
     "correct_answer": "Elephant",
-    "incorrect_answers": ["Hippopotamus", "Rhinoceros", "Sloth"]
+    "incorrect_answers": ["Bison", "Horse", "Lion"]
   },
   {
     "id": 182,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which hummingbird has a beak longer than its body?",
-    "correct_answer": "Sword-billed hummingbird",
-    "incorrect_answers": ["Bee hummingbird", "Ruby-throated hummingbird", "Giant hummingbird"]
+    "question": "Which hummingbird is the smallest bird in the world?",
+    "correct_answer": "Bee hummingbird",
+    "incorrect_answers": ["Sword-billed hummingbird", "Ruby-throated hummingbird", "Giant hummingbird"]
   },
   {
     "id": 183,
@@ -1662,14 +1662,14 @@
     "difficulty": "medium",
     "question": "What is a group of hippopotamuses called?",
     "correct_answer": "Bloat",
-    "incorrect_answers": ["Herd", "Pod", "Crash"]
+    "incorrect_answers": ["Gaggle", "Pride", "Crash"]
   },
   {
     "id": 186,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which fish can change from female to male?",
+    "question": "Which fish can change from male to female?",
     "correct_answer": "Clownfish",
     "incorrect_answers": ["Seahorse", "Goldfish", "Betta"]
   },
@@ -1734,7 +1734,7 @@
     "difficulty": "medium",
     "question": "What is a group of parrots called?",
     "correct_answer": "Pandemonium",
-    "incorrect_answers": ["Flock", "Company", "Parliament"]
+    "incorrect_answers": ["Murder", "Gaggle", "Parliament"]
   },
   {
     "id": 194,
@@ -1750,9 +1750,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What adaptation allows camels to survive in deserts?",
-    "correct_answer": "Fat storage in humps",
-    "incorrect_answers": ["Water storage in humps", "Extra kidneys", "Thick fur"]
+    "question": "What do camels store in their humps?",
+    "correct_answer": "Fat",
+    "incorrect_answers": ["Water", "Muscle", "Air"]
   },
   {
     "id": 196,
@@ -1822,9 +1822,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for organisms that produce light through chemical reactions?",
+    "question": "What is the term for light produced by a chemical reaction inside a living organism?",
     "correct_answer": "Bioluminescence",
-    "incorrect_answers": ["Phosphorescence", "Fluorescence", "Chemiluminescence"]
+    "incorrect_answers": ["Phosphorescence", "Fluorescence", "Incandescence"]
   },
   {
     "id": 204,
@@ -1849,7 +1849,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "How many aortic arches function as hearts in an earthworm?",
+    "question": "How many pairs of aortic arches act as hearts in a common earthworm?",
     "correct_answer": "5",
     "incorrect_answers": ["3", "7", "10"]
   },
@@ -1878,7 +1878,7 @@
     "difficulty": "hard",
     "question": "What is the vomeronasal organ in snakes also known as?",
     "correct_answer": "Jacobson's organ",
-    "incorrect_answers": ["Olfactory pit", "Nasal concha", "Chemoreceptor bulb"]
+    "incorrect_answers": ["Johnston's organ", "Eimer's organ", "Olfactory pit"]
   },
   {
     "id": 210,
@@ -1894,9 +1894,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which protein gives spider silk its remarkable strength?",
+    "question": "Which protein gives orb-weaver webs their remarkable strength?",
     "correct_answer": "Spidroin",
-    "incorrect_answers": ["Fibroin", "Keratin", "Collagen"]
+    "incorrect_answers": ["Elastin", "Keratin", "Collagen"]
   },
   {
     "id": 212,
@@ -1923,7 +1923,7 @@
     "difficulty": "hard",
     "question": "What neurotoxin is found in pufferfish?",
     "correct_answer": "Tetrodotoxin",
-    "incorrect_answers": ["Saxitoxin", "Batrachotoxin", "Conotoxin"]
+    "incorrect_answers": ["Bungarotoxin", "Batrachotoxin", "Conotoxin"]
   },
   {
     "id": 215,
@@ -1939,16 +1939,16 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which carotenoid pigment gives flamingos their pink color?",
+    "question": "Which carotenoid is the main pigment in pink flamingo feathers?",
     "correct_answer": "Canthaxanthin",
-    "incorrect_answers": ["Beta-carotene", "Lycopene", "Zeaxanthin"]
+    "incorrect_answers": ["Lutein", "Lycopene", "Zeaxanthin"]
   },
   {
     "id": 217,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the general term for organisms that thrive in extreme environments?",
+    "question": "What general term describes organisms that thrive where most life can't, from hot springs to salt lakes to polar ice?",
     "correct_answer": "Extremophile",
     "incorrect_answers": ["Thermophile", "Halophile", "Psychrophile"]
   },
@@ -1957,7 +1957,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which diving mammal has the highest concentration of myoglobin in its muscles?",
+    "question": "The first protein structure ever solved, in 1958, was myoglobin from which animal?",
     "correct_answer": "Sperm whale",
     "incorrect_answers": ["Weddell seal", "Bottlenose dolphin", "Sea otter"]
   },
@@ -1968,7 +1968,7 @@
     "difficulty": "hard",
     "question": "What term describes animals that eat feces as part of their diet?",
     "correct_answer": "Coprophagous",
-    "incorrect_answers": ["Saprophagous", "Detritivorous", "Necrophagous"]
+    "incorrect_answers": ["Saprophagous", "Xylophagous", "Necrophagous"]
   },
   {
     "id": 220,
@@ -1993,7 +1993,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What molecule is responsible for oxygen transport in arthropod blood?",
+    "question": "Which copper-based molecule carries oxygen in the blood of crabs and lobsters?",
     "correct_answer": "Hemocyanin",
     "incorrect_answers": ["Hemoglobin", "Myoglobin", "Chlorocruorin"]
   },
@@ -2002,18 +2002,18 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for animals that can survive without oxygen for extended periods?",
-    "correct_answer": "Facultative anaerobe",
-    "incorrect_answers": ["Obligate aerobe", "Microaerophile", "Aerotolerant"]
+    "question": "Which fish survives oxygen-free winter ponds by producing alcohol in its body?",
+    "correct_answer": "Crucian carp",
+    "incorrect_answers": ["Rainbow trout", "Northern pike", "European perch"]
   },
   {
     "id": 224,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which structure in bird feathers creates iridescent colors?",
+    "question": "Stacked layers of which pigment-filled structures make hummingbird feathers iridescent?",
     "correct_answer": "Melanosomes",
-    "incorrect_answers": ["Pigment cells", "Keratin layers", "Chromatophores"]
+    "incorrect_answers": ["Chromatophores", "Iridophores", "Leucophores"]
   },
   {
     "id": 225,
@@ -2029,9 +2029,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which deep-sea fish has the largest teeth relative to body size?",
+    "question": "Which deep-sea fish holds the Guinness record for the largest teeth relative to head size?",
     "correct_answer": "Sloane's viperfish",
-    "incorrect_answers": ["Anglerfish", "Dragonfish", "Hatchetfish"]
+    "incorrect_answers": ["Anglerfish", "Gulper eel", "Hatchetfish"]
   },
   {
     "id": 227,
@@ -2047,16 +2047,16 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which protein allows Arctic fish to survive freezing temperatures?",
-    "correct_answer": "Antifreeze glycoproteins",
-    "incorrect_answers": ["Cryoprotein", "Ice nucleating protein", "Heat shock protein"]
+    "question": "Which blood protein do Antarctica's white-blooded icefish lack as adults?",
+    "correct_answer": "Hemoglobin",
+    "incorrect_answers": ["Albumin", "Fibrinogen", "Immunoglobulin"]
   },
   {
     "id": 229,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the ability to enter a state of suspended animation?",
+    "question": "What is the general term for the near-total metabolic shutdown tardigrades use to survive freezing, drying, or lack of oxygen?",
     "correct_answer": "Cryptobiosis",
     "incorrect_answers": ["Anhydrobiosis", "Diapause", "Quiescence"]
   },
@@ -2065,7 +2065,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which animal has the most complex eyes with 16 types of color receptors?",
+    "question": "Which animal has eyes with up to 16 types of photoreceptor cells?",
     "correct_answer": "Mantis shrimp",
     "incorrect_answers": ["Eagle", "Dragonfly", "Jumping spider"]
   },
@@ -2074,16 +2074,16 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for defensive behavior of appearing larger when threatened?",
+    "question": "What is the term for bluffing displays, such as flashing eyespots, that startle a predator?",
     "correct_answer": "Deimatic behavior",
-    "incorrect_answers": ["Aposematism", "Startle display", "Thanatosis"]
+    "incorrect_answers": ["Aposematism", "Autotomy", "Thanatosis"]
   },
   {
     "id": 232,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which structure in the ear allows animals to detect acceleration and gravity?",
+    "question": "Which structures in the inner ear detect gravity and straight-line acceleration?",
     "correct_answer": "Otolith organs",
     "incorrect_answers": ["Cochlea", "Semicircular canals", "Tympanic membrane"]
   },
@@ -2092,18 +2092,18 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the chemical that triggers alarm responses in fish called?",
+    "question": "Which German word names the alarm chemical released by injured fish such as minnows?",
     "correct_answer": "Schreckstoff",
-    "incorrect_answers": ["Alarm pheromone", "Distress hormone", "Fear factor"]
+    "incorrect_answers": ["Zeitgeber", "Zugunruhe", "Umwelt"]
   },
   {
     "id": 234,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which animal has the fastest strike in the animal kingdom?",
+    "question": "Which animal throws the fastest punch in nature, at about 50 mph?",
     "correct_answer": "Mantis shrimp",
-    "incorrect_answers": ["Trap-jaw ant", "Chameleon", "Rattlesnake"]
+    "incorrect_answers": ["Pistol shrimp", "Coconut crab", "Kangaroo"]
   },
   {
     "id": 235,
@@ -2128,7 +2128,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which structure in arthropods functions similarly to the liver?",
+    "question": "What is the scientific name for the digestive organ of lobsters that cooks call tomalley?",
     "correct_answer": "Hepatopancreas",
     "incorrect_answers": ["Malpighian tubules", "Green gland", "Fat body"]
   },
@@ -2137,18 +2137,18 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for animals that can detect polarized light?",
-    "correct_answer": "Polarization sensitivity",
-    "incorrect_answers": ["Photosensitivity", "UV vision", "Infrared detection"]
+    "question": "Honeybees can navigate under a partly cloudy sky by sensing what property of its light?",
+    "correct_answer": "Polarization",
+    "incorrect_answers": ["Coherence", "Phase", "Speed"]
   },
   {
     "id": 239,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which insect has the most acute hearing in the animal kingdom?",
+    "question": "Which insect can hear sounds up to 300 kHz, higher than any other animal?",
     "correct_answer": "Greater wax moth",
-    "incorrect_answers": ["Bat", "Dolphin", "Owl"]
+    "incorrect_answers": ["Field cricket", "Katydid", "Cicada"]
   },
   {
     "id": 240,
@@ -2157,32 +2157,32 @@
     "difficulty": "hard",
     "question": "What is the term for vestigial hind limb structures found in some snakes?",
     "correct_answer": "Pelvic spurs",
-    "incorrect_answers": ["Vestigial legs", "Rudimentary limbs", "Cloacal appendages"]
+    "incorrect_answers": ["Claspers", "Hemipenes", "Dewclaws"]
   },
   {
     "id": 241,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which cells in electric eels produce electricity?",
-    "correct_answer": "Electrocytes",
-    "incorrect_answers": ["Neurons", "Myocytes", "Electroplaques"]
+    "question": "The shock-producing cells of electric eels evolved from which type of cell?",
+    "correct_answer": "Muscle cells",
+    "incorrect_answers": ["Nerve cells", "Skin cells", "Blood cells"]
   },
   {
     "id": 242,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the behavior of caring for offspring of the same species?",
+    "question": "What is the term for caring for young that are not one's own direct offspring?",
     "correct_answer": "Alloparenting",
-    "incorrect_answers": ["Parental investment", "Brood care", "Cooperative breeding"]
+    "incorrect_answers": ["Parental investment", "Kin recognition", "Filial imprinting"]
   },
   {
     "id": 243,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which marine animal produces the most potent venom by LD50 value?",
+    "question": "Which marine animal does NOAA name as the most venomous in the sea?",
     "correct_answer": "Box jellyfish",
     "incorrect_answers": ["Blue-ringed octopus", "Cone snail", "Stonefish"]
   },
@@ -2209,7 +2209,7 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the co-evolution of two interdependent species?",
+    "question": "What is the term for two species shaping each other's adaptations over time, as flowers and pollinators do?",
     "correct_answer": "Coevolution",
     "incorrect_answers": ["Sympatric speciation", "Parallel evolution", "Convergent evolution"]
   },
@@ -2218,9 +2218,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which organ in weakly electric fish detects electrical fields?",
-    "correct_answer": "Electroreceptors",
-    "incorrect_answers": ["Ampullary organs", "Tuberous organs", "Lateral line"]
+    "question": "When two weakly electric fish meet, what do they shift to avoid jamming each other's signals?",
+    "correct_answer": "Discharge frequency",
+    "incorrect_answers": ["Swimming depth", "Skin color", "Body temperature"]
   },
   {
     "id": 248,
@@ -2236,9 +2236,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which structure in nocturnal animals' eyes enhances night vision?",
+    "question": "Which reflective layer behind the retina improves night vision in many animals?",
     "correct_answer": "Tapetum lucidum",
-    "incorrect_answers": ["Rod cells", "Retinal pigment", "Choroid layer"]
+    "incorrect_answers": ["Sclera", "Cornea", "Optic disc"]
   },
   {
     "id": 250,
@@ -2254,9 +2254,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which proteins allow hagfish to produce their defensive slime?",
-    "correct_answer": "Mucins and thread cells",
-    "incorrect_answers": ["Collagen fibers", "Elastin proteins", "Keratin strands"]
+    "question": "What two components make up the slime of hagfish?",
+    "correct_answer": "Mucus and protein threads",
+    "incorrect_answers": ["Collagen and oil", "Silk and wax", "Chitin and saliva"]
   },
   {
     "id": 252,
@@ -2265,16 +2265,16 @@
     "difficulty": "hard",
     "question": "What is the term for the study of animal distribution patterns?",
     "correct_answer": "Zoogeography",
-    "incorrect_answers": ["Biogeography", "Ecology", "Chorology"]
+    "incorrect_answers": ["Phytogeography", "Morphology", "Paleontology"]
   },
   {
     "id": 253,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which structure in the inner ear converts sound to electrical signals?",
+    "question": "Which structure inside the cochlea holds the hair cells that turn sound into nerve signals?",
     "correct_answer": "Organ of Corti",
-    "incorrect_answers": ["Cochlea", "Basilar membrane", "Tectorial membrane"]
+    "incorrect_answers": ["Oval window", "Tectorial membrane", "Eustachian tube"]
   },
   {
     "id": 254,
@@ -2290,16 +2290,16 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the phenomenon where animals synchronize biological clocks?",
+    "question": "What is the term for an animal's internal clock syncing to an outside cycle such as daylight?",
     "correct_answer": "Entrainment",
-    "incorrect_answers": ["Synchronization", "Phase locking", "Circadian rhythm"]
+    "incorrect_answers": ["Acclimation", "Habituation", "Imprinting"]
   },
   {
     "id": 256,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which structure allows dolphins to echolocate?",
+    "question": "Which fatty structure in a dolphin's forehead focuses sound for echolocation?",
     "correct_answer": "Melon",
     "incorrect_answers": ["Blowhole", "Rostrum", "Dorsal fin"]
   },
@@ -2317,27 +2317,27 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which enzyme breaks down cellulose in herbivore digestive systems?",
-    "correct_answer": "Cellulase",
-    "incorrect_answers": ["Amylase", "Lipase", "Protease"]
+    "question": "Which chamber of a cow's stomach is known as the true stomach?",
+    "correct_answer": "Abomasum",
+    "incorrect_answers": ["Rumen", "Reticulum", "Omasum"]
   },
   {
     "id": 259,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the resting stage in insect development?",
+    "question": "What is the term for the pause in development that many insects use to wait out harsh seasons?",
     "correct_answer": "Diapause",
-    "incorrect_answers": ["Pupation", "Dormancy", "Metamorphosis"]
+    "incorrect_answers": ["Pupation", "Ecdysis", "Metamorphosis"]
   },
   {
     "id": 260,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which social insect colony structure is found in naked mole rats?",
+    "question": "What is the term for the ant-like social system of naked mole-rats, with one breeding queen and many workers?",
     "correct_answer": "Eusociality",
-    "incorrect_answers": ["Hierarchy", "Matriarchy", "Colony structure"]
+    "incorrect_answers": ["Polyandry", "Commensalism", "Territoriality"]
   },
   {
     "id": 261,
@@ -2346,16 +2346,16 @@
     "difficulty": "hard",
     "question": "What is the iron-containing molecule that gives blood its red color?",
     "correct_answer": "Heme",
-    "incorrect_answers": ["Iron oxide", "Hemoglobin", "Ferritin"]
+    "incorrect_answers": ["Iron oxide", "Bilirubin", "Ferritin"]
   },
   {
     "id": 262,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for animals producing viable offspring with different species?",
+    "question": "What is the term for breeding between two different species, such as a horse and a donkey producing a mule?",
     "correct_answer": "Hybridization",
-    "incorrect_answers": ["Cross-breeding", "Outbreeding", "Interspecific mating"]
+    "incorrect_answers": ["Speciation", "Inbreeding", "Parthenogenesis"]
   },
   {
     "id": 263,
@@ -2371,27 +2371,27 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the study of parasites?",
-    "correct_answer": "Parasitology",
-    "incorrect_answers": ["Helminthology", "Entomology", "Protozoology"]
+    "question": "The parasite Toxoplasma gondii can reproduce sexually only inside which animals?",
+    "correct_answer": "Cats",
+    "incorrect_answers": ["Dogs", "Rats", "Pigs"]
   },
   {
     "id": 265,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which brain structure controls circadian rhythms in mammals?",
+    "question": "Which brain structure is the master clock for circadian rhythms in mammals?",
     "correct_answer": "Suprachiasmatic nucleus",
-    "incorrect_answers": ["Pineal gland", "Hypothalamus", "Pituitary gland"]
+    "incorrect_answers": ["Pineal gland", "Cerebellum", "Pituitary gland"]
   },
   {
     "id": 266,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for animals that eat bones?",
+    "question": "What is the term for eating bones, a habit seen in giraffes and tortoises?",
     "correct_answer": "Osteophagy",
-    "incorrect_answers": ["Osteovore", "Calcivore", "Bone consumption"]
+    "incorrect_answers": ["Geophagy", "Hematophagy", "Xylophagy"]
   },
   {
     "id": 267,
@@ -2407,9 +2407,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the scientific term for animal classification?",
+    "question": "Which science names animals and sorts them into groups such as families and genera?",
     "correct_answer": "Taxonomy",
-    "incorrect_answers": ["Systematics", "Cladistics", "Phylogenetics"]
+    "incorrect_answers": ["Morphology", "Phenology", "Ethology"]
   },
   {
     "id": 269,
@@ -2427,25 +2427,25 @@
     "difficulty": "hard",
     "question": "What is the term for an organism that can produce both eggs and sperm?",
     "correct_answer": "Hermaphrodite",
-    "incorrect_answers": ["Monoecious", "Dioecious", "Protandrous"]
+    "incorrect_answers": ["Gonochorist", "Parthenogen", "Heterotroph"]
   },
   {
     "id": 271,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for animals that eat coral?",
-    "correct_answer": "Corallivore",
-    "incorrect_answers": ["Polypivore", "Cnidivore", "Reef feeder"]
+    "question": "Which echinoderm is notorious for eating living coral on tropical reefs?",
+    "correct_answer": "Crown-of-thorns starfish",
+    "incorrect_answers": ["Sunflower starfish", "Ochre starfish", "Bat starfish"]
   },
   {
     "id": 272,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which bird has the fastest recorded wingbeat?",
-    "correct_answer": "Horned sungem",
-    "incorrect_answers": ["Ruby-throated hummingbird", "Bee hummingbird", "Amethyst woodstar"]
+    "question": "Which hummingbird can reach 200 wingbeats per second during courtship, according to Guinness World Records?",
+    "correct_answer": "Ruby-throated hummingbird",
+    "incorrect_answers": ["Horned sungem", "Bee hummingbird", "Amethyst woodstar"]
   },
   {
     "id": 273,
@@ -2461,27 +2461,27 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for a group of genes inherited together on a chromosome?",
+    "question": "What is the term for genes on the same chromosome that tend to be inherited together?",
     "correct_answer": "Linkage group",
-    "incorrect_answers": ["Gene cluster", "Haplotype", "Operon"]
+    "incorrect_answers": ["Karyotype", "Operon", "Codon"]
   },
   {
     "id": 275,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which deep-sea organism can withstand pressures exceeding 1,000 atmospheres?",
-    "correct_answer": "Hadal snailfish",
-    "incorrect_answers": ["Giant squid", "Anglerfish", "Vampire squid"]
+    "question": "Which type of fish was filmed at a record depth of 8,336 meters in 2022?",
+    "correct_answer": "Snailfish",
+    "incorrect_answers": ["Anglerfish", "Viperfish", "Fangtooth"]
   },
   {
     "id": 276,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the navigation system birds use during migration called?",
-    "correct_answer": "Magnetoreception",
-    "incorrect_answers": ["Celestial navigation", "Landmark recognition", "Solar compass"]
+    "question": "Which light-sensitive protein in birds' eyes may help them sense Earth's magnetic field?",
+    "correct_answer": "Cryptochrome",
+    "incorrect_answers": ["Rhodopsin", "Keratin", "Crystallin"]
   },
   {
     "id": 277,
@@ -2497,9 +2497,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for animals that can survive extreme pH levels?",
-    "correct_answer": "Acidophile or Alkaliphile",
-    "incorrect_answers": ["Extremophile", "Halophile", "Barophile"]
+    "question": "Which type of fish survives in Kenya's hot, highly alkaline Lake Magadi?",
+    "correct_answer": "Tilapia",
+    "incorrect_answers": ["Nile perch", "Catfish", "Lungfish"]
   },
   {
     "id": 279,
@@ -2526,16 +2526,16 @@
     "difficulty": "hard",
     "question": "What is the process called when insects shed their exoskeleton?",
     "correct_answer": "Ecdysis",
-    "incorrect_answers": ["Molting", "Metamorphosis", "Pupation"]
+    "incorrect_answers": ["Diapause", "Metamorphosis", "Pupation"]
   },
   {
     "id": 282,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which hormone controls the molting process in insects?",
+    "question": "Which steroid hormone triggers molting in insects?",
     "correct_answer": "Ecdysone",
-    "incorrect_answers": ["Juvenile hormone", "Molting hormone", "Growth hormone"]
+    "incorrect_answers": ["Juvenile hormone", "Thyroxine", "Growth hormone"]
   },
   {
     "id": 283,
@@ -2571,7 +2571,7 @@
     "difficulty": "hard",
     "question": "Which receptor type detects changes in body position?",
     "correct_answer": "Proprioceptors",
-    "incorrect_answers": ["Mechanoreceptors", "Chemoreceptors", "Nociceptors"]
+    "incorrect_answers": ["Photoreceptors", "Chemoreceptors", "Nociceptors"]
   },
   {
     "id": 287,
@@ -2580,7 +2580,7 @@
     "difficulty": "hard",
     "question": "What is the term for the complete set of genes in an organism?",
     "correct_answer": "Genome",
-    "incorrect_answers": ["Genotype", "Phenotype", "Proteome"]
+    "incorrect_answers": ["Transcriptome", "Phenotype", "Proteome"]
   },
   {
     "id": 288,
@@ -2623,9 +2623,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which gas do most fish extract from water for respiration?",
-    "correct_answer": "Dissolved oxygen",
-    "incorrect_answers": ["Carbon dioxide", "Nitrogen", "Hydrogen"]
+    "question": "Which flow system lets fish gills absorb so much oxygen from the water?",
+    "correct_answer": "Countercurrent exchange",
+    "incorrect_answers": ["Concurrent exchange", "Tidal ventilation", "Osmotic filtration"]
   },
   {
     "id": 293,
@@ -2650,16 +2650,16 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for an animal's home range that it defends?",
-    "correct_answer": "Territory",
-    "incorrect_answers": ["Habitat", "Niche", "Range"]
+    "question": "What is the term for territorial animals being less aggressive toward familiar neighbors than toward strangers?",
+    "correct_answer": "Dear enemy effect",
+    "incorrect_answers": ["Allee effect", "Bruce effect", "Westermarck effect"]
   },
   {
     "id": 296,
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which layer of skin contains blood vessels and nerve endings?",
+    "question": "Which middle layer of mammal skin contains hair follicles and sweat glands?",
     "correct_answer": "Dermis",
     "incorrect_answers": ["Epidermis", "Hypodermis", "Stratum corneum"]
   },
@@ -2668,9 +2668,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the term for the study of animal development from embryo to adult?",
-    "correct_answer": "Developmental biology",
-    "incorrect_answers": ["Embryology", "Ontogeny", "Morphogenesis"]
+    "question": "In animal development, what is the hollow ball of cells that forms after early cell division?",
+    "correct_answer": "Blastula",
+    "incorrect_answers": ["Morula", "Gastrula", "Zygote"]
   },
   {
     "id": 298,
@@ -2679,7 +2679,7 @@
     "difficulty": "hard",
     "question": "Which blood cells are responsible for immune response?",
     "correct_answer": "Leukocytes",
-    "incorrect_answers": ["Erythrocytes", "Thrombocytes", "Platelets"]
+    "incorrect_answers": ["Erythrocytes", "Thrombocytes", "Reticulocytes"]
   },
   {
     "id": 299,
@@ -2695,9 +2695,9 @@
     "category": "Animals",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which protein complex is responsible for ATP synthesis in mitochondria?",
-    "correct_answer": "ATP synthase",
-    "incorrect_answers": ["Cytochrome c", "NADH dehydrogenase", "Succinate dehydrogenase"]
+    "question": "Which tissue lets hibernating mammals make heat without shivering?",
+    "correct_answer": "Brown fat",
+    "incorrect_answers": ["White fat", "Smooth muscle", "Cartilage"]
   }
 ]
   
