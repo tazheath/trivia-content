@@ -15,14 +15,14 @@
     "difficulty": "easy",
     "question": "What is the longest river in the world?",
     "correct_answer": "Nile River",
-    "incorrect_answers": ["Amazon River", "Yangtze River", "Mississippi River"]
+    "incorrect_answers": ["Congo River", "Yangtze River", "Mississippi River"]
   },
   {
     "id": 3,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which country is known as the Land of the Rising Sun?",
+    "question": "Which country's flag is a red circle on a plain white background?",
     "correct_answer": "Japan",
     "incorrect_answers": ["China", "South Korea", "Thailand"]
   },
@@ -40,7 +40,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which U.S. state is famous for its many islands and volcanoes?",
+    "question": "Which U.S. state is made up entirely of islands?",
     "correct_answer": "Hawaii",
     "incorrect_answers": ["Florida", "Alaska", "California"]
   },
@@ -60,7 +60,7 @@
     "difficulty": "easy",
     "question": "Which continent is also a country?",
     "correct_answer": "Australia",
-    "incorrect_answers": ["Greenland", "South America", "Africa"]
+    "incorrect_answers": ["Europe", "South America", "Africa"]
   },
   {
     "id": 8,
@@ -140,7 +140,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which continent is located entirely in the Southern Hemisphere?",
+    "question": "Which of these continents is located entirely in the Southern Hemisphere?",
     "correct_answer": "Australia",
     "incorrect_answers": ["North America", "Europe", "Asia"]
   },
@@ -240,9 +240,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the capital of Mexico?",
+    "question": "What is the largest city in North America by population?",
     "correct_answer": "Mexico City",
-    "incorrect_answers": ["Guadalajara", "Cancún", "Monterrey"]
+    "incorrect_answers": ["New York City", "Los Angeles", "Toronto"]
   },
   {
     "id": 28,
@@ -286,7 +286,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which continent is Egypt located on?",
+    "question": "On which continent is most of Egypt located?",
     "correct_answer": "Africa",
     "incorrect_answers": ["Asia", "Europe", "South America"]
   },
@@ -295,9 +295,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is Earth's largest body of water?",
-    "correct_answer": "Pacific Ocean",
-    "incorrect_answers": ["Indian Ocean", "Atlantic Ocean", "Arctic Ocean"]
+    "question": "Which ocean lies between Africa and Australia?",
+    "correct_answer": "Indian Ocean",
+    "incorrect_answers": ["Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"]
   },
   {
     "id": 34,
@@ -340,7 +340,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which country is home to the Andes Mountains?",
+    "question": "Which long, narrow country stretches along the southwest coast of South America?",
     "correct_answer": "Chile",
     "incorrect_answers": ["Brazil", "Colombia", "Argentina"]
   },
@@ -386,9 +386,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which U.S. state has New York City?",
+    "question": "Niagara Falls lies on the border between Canada and which U.S. state?",
     "correct_answer": "New York",
-    "incorrect_answers": ["New Jersey", "Pennsylvania", "Connecticut"]
+    "incorrect_answers": ["Michigan", "Pennsylvania", "Ohio"]
   },
   {
     "id": 44,
@@ -468,7 +468,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which country is south of the United States?",
+    "question": "Which country borders the United States to the south?",
     "correct_answer": "Mexico",
     "incorrect_answers": ["Canada", "Cuba", "Brazil"]
   },
@@ -550,7 +550,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which U.S. state is known for its Rocky Mountains?",
+    "question": "Which U.S. state is home to Rocky Mountain National Park?",
     "correct_answer": "Colorado",
     "incorrect_answers": ["Montana", "Wyoming", "Idaho"]
   },
@@ -631,9 +631,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What is the largest lake in the United States?",
+    "question": "Which of the Great Lakes is the largest by surface area?",
     "correct_answer": "Lake Superior",
-    "incorrect_answers": ["Lake Michigan", "Lake Tahoe", "Lake Erie"]
+    "incorrect_answers": ["Lake Michigan", "Lake Huron", "Lake Erie"]
   },
 
   {
@@ -695,7 +695,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Which U.S. state is famous for Yellowstone National Park?",
+    "question": "Most of Yellowstone National Park is located in which U.S. state?",
     "correct_answer": "Wyoming",
     "incorrect_answers": ["Colorado", "Idaho", "Montana"]
   },
@@ -704,7 +704,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "In which continent is Spain located?",
+    "question": "In which continent is mainland Spain located?",
     "correct_answer": "Europe",
     "incorrect_answers": ["Asia", "Africa", "South America"]
   },
@@ -732,7 +732,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "Where would you find the city of Berlin?",
+    "question": "In which country would you find the Brandenburg Gate?",
     "correct_answer": "Germany",
     "incorrect_answers": ["Austria", "Poland", "Switzerland"]
   },
@@ -759,7 +759,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "On which continent is France located?",
+    "question": "On which continent is mainland France located?",
     "correct_answer": "Europe",
     "incorrect_answers": ["Asia", "Africa", "South America"]
   },
@@ -841,7 +841,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "easy",
-    "question": "What country has the city of Seoul?",
+    "question": "Which country has the cities of Busan and Incheon?",
     "correct_answer": "South Korea",
     "incorrect_answers": ["Japan", "China", "Thailand"]
   },
@@ -913,9 +913,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country has the largest population in the world?",
-    "correct_answer": "China",
-    "incorrect_answers": ["India", "United States", "Indonesia"]
+    "question": "As of 2026, which country has the largest population in the world?",
+    "correct_answer": "India",
+    "incorrect_answers": ["China", "United States", "Indonesia"]
   },
   {
     "id": 102,
@@ -1051,7 +1051,7 @@
     "difficulty": "medium",
     "question": "Which mountain range separates Europe and Asia?",
     "correct_answer": "Ural Mountains",
-    "incorrect_answers": ["Alps", "Carpathians", "Caucasus Mountains"]
+    "incorrect_answers": ["Alps", "Carpathians", "Pyrenees"]
   },
   {
     "id": 117,
@@ -1067,7 +1067,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which nation is an archipelago made up of over 7,000 islands?",
+    "question": "Which nation is an archipelago made up of about 7,641 islands?",
     "correct_answer": "Philippines",
     "incorrect_answers": ["Indonesia", "Japan", "Malaysia"]
   },
@@ -1085,9 +1085,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which river is the longest in Europe?",
-    "correct_answer": "Volga River",
-    "incorrect_answers": ["Danube River", "Rhine River", "Elbe River"]
+    "question": "Which river flows through the city of Hamburg, Germany?",
+    "correct_answer": "Elbe River",
+    "incorrect_answers": ["Danube River", "Rhine River", "Weser River"]
   },
 
   {
@@ -1104,7 +1104,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the capital of South Africa?",
+    "question": "What is the administrative capital of South Africa?",
     "correct_answer": "Pretoria",
     "incorrect_answers": ["Cape Town", "Johannesburg", "Durban"]
   },
@@ -1140,7 +1140,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country owns Greenland?",
+    "question": "Greenland is a self-governing territory of which country?",
     "correct_answer": "Denmark",
     "incorrect_answers": ["Canada", "Norway", "United States"]
   },
@@ -1186,9 +1186,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which Asian city is known as the 'Pearl of the Orient'?",
+    "question": "Which Asian capital city is located on the island of Luzon?",
     "correct_answer": "Manila",
-    "incorrect_answers": ["Hong Kong", "Bangkok", "Singapore"]
+    "incorrect_answers": ["Jakarta", "Bangkok", "Kuala Lumpur"]
   },
   {
     "id": 132,
@@ -1231,9 +1231,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country is the largest by land area in South America?",
-    "correct_answer": "Brazil",
-    "incorrect_answers": ["Argentina", "Colombia", "Peru"]
+    "question": "What is the second-largest country in South America by land area?",
+    "correct_answer": "Argentina",
+    "incorrect_answers": ["Bolivia", "Colombia", "Peru"]
   },
   {
     "id": 137,
@@ -1258,7 +1258,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "The Caucasus Mountains lie between Russia and which other region?",
+    "question": "The Caucasus Mountains lie along the border between Russia and which other country?",
     "correct_answer": "Georgia",
     "incorrect_answers": ["Turkey", "Kazakhstan", "Uzbekistan"]
   },
@@ -1349,7 +1349,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country is the island of Borneo shared by?",
+    "question": "Which countries share the island of Borneo?",
     "correct_answer": "Indonesia, Malaysia, and Brunei",
     "incorrect_answers": ["Indonesia and Singapore", "Malaysia and Thailand", "Malaysia and Vietnam"]
   },
@@ -1368,7 +1368,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which European country has the most volcanoes?",
+    "question": "Which of these European countries has the most volcanoes?",
     "correct_answer": "Iceland",
     "incorrect_answers": ["Italy", "Greece", "Norway"]
   },
@@ -1413,7 +1413,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "The Atacama Desert is located in which country?",
+    "question": "The Atacama Desert is located mainly in which country?",
     "correct_answer": "Chile",
     "incorrect_answers": ["Peru", "Bolivia", "Argentina"]
   },
@@ -1449,9 +1449,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "The Great Barrier Reef is located in which body of water?",
+    "question": "The Great Barrier Reef is located in which sea?",
     "correct_answer": "Coral Sea",
-    "incorrect_answers": ["Tasman Sea", "Indian Ocean", "Pacific Ocean"]
+    "incorrect_answers": ["Tasman Sea", "Timor Sea", "Arafura Sea"]
   },
 
   {
@@ -1468,9 +1468,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "What is the capital of Peru?",
-    "correct_answer": "Lima",
-    "incorrect_answers": ["Cusco", "Arequipa", "La Paz"]
+    "question": "Which city in Peru was the capital of the Inca Empire?",
+    "correct_answer": "Cusco",
+    "incorrect_answers": ["Lima", "Arequipa", "Trujillo"]
   },
   {
     "id": 163,
@@ -1569,7 +1569,7 @@
     "type": "multiple",
     "difficulty": "medium",
     "question": "Which Asian country does NOT border China?",
-    "correct_answer": "Laos",
+    "correct_answer": "Thailand",
     "incorrect_answers": ["India", "Mongolia", "Vietnam"]
   },
   {
@@ -1595,9 +1595,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "The Sinai Peninsula connects Egypt to which region?",
+    "question": "The Sinai Peninsula forms a land bridge between Africa and which other continent?",
     "correct_answer": "Asia",
-    "incorrect_answers": ["Europe", "Africa", "Middle East"]
+    "incorrect_answers": ["Europe", "Australia", "South America"]
   },
   {
     "id": 177,
@@ -1613,7 +1613,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country is home to the ancient city of Angkor Wat?",
+    "question": "Which country is home to the ancient temple complex of Angkor Wat?",
     "correct_answer": "Cambodia",
     "incorrect_answers": ["Thailand", "Vietnam", "Laos"]
   },
@@ -1695,7 +1695,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which U.S. state has the city of Burlington?",
+    "question": "Burlington, on the shore of Lake Champlain, is the largest city in which U.S. state?",
     "correct_answer": "Vermont",
     "incorrect_answers": ["New Hampshire", "Massachusetts", "Maine"]
   },
@@ -1713,9 +1713,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which river runs through Egypt and Sudan?",
-    "correct_answer": "Nile River",
-    "incorrect_answers": ["Jordan River", "Euphrates River", "Congo River"]
+    "question": "Victoria Falls is located on which African river?",
+    "correct_answer": "Zambezi River",
+    "incorrect_answers": ["Limpopo River", "Orange River", "Congo River"]
   },
   {
     "id": 190,
@@ -1732,7 +1732,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Tunis is the capital of which country?",
+    "question": "Which country contains the northernmost point of mainland Africa?",
     "correct_answer": "Tunisia",
     "incorrect_answers": ["Algeria", "Morocco", "Libya"]
   },
@@ -1786,7 +1786,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country is home to the Atlas Mountains?",
+    "question": "Toubkal, the highest peak in the Atlas Mountains, is located in which country?",
     "correct_answer": "Morocco",
     "incorrect_answers": ["Egypt", "Algeria", "Sudan"]
   },
@@ -1804,7 +1804,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which U.S. state is home to the Mojave Desert?",
+    "question": "Which U.S. state is home to Joshua Tree National Park?",
     "correct_answer": "California",
     "incorrect_answers": ["Nevada", "Arizona", "Utah"]
   },
@@ -1813,7 +1813,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "medium",
-    "question": "Which country is the city of Odessa located in?",
+    "question": "Which country is the city of Odesa located in?",
     "correct_answer": "Ukraine",
     "incorrect_answers": ["Russia", "Belarus", "Moldova"]
   },
@@ -1822,7 +1822,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which country has the most UNESCO World Heritage Sites?",
+    "question": "As of 2026, which country has the most UNESCO World Heritage Sites?",
     "correct_answer": "Italy",
     "incorrect_answers": ["China", "Spain", "France"]
   },
@@ -1831,9 +1831,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the deepest point in the world's oceans?",
-    "correct_answer": "Challenger Deep",
-    "incorrect_answers": ["Mariana Trench", "Tonga Trench", "Java Trench"]
+    "question": "The Challenger Deep, the deepest known point in the world's oceans, lies in which trench?",
+    "correct_answer": "Mariana Trench",
+    "incorrect_answers": ["Puerto Rico Trench", "Tonga Trench", "Java Trench"]
   },
   {
     "id": 203,
@@ -1842,7 +1842,7 @@
     "difficulty": "hard",
     "question": "Which river forms the majority of the border between North Korea and China?",
     "correct_answer": "Yalu River",
-    "incorrect_answers": ["Tumen River", "Amnok River", "Songhua River"]
+    "incorrect_answers": ["Tumen River", "Taedong River", "Songhua River"]
   },
   {
     "id": 204,
@@ -1858,9 +1858,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which desert is the largest cold desert in the world?",
-    "correct_answer": "Antarctic Desert",
-    "incorrect_answers": ["Arctic Desert", "Gobi Desert", "Patagonian Desert"]
+    "question": "Which desert stretches across the border between India and Pakistan?",
+    "correct_answer": "Thar Desert",
+    "incorrect_answers": ["Karakum Desert", "Gobi Desert", "Taklamakan Desert"]
   },
   {
     "id": 206,
@@ -1903,9 +1903,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which sea is the saltiest major body of water on Earth?",
-    "correct_answer": "Dead Sea",
-    "incorrect_answers": ["Red Sea", "Mediterranean Sea", "Aral Sea"]
+    "question": "Lake Assal, the lowest point in Africa, is located in which country?",
+    "correct_answer": "Djibouti",
+    "incorrect_answers": ["Ethiopia", "Eritrea", "Somalia"]
   },
 
   {
@@ -1940,16 +1940,16 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which river flows through Baghdad?",
-    "correct_answer": "Tigris River",
-    "incorrect_answers": ["Euphrates River", "Jordan River", "Orontes River"]
+    "question": "Which river is formed where the Tigris and Euphrates rivers meet?",
+    "correct_answer": "Shatt al-Arab",
+    "incorrect_answers": ["Karun River", "Jordan River", "Orontes River"]
   },
   {
     "id": 215,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which is the highest active volcano in the world?",
+    "question": "What is the highest volcano in the world?",
     "correct_answer": "Ojos del Salado",
     "incorrect_answers": ["Mauna Loa", "Cotopaxi", "Mount Etna"]
   },
@@ -1985,9 +1985,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which U.S. city is built on more than 100 islands?",
-    "correct_answer": "Boston",
-    "incorrect_answers": ["Seattle", "San Francisco", "Miami"]
+    "question": "Which U.S. city is built on an isthmus between Lakes Mendota and Monona?",
+    "correct_answer": "Madison, Wisconsin",
+    "incorrect_answers": ["Milwaukee, Wisconsin", "Minneapolis, Minnesota", "Duluth, Minnesota"]
   },
   {
     "id": 220,
@@ -2013,7 +2013,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which European country has the most lakes?",
+    "question": "Saimaa, the fourth-largest natural freshwater lake in Europe, is located in which country?",
     "correct_answer": "Finland",
     "incorrect_answers": ["Norway", "Sweden", "Iceland"]
   },
@@ -2040,9 +2040,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which peninsula contains the countries of Spain and Portugal?",
+    "question": "The Cantabrian Mountains stretch across the north of which peninsula?",
     "correct_answer": "Iberian Peninsula",
-    "incorrect_answers": ["Balkan Peninsula", "Scandinavian Peninsula", "Anatolian Peninsula"]
+    "incorrect_answers": ["Balkan Peninsula", "Scandinavian Peninsula", "Italian Peninsula"]
   },
   {
     "id": 226,
@@ -2067,7 +2067,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which country is home to the world’s largest waterfall system, Iguazu Falls?",
+    "question": "Which two countries share Iguazu Falls, the world’s largest waterfall system?",
     "correct_answer": "Argentina and Brazil",
     "incorrect_answers": ["Brazil and Paraguay", "Argentina and Chile", "Peru and Brazil"]
   },
@@ -2085,9 +2085,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which island nation lies closest to the continent of Africa?",
-    "correct_answer": "Madagascar",
-    "incorrect_answers": ["Seychelles", "Comoros", "Mauritius"]
+    "question": "Which island nation lies at the northern end of the Mozambique Channel, between Madagascar and mainland Africa?",
+    "correct_answer": "Comoros",
+    "incorrect_answers": ["Seychelles", "Maldives", "Mauritius"]
   },
 
   {
@@ -2140,7 +2140,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "The island of Cyprus is politically divided between Greece and which other country?",
+    "question": "Which is the only country that recognizes Northern Cyprus as an independent state?",
     "correct_answer": "Turkey",
     "incorrect_answers": ["Syria", "Lebanon", "Israel"]
   },
@@ -2158,9 +2158,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the largest city in the world by population within city limits?",
-    "correct_answer": "Tokyo",
-    "incorrect_answers": ["Delhi", "Shanghai", "São Paulo"]
+    "question": "What is the largest city in South America by population?",
+    "correct_answer": "São Paulo",
+    "incorrect_answers": ["Buenos Aires", "Rio de Janeiro", "Bogotá"]
   },
   {
     "id": 239,
@@ -2186,9 +2186,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the longest river in South America?",
-    "correct_answer": "Amazon River",
-    "incorrect_answers": ["Orinoco River", "Paraná River", "São Francisco River"]
+    "question": "In which country does the Orinoco River reach the Atlantic Ocean?",
+    "correct_answer": "Venezuela",
+    "incorrect_answers": ["Colombia", "Guyana", "Suriname"]
   },
   {
     "id": 242,
@@ -2213,17 +2213,17 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which country contains more than half of the Amazon Rainforest?",
-    "correct_answer": "Brazil",
-    "incorrect_answers": ["Colombia", "Peru", "Venezuela"]
+    "question": "Which country has the second-largest share of the Amazon Rainforest, after Brazil?",
+    "correct_answer": "Peru",
+    "incorrect_answers": ["Colombia", "Bolivia", "Venezuela"]
   },
   {
     "id": 245,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What sea borders Ukraine to the south?",
-    "correct_answer": "Black Sea",
+    "question": "Which sea is connected to the Black Sea by the Kerch Strait?",
+    "correct_answer": "Sea of Azov",
     "incorrect_answers": ["Caspian Sea", "Aegean Sea", "Baltic Sea"]
   },
   {
@@ -2231,27 +2231,27 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which desert makes up most of Mongolia?",
-    "correct_answer": "Gobi Desert",
-    "incorrect_answers": ["Taklamakan Desert", "Karakum Desert", "Thar Desert"]
+    "question": "Which desert covers about 70 percent of Turkmenistan?",
+    "correct_answer": "Karakum Desert",
+    "incorrect_answers": ["Taklamakan Desert", "Gobi Desert", "Thar Desert"]
   },
   {
     "id": 247,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Where is the Suez Canal located?",
-    "correct_answer": "Egypt",
-    "incorrect_answers": ["Sudan", "Israel", "Saudi Arabia"]
+    "question": "Which city stands at the Mediterranean end of the Suez Canal?",
+    "correct_answer": "Port Said",
+    "incorrect_answers": ["Alexandria", "Damietta", "Ismailia"]
   },
   {
     "id": 248,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which river flows through the Grand Canyon?",
-    "correct_answer": "Colorado River",
-    "incorrect_answers": ["Mississippi River", "Rio Grande", "Snake River"]
+    "question": "Which river carved Hells Canyon, North America's deepest river gorge?",
+    "correct_answer": "Snake River",
+    "incorrect_answers": ["Columbia River", "Colorado River", "Missouri River"]
   },
   {
     "id": 249,
@@ -2313,9 +2313,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which island is the largest in the Mediterranean Sea?",
-    "correct_answer": "Sicily",
-    "incorrect_answers": ["Sardinia", "Cyprus", "Crete"]
+    "question": "Which is the largest of Spain's Balearic Islands?",
+    "correct_answer": "Mallorca",
+    "incorrect_answers": ["Menorca", "Ibiza", "Formentera"]
   },
   {
     "id": 256,
@@ -2331,18 +2331,18 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "The Bosporus Strait separates Europe from which other continent?",
-    "correct_answer": "Asia",
-    "incorrect_answers": ["Africa", "Australia", "South America"]
+    "question": "The Bosporus Strait connects the Black Sea to which smaller sea?",
+    "correct_answer": "Sea of Marmara",
+    "incorrect_answers": ["Aegean Sea", "Adriatic Sea", "Ionian Sea"]
   },
   {
     "id": 258,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which African river is the longest?",
-    "correct_answer": "Nile River",
-    "incorrect_answers": ["Congo River", "Niger River", "Zambezi River"]
+    "question": "Which African river is the only major river in the world to cross the equator twice?",
+    "correct_answer": "Congo River",
+    "incorrect_answers": ["Nile River", "Niger River", "Zambezi River"]
   },
   {
     "id": 259,
@@ -2368,8 +2368,8 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Riyadh is the capital of which country?",
-    "correct_answer": "Saudi Arabia",
+    "question": "Manama is the capital of which country?",
+    "correct_answer": "Bahrain",
     "incorrect_answers": ["Oman", "UAE", "Qatar"]
   },
   {
@@ -2404,9 +2404,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which island chain includes the islands of Maui and Kauai?",
-    "correct_answer": "Hawaiian Islands",
-    "incorrect_answers": ["Galápagos Islands", "Fiji Islands", "Mariana Islands"]
+    "question": "Which island chain includes Tahiti and Bora Bora?",
+    "correct_answer": "Society Islands",
+    "incorrect_answers": ["Cook Islands", "Marquesas Islands", "Mariana Islands"]
   },
   {
     "id": 266,
@@ -2422,9 +2422,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the largest city in the world by metropolitan area?",
-    "correct_answer": "Tokyo",
-    "incorrect_answers": ["Shanghai", "Delhi", "Mexico City"]
+    "question": "According to the UN's 2025 World Urbanization Prospects report, what is the most populous city in the world?",
+    "correct_answer": "Jakarta",
+    "incorrect_answers": ["Tokyo", "Dhaka", "Delhi"]
   },
   {
     "id": 268,
@@ -2459,9 +2459,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which island nation is directly south of India?",
+    "question": "The Palk Strait separates India from which island nation?",
     "correct_answer": "Sri Lanka",
-    "incorrect_answers": ["Maldives", "Indonesia", "Thailand"]
+    "incorrect_answers": ["Maldives", "Indonesia", "Singapore"]
   },
   {
     "id": 272,
@@ -2477,18 +2477,18 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "What is the longest river in Europe?",
-    "correct_answer": "Volga River",
-    "incorrect_answers": ["Danube River", "Rhine River", "Dnieper River"]
+    "question": "Which river flows through both Kraków and Warsaw?",
+    "correct_answer": "Vistula River",
+    "incorrect_answers": ["Oder River", "Elbe River", "Dnieper River"]
   },
   {
     "id": 274,
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which sea separates the Arabian Peninsula from Africa?",
-    "correct_answer": "Red Sea",
-    "incorrect_answers": ["Mediterranean Sea", "Persian Gulf", "Arabian Sea"]
+    "question": "The Bab-el-Mandeb strait connects the Red Sea to which gulf?",
+    "correct_answer": "Gulf of Aden",
+    "incorrect_answers": ["Persian Gulf", "Gulf of Oman", "Gulf of Aqaba"]
   },
   {
     "id": 275,
@@ -2550,7 +2550,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Europe’s largest glacier, Vatnajökull, is located in which country?",
+    "question": "Vatnajökull, Europe’s second-largest ice cap by area, is located in which country?",
     "correct_answer": "Iceland",
     "incorrect_answers": ["Norway", "Greenland", "Sweden"]
   },
@@ -2559,9 +2559,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Middle Eastern country borders both the Mediterranean Sea and the Red Sea?",
+    "question": "Which African country has coastlines on both the Mediterranean Sea and the Red Sea?",
     "correct_answer": "Egypt",
-    "incorrect_answers": ["Israel", "Jordan", "Saudi Arabia"]
+    "incorrect_answers": ["Libya", "Sudan", "Eritrea"]
   },
   {
     "id": 283,
@@ -2631,7 +2631,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which Asian capital city sits at an elevation of over 3,500 meters (11,500 feet)?",
+    "question": "Which of these Asian cities sits at an elevation of over 3,500 meters (11,500 feet)?",
     "correct_answer": "Lhasa",
     "incorrect_answers": ["Kathmandu", "Ulaanbaatar", "Thimphu"]
   },
@@ -2642,7 +2642,7 @@
     "type": "multiple",
     "difficulty": "hard",
     "question": "Which island country is the smallest in the Pacific Ocean by land area?",
-    "correct_answer": "Nauru",
+    "correct_answer": "Naoero (Nauru)",
     "incorrect_answers": ["Tuvalu", "Palau", "Marshall Islands"]
   },
   {
@@ -2668,7 +2668,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Mount Kosciuszko is the highest peak in which country?",
+    "question": "Mount Kosciuszko is the highest peak on the mainland of which country?",
     "correct_answer": "Australia",
     "incorrect_answers": ["New Zealand", "Papua New Guinea", "Fiji"]
   },
@@ -2677,9 +2677,9 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "In which country would you find the city of Timbuktu?",
-    "correct_answer": "Mali",
-    "incorrect_answers": ["Niger", "Ethiopia", "Chad"]
+    "question": "In which country would you find the city of Kumasi?",
+    "correct_answer": "Ghana",
+    "incorrect_answers": ["Nigeria", "Ivory Coast", "Togo"]
   },
   {
     "id": 296,
@@ -2722,7 +2722,7 @@
     "category": "Geography",
     "type": "multiple",
     "difficulty": "hard",
-    "question": "Which region is known as the 'Horn of Africa'?",
+    "question": "Cape Guardafui, the tip of the Horn of Africa, is located in which country?",
     "correct_answer": "Somalia",
     "incorrect_answers": ["Ethiopia", "Kenya", "Djibouti"]
   }
